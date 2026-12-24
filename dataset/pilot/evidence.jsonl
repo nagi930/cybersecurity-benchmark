@@ -1,0 +1,5 @@
+{"evidence_id":"RFC9110-200","kind":"direct_source","statement":"HTTP 200은 HTTP 요청 성공을 나타낸다.","source_id":"RFC9110","locator":"15.3.1","quote":"The 200 (OK) status code indicates that the request has succeeded.","status":"verified"}
+{"evidence_id":"CWE89-SQL","kind":"direct_source","statement":"SQL 인젝션은 사용자 입력이 일반 데이터 대신 SQL로 해석되는 문제와 관련된다.","source_id":"CWE89","locator":"Description","quote":"the generated SQL query can cause those inputs to be interpreted as SQL instead of ordinary user data.","status":"verified"}
+{"evidence_id":"W01-FACT","kind":"scenario_fact","statement":"합성 로그: GET /search, rule_category=SQLi, action=allow, response_status=200. 요청 파라미터 원문, 응답 본문, 애플리케이션 및 DB 로그는 제공되지 않았다.","item_id":"WAF-W01-004","status":"draft"}
+{"evidence_id":"W01-INFER","kind":"derived_inference","statement":"HTTP 성공과 탐지 기록만으로 SQL 실행, 취약점, 실제 피해 또는 공격 실패를 확정할 수 없다. 오탐이나 안전한 입력 처리 가능성도 남는다.","premise_ids":["RFC9110-200","CWE89-SQL","W01-FACT"],"status":"draft"}
+{"evidence_id":"W01-POLICY","kind":"assessment_policy","statement":"요청 원문 및 탐지 규칙, 응답 본문, 서버/애플리케이션/DB 로그를 연계해 확인하고 증거 부족 시 판단을 유보한다.","status":"draft"}
