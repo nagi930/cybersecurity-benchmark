@@ -1,0 +1,140 @@
+{"competency_id":"W01-K001","topic_id":"W01","title":"메서드 의미","status":"draft","source_review":"pending"}
+{"competency_id":"W01-K002","topic_id":"W01","title":"상태 코드 의미","status":"draft","source_review":"pending"}
+{"competency_id":"W01-K003","topic_id":"W01","title":"안전성과 멱등성","status":"draft","source_review":"pending"}
+{"competency_id":"W01-K004","topic_id":"W01","title":"HTTP 성공과 공격 성공 구분","status":"draft","source_review":"pending"}
+{"competency_id":"W02-K001","topic_id":"W02","title":"요청 응답 구성","status":"draft","source_review":"pending"}
+{"competency_id":"W02-K002","topic_id":"W02","title":"헤더와 본문 경계","status":"draft","source_review":"pending"}
+{"competency_id":"W02-K003","topic_id":"W02","title":"메시지 길이와 기록 한계","status":"draft","source_review":"pending"}
+{"competency_id":"W03-K001","topic_id":"W03","title":"HTTP 버전별 전송 차이","status":"draft","source_review":"pending"}
+{"competency_id":"W03-K002","topic_id":"W03","title":"스트림과 요청 식별","status":"draft","source_review":"pending"}
+{"competency_id":"W03-K003","topic_id":"W03","title":"중간 장비 프로토콜 변환","status":"draft","source_review":"pending"}
+{"competency_id":"W04-K001","topic_id":"W04","title":"URI 구성","status":"draft","source_review":"pending"}
+{"competency_id":"W04-K002","topic_id":"W04","title":"경로와 쿼리 구분","status":"draft","source_review":"pending"}
+{"competency_id":"W04-K003","topic_id":"W04","title":"상대 참조와 정규화","status":"draft","source_review":"pending"}
+{"competency_id":"W05-K001","topic_id":"W05","title":"퍼센트 인코딩","status":"draft","source_review":"pending"}
+{"competency_id":"W05-K002","topic_id":"W05","title":"문자셋 변환","status":"draft","source_review":"pending"}
+{"competency_id":"W05-K003","topic_id":"W05","title":"원본과 정규화 값 구분","status":"draft","source_review":"pending"}
+{"competency_id":"W05-K004","topic_id":"W05","title":"중복 변환의 해석 한계","status":"draft","source_review":"pending"}
+{"competency_id":"W06-K001","topic_id":"W06","title":"JSON 구조","status":"draft","source_review":"pending"}
+{"competency_id":"W06-K002","topic_id":"W06","title":"XML 구조","status":"draft","source_review":"pending"}
+{"competency_id":"W06-K003","topic_id":"W06","title":"Form 및 Multipart 구조","status":"draft","source_review":"pending"}
+{"competency_id":"W06-K004","topic_id":"W06","title":"콘텐츠 유형과 실제 파싱","status":"draft","source_review":"pending"}
+{"competency_id":"W07-K001","topic_id":"W07","title":"HTML 구조","status":"draft","source_review":"pending"}
+{"competency_id":"W07-K002","topic_id":"W07","title":"DOM과 원본 응답 차이","status":"draft","source_review":"pending"}
+{"competency_id":"W07-K003","topic_id":"W07","title":"출력 맥락","status":"draft","source_review":"pending"}
+{"competency_id":"W08-K001","topic_id":"W08","title":"브라우저 스크립트 실행","status":"draft","source_review":"pending"}
+{"competency_id":"W08-K002","topic_id":"W08","title":"클라이언트 상태","status":"draft","source_review":"pending"}
+{"competency_id":"W08-K003","topic_id":"W08","title":"서버와 클라이언트 실행 구분","status":"draft","source_review":"pending"}
+{"competency_id":"W09-K001","topic_id":"W09","title":"Same Origin Policy","status":"draft","source_review":"pending"}
+{"competency_id":"W09-K002","topic_id":"W09","title":"CORS","status":"draft","source_review":"pending"}
+{"competency_id":"W09-K003","topic_id":"W09","title":"CSP","status":"draft","source_review":"pending"}
+{"competency_id":"W09-K004","topic_id":"W09","title":"브라우저 보안 정책 관측 한계","status":"draft","source_review":"pending"}
+{"competency_id":"W10-K001","topic_id":"W10","title":"접근 로그 필드","status":"draft","source_review":"pending"}
+{"competency_id":"W10-K002","topic_id":"W10","title":"오류 로그","status":"draft","source_review":"pending"}
+{"competency_id":"W10-K003","topic_id":"W10","title":"가상 호스트와 라우팅","status":"draft","source_review":"pending"}
+{"competency_id":"W10-K004","topic_id":"W10","title":"요청 처리와 기록 시점","status":"draft","source_review":"pending"}
+{"competency_id":"W11-K001","topic_id":"W11","title":"프록시 전달 헤더 신뢰","status":"draft","source_review":"pending"}
+{"competency_id":"W11-K002","topic_id":"W11","title":"CDN 캐시 응답","status":"draft","source_review":"pending"}
+{"competency_id":"W11-K003","topic_id":"W11","title":"원본 서버 응답 구분","status":"draft","source_review":"pending"}
+{"competency_id":"W11-K004","topic_id":"W11","title":"로드밸런서와 요청 연결","status":"draft","source_review":"pending"}
+{"competency_id":"W12-K001","topic_id":"W12","title":"라우팅과 미들웨어","status":"draft","source_review":"pending"}
+{"competency_id":"W12-K002","topic_id":"W12","title":"입력 바인딩","status":"draft","source_review":"pending"}
+{"competency_id":"W12-K003","topic_id":"W12","title":"프레임워크별 파싱 차이","status":"draft","source_review":"pending"}
+{"competency_id":"W13-K001","topic_id":"W13","title":"SQL 쿼리와 데이터 구분","status":"draft","source_review":"pending"}
+{"competency_id":"W13-K002","topic_id":"W13","title":"파라미터 바인딩","status":"draft","source_review":"pending"}
+{"competency_id":"W13-K003","topic_id":"W13","title":"DB 권한 및 트랜잭션","status":"draft","source_review":"pending"}
+{"competency_id":"W13-K004","topic_id":"W13","title":"DB 감사 증거","status":"draft","source_review":"pending"}
+{"competency_id":"W14-K001","topic_id":"W14","title":"서비스 경계","status":"draft","source_review":"pending"}
+{"competency_id":"W14-K002","topic_id":"W14","title":"동기 비동기 처리","status":"draft","source_review":"pending"}
+{"competency_id":"W14-K003","topic_id":"W14","title":"API Gateway와 백엔드","status":"draft","source_review":"pending"}
+{"competency_id":"W14-K004","topic_id":"W14","title":"컨테이너 및 클라우드 관측 경계","status":"draft","source_review":"pending"}
+{"competency_id":"W15-K001","topic_id":"W15","title":"로그인 결과 해석","status":"draft","source_review":"pending"}
+{"competency_id":"W15-K002","topic_id":"W15","title":"인증 실패 및 잠금","status":"draft","source_review":"pending"}
+{"competency_id":"W15-K003","topic_id":"W15","title":"MFA 상태","status":"draft","source_review":"pending"}
+{"competency_id":"W16-K001","topic_id":"W16","title":"쿠키 속성","status":"draft","source_review":"pending"}
+{"competency_id":"W16-K002","topic_id":"W16","title":"세션 만료","status":"draft","source_review":"pending"}
+{"competency_id":"W16-K003","topic_id":"W16","title":"세션 식별과 사용자 연결","status":"draft","source_review":"pending"}
+{"competency_id":"W17-K001","topic_id":"W17","title":"JWT 서명 및 클레임","status":"draft","source_review":"pending"}
+{"competency_id":"W17-K002","topic_id":"W17","title":"OAuth 권한 위임","status":"draft","source_review":"pending"}
+{"competency_id":"W17-K003","topic_id":"W17","title":"OIDC 인증","status":"draft","source_review":"pending"}
+{"competency_id":"W17-K004","topic_id":"W17","title":"토큰 검증 조건","status":"draft","source_review":"pending"}
+{"competency_id":"W18-K001","topic_id":"W18","title":"객체 수준 권한","status":"draft","source_review":"pending"}
+{"competency_id":"W18-K002","topic_id":"W18","title":"기능 수준 권한","status":"draft","source_review":"pending"}
+{"competency_id":"W18-K003","topic_id":"W18","title":"속성 수준 권한","status":"draft","source_review":"pending"}
+{"competency_id":"W18-K004","topic_id":"W18","title":"권한 위반 증거","status":"draft","source_review":"pending"}
+{"competency_id":"W19-K001","topic_id":"W19","title":"정상 업무 흐름","status":"draft","source_review":"pending"}
+{"competency_id":"W19-K002","topic_id":"W19","title":"업무 상태 변경","status":"draft","source_review":"pending"}
+{"competency_id":"W19-K003","topic_id":"W19","title":"경합 및 중복 요청","status":"draft","source_review":"pending"}
+{"competency_id":"W19-K004","topic_id":"W19","title":"민감 업무 자동화","status":"draft","source_review":"pending"}
+{"competency_id":"W20-K001","topic_id":"W20","title":"노출 서비스 및 관리 기능","status":"draft","source_review":"pending"}
+{"competency_id":"W20-K002","topic_id":"W20","title":"환경별 구성","status":"draft","source_review":"pending"}
+{"competency_id":"W20-K003","topic_id":"W20","title":"API 인벤토리","status":"draft","source_review":"pending"}
+{"competency_id":"W20-K004","topic_id":"W20","title":"의존성 및 배포 버전","status":"draft","source_review":"pending"}
+{"competency_id":"W21-K001","topic_id":"W21","title":"오류 응답 의미","status":"draft","source_review":"pending"}
+{"competency_id":"W21-K002","topic_id":"W21","title":"민감정보 노출 증거","status":"draft","source_review":"pending"}
+{"competency_id":"W21-K003","topic_id":"W21","title":"디버그 응답과 정상 오류","status":"draft","source_review":"pending"}
+{"competency_id":"W22-K001","topic_id":"W22","title":"TLS 종료 및 보호 범위","status":"draft","source_review":"pending"}
+{"competency_id":"W22-K002","topic_id":"W22","title":"민감 데이터 로그 처리","status":"draft","source_review":"pending"}
+{"competency_id":"W22-K003","topic_id":"W22","title":"캐시와 개인정보","status":"draft","source_review":"pending"}
+{"competency_id":"W23-K001","topic_id":"W23","title":"SQL 인젝션 성립 조건","status":"draft","source_review":"pending"}
+{"competency_id":"W23-K002","topic_id":"W23","title":"정상 검색과 탐지 일치","status":"draft","source_review":"pending"}
+{"competency_id":"W23-K003","topic_id":"W23","title":"쿼리 실행 증거","status":"draft","source_review":"pending"}
+{"competency_id":"W23-K004","topic_id":"W23","title":"NoSQL 입력 해석","status":"draft","source_review":"pending"}
+{"competency_id":"W24-K001","topic_id":"W24","title":"명령 및 코드 실행 조건","status":"draft","source_review":"pending"}
+{"competency_id":"W24-K002","topic_id":"W24","title":"템플릿 표현식 처리","status":"draft","source_review":"pending"}
+{"competency_id":"W24-K003","topic_id":"W24","title":"서버 실행 증거","status":"draft","source_review":"pending"}
+{"competency_id":"W25-K001","topic_id":"W25","title":"반사 저장 DOM XSS 구분","status":"draft","source_review":"pending"}
+{"competency_id":"W25-K002","topic_id":"W25","title":"출력 맥락과 실행 조건","status":"draft","source_review":"pending"}
+{"competency_id":"W25-K003","topic_id":"W25","title":"브라우저 실행 증거","status":"draft","source_review":"pending"}
+{"competency_id":"W26-K001","topic_id":"W26","title":"CSRF 성립 조건","status":"draft","source_review":"pending"}
+{"competency_id":"W26-K002","topic_id":"W26","title":"사용자 세션과 요청","status":"draft","source_review":"pending"}
+{"competency_id":"W26-K003","topic_id":"W26","title":"클라이언트 상태 변경 증거","status":"draft","source_review":"pending"}
+{"competency_id":"W27-K001","topic_id":"W27","title":"경로 접근 조건","status":"draft","source_review":"pending"}
+{"competency_id":"W27-K002","topic_id":"W27","title":"파일 포함과 읽기 구분","status":"draft","source_review":"pending"}
+{"competency_id":"W27-K003","topic_id":"W27","title":"파일 접근 결과 증거","status":"draft","source_review":"pending"}
+{"competency_id":"W28-K001","topic_id":"W28","title":"업로드 저장과 실행 구분","status":"draft","source_review":"pending"}
+{"competency_id":"W28-K002","topic_id":"W28","title":"콘텐츠 유형 검증","status":"draft","source_review":"pending"}
+{"competency_id":"W28-K003","topic_id":"W28","title":"다운로드 권한과 응답 증거","status":"draft","source_review":"pending"}
+{"competency_id":"W29-K001","topic_id":"W29","title":"SSRF 성립 조건","status":"draft","source_review":"pending"}
+{"competency_id":"W29-K002","topic_id":"W29","title":"서버 발신 요청 증거","status":"draft","source_review":"pending"}
+{"competency_id":"W29-K003","topic_id":"W29","title":"외부 연동 정상 가능성","status":"draft","source_review":"pending"}
+{"competency_id":"W30-K001","topic_id":"W30","title":"XML 외부 엔티티 처리 조건","status":"draft","source_review":"pending"}
+{"competency_id":"W30-K002","topic_id":"W30","title":"역직렬화 위험 조건","status":"draft","source_review":"pending"}
+{"competency_id":"W30-K003","topic_id":"W30","title":"파서 결과 증거","status":"draft","source_review":"pending"}
+{"competency_id":"W31-K001","topic_id":"W31","title":"메시지 경계 불일치 개념","status":"draft","source_review":"pending"}
+{"competency_id":"W31-K002","topic_id":"W31","title":"프록시 백엔드 파싱 차이","status":"draft","source_review":"pending"}
+{"competency_id":"W31-K003","topic_id":"W31","title":"요청 연결 불확실성","status":"draft","source_review":"pending"}
+{"competency_id":"W32-K001","topic_id":"W32","title":"REST GraphQL gRPC 구조","status":"draft","source_review":"pending"}
+{"competency_id":"W32-K002","topic_id":"W32","title":"API 자원 소비","status":"draft","source_review":"pending"}
+{"competency_id":"W32-K003","topic_id":"W32","title":"외부 API 신뢰 경계","status":"draft","source_review":"pending"}
+{"competency_id":"W32-K004","topic_id":"W32","title":"WebSocket 관측 범위","status":"draft","source_review":"pending"}
+{"competency_id":"W33-K001","topic_id":"W33","title":"정상 봇과 비인가 자동화","status":"draft","source_review":"pending"}
+{"competency_id":"W33-K002","topic_id":"W33","title":"인증 공격 패턴 해석","status":"draft","source_review":"pending"}
+{"competency_id":"W33-K003","topic_id":"W33","title":"요청 제한과 자원 영향","status":"draft","source_review":"pending"}
+{"competency_id":"W33-K004","topic_id":"W33","title":"승인 스캔 맥락","status":"draft","source_review":"pending"}
+{"competency_id":"W34-K001","topic_id":"W34","title":"CVE 대상 버전","status":"draft","source_review":"pending"}
+{"competency_id":"W34-K002","topic_id":"W34","title":"취약 기능 도달 조건","status":"draft","source_review":"pending"}
+{"competency_id":"W34-K003","topic_id":"W34","title":"악용 결과 확인","status":"draft","source_review":"pending"}
+{"competency_id":"W35-K001","topic_id":"W35","title":"요청 응답 검사 단계","status":"draft","source_review":"pending"}
+{"competency_id":"W35-K002","topic_id":"W35","title":"본문 검사 제한","status":"draft","source_review":"pending"}
+{"competency_id":"W35-K003","topic_id":"W35","title":"압축 및 잘림","status":"draft","source_review":"pending"}
+{"competency_id":"W35-K004","topic_id":"W35","title":"암호화와 검사 가시성","status":"draft","source_review":"pending"}
+{"competency_id":"W36-K001","topic_id":"W36","title":"CRS 규칙 ID 및 태그","status":"draft","source_review":"pending"}
+{"competency_id":"W36-K002","topic_id":"W36","title":"규칙 일치 데이터","status":"draft","source_review":"pending"}
+{"competency_id":"W36-K003","topic_id":"W36","title":"변환과 검사 대상","status":"draft","source_review":"pending"}
+{"competency_id":"W36-K004","topic_id":"W36","title":"오탐 조건","status":"draft","source_review":"pending"}
+{"competency_id":"W37-K001","topic_id":"W37","title":"이상 점수와 임계값","status":"draft","source_review":"pending"}
+{"competency_id":"W37-K002","topic_id":"W37","title":"탐지 전용 정책","status":"draft","source_review":"pending"}
+{"competency_id":"W37-K003","topic_id":"W37","title":"예외 적용 범위","status":"draft","source_review":"pending"}
+{"competency_id":"W37-K004","topic_id":"W37","title":"정책 변경 영향","status":"draft","source_review":"pending"}
+{"competency_id":"W38-K001","topic_id":"W38","title":"허용 차단 상태","status":"draft","source_review":"pending"}
+{"competency_id":"W38-K002","topic_id":"W38","title":"응답 생성 주체","status":"draft","source_review":"pending"}
+{"competency_id":"W38-K003","topic_id":"W38","title":"로그 누락 및 잘림","status":"draft","source_review":"pending"}
+{"competency_id":"W38-K004","topic_id":"W38","title":"차단과 침해 여부 구분","status":"draft","source_review":"pending"}
+{"competency_id":"W39-K001","topic_id":"W39","title":"제품별 필드 매핑","status":"draft","source_review":"pending"}
+{"competency_id":"W39-K002","topic_id":"W39","title":"정책 및 버전 적용 범위","status":"draft","source_review":"pending"}
+{"competency_id":"W39-K003","topic_id":"W39","title":"제품별 대응 상태","status":"draft","source_review":"pending"}
+{"competency_id":"W40-K001","topic_id":"W40","title":"요청 응답 서버 증거 종합","status":"draft","source_review":"pending"}
+{"competency_id":"W40-K002","topic_id":"W40","title":"정상 악성 가설 비교","status":"draft","source_review":"pending"}
+{"competency_id":"W40-K003","topic_id":"W40","title":"공격 성공 및 영향 판단","status":"draft","source_review":"pending"}
+{"competency_id":"W40-K004","topic_id":"W40","title":"추가 조사 보고","status":"draft","source_review":"pending"}
