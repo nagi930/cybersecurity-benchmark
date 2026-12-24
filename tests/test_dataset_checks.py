@@ -28,3 +28,8 @@ class DatasetTests(unittest.TestCase):
     def test_unverified(self):
         self.e[0]["status"]="draft"
         self.assertIn("unverified evidence: e",self.check())
+    def test_transitive_foreign_scenario(self):
+        self.e[0].update(kind="derived_inference",premise_ids=["middle"])
+        self.e.append(dict(evidence_id="middle",kind="derived_inference",premise_ids=["foreign"],status="verified"))
+        self.e.append(dict(evidence_id="foreign",kind="scenario_fact",item_id="other",status="verified"))
+        self.assertIn("foreign scenario evidence: q/foreign",self.check())
