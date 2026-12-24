@@ -6,7 +6,7 @@ from difflib import SequenceMatcher
 # A "...하면 N점" segment is a lower alternative score, not an additional part.
 PART = re.compile(r"(\d+)점(?!\s*:)")
 SHORTHAND = re.compile(r"(?<![가-힣])각각?\s*\d+점")
-PLACEHOLDER = re.compile(r"PENDING|TODO|TBD|검토 예정|검토 필요", re.IGNORECASE)
+PLACEHOLDER = re.compile(r"\b(?:PENDING|TODO|TBD)\b|검토 예정|검토 필요")
 CIRCULAR_RATIO = 0.9
 
 def _parts(description):
@@ -32,6 +32,9 @@ def quality_issues(answers, evidence):
     issues = []
     by_id = {r["evidence_id"]: r for r in evidence}
     for r in evidence:
+        # Scenario facts quote case data, where such words are ordinary content.
+        if r["kind"] == "scenario_fact":
+            continue
         if PLACEHOLDER.search(r.get("quote", "")) or PLACEHOLDER.search(r["statement"]):
             issues.append(f"placeholder evidence: {r['evidence_id']}")
     for row in answers:
