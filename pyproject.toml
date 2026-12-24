@@ -9,6 +9,7 @@ requires-python = ">=3.10"
 dependencies = ["jsonschema>=4.18,<5"]
 
 [project.scripts]
+cyberbench = "cyberbench.run_cli:main"
 cyberbench-validate = "cyberbench.validation:main"
 cyberbench-validate-dataset = "cyberbench.dataset_cli:main"
 
