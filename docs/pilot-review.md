@@ -119,3 +119,10 @@ AI authored. 22 drafts cover E15 (Active Directory), E20 (WSH and Python), E24 (
 - Product items state the product terms they rely on inside the scenario. A user of each product must confirm those terms and the answers.
 - Falcon identifiers come from a Panther schema page, and SentinelOne statuses from a community PowerShell module. SentinelOne IR Handbook quotes come from a search excerpt of the November 2021 edition, because the page refused fetching. None of these is current vendor documentation.
 - Statements that still need a source or lab check: Storyline separation across scheduled tasks, whether a false positive verdict lifts a quarantine, Falcon behaviour after a sensor reinstall, directory replication rights abuse, the Python virtual environment launcher on Windows, and default Triage contents.
+
+## 2026-12-24 first common batch
+
+AI authored. 36 drafts cover C01 (principles), C02 and C03 (networking), C04 (DNS), C05 (TLS and PKI), C06 (identity), C07 (cryptography) and C08 (signatures). Item ids start with `COM-`. Levels: EL1 6, EL2 11, EL3 13, EL4 6. Verdicts: concept 17, confirmed 2, refuted 6, mixed 10, insufficient 1.
+
+- Quotes come from fetched RFC, NIST and Microsoft pages read through a page summarizer. Section numbers must be checked by hand.
+- Statements that still need a source or lab check: silent drops of asymmetric SYN/ACK by stateful firewalls, client behaviour with a missing intermediate certificate, DNS prefetch by mail clients, and the practice of backdating a revocation date.
