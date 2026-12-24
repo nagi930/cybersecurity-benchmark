@@ -9,6 +9,7 @@ from .grade_runner import grade_run
 from .calibration_runner import calibrate
 from .dataset_cli import validate_bundle
 from .client import ClientError, client_from_config
+from .control import CONTROLS, write_control
 from .report import build_report, markdown
 from .storage import read_log, write_json
 
@@ -36,6 +37,18 @@ def load_config(path):
         raise ValueError("invalid api_key_env")
     return cfg
 
+def select(questions,path):
+    """Keep only the listed items, in question order."""
+    if path is None:
+        return questions
+    wanted=json.loads(path.read_text(encoding="utf-8"))
+    if not isinstance(wanted,list) or not wanted or len(set(wanted))!=len(wanted):
+        raise ValueError("item list must be a non-empty JSON array of unique IDs")
+    missing=set(wanted)-{q["item_id"] for q in questions}
+    if missing:
+        raise ValueError("unknown items: "+", ".join(sorted(missing)))
+    return [q for q in questions if q["item_id"] in set(wanted)]
+
 def main():
     p=argparse.ArgumentParser()
     sub=p.add_subparsers(dest="command",required=True)
@@ -46,6 +59,7 @@ def main():
             cmd.add_argument("--questions",type=Path,required=True)
             cmd.add_argument("--output",type=Path,required=True)
             cmd.add_argument("--limit",type=int)
+            cmd.add_argument("--items",type=Path,help="JSON array of item IDs")
     cmd=sub.add_parser("grade")
     cmd.add_argument("--config",type=Path,required=True)
     cmd.add_argument("--root",type=Path,default=Path.cwd())
@@ -61,13 +75,22 @@ def main():
     cmd=sub.add_parser("report")
     for name in ("questions","responses","grades","output"):
         cmd.add_argument("--"+name,type=Path,required=True)
+    cmd.add_argument("--items",type=Path,help="JSON array of item IDs")
+    cmd=sub.add_parser("control",help="write fixed non-answers for grading")
+    cmd.add_argument("--kind",choices=sorted(CONTROLS),required=True)
+    cmd.add_argument("--questions",type=Path,required=True)
+    cmd.add_argument("--items",type=Path,help="JSON array of item IDs")
+    cmd.add_argument("--output",type=Path,required=True)
     args=p.parse_args()
     try:
+        if args.command=="control":
+            print(write_control(select(load_records(args.questions),args.items),args.kind,args.output))
+            return 0
         if args.command=="report":
             for path in (args.responses,args.grades):
                 if not path.exists():
                     raise ValueError(f"missing file: {path}")
-            report=build_report(load_records(args.questions),read_log(args.responses),read_log(args.grades))
+            report=build_report(select(load_records(args.questions),args.items),read_log(args.responses),read_log(args.grades))
             args.output.mkdir(parents=True,exist_ok=True)
             write_json(args.output/"report.json",report)
             (args.output/"report.md").write_text(markdown(report),encoding="utf-8")
@@ -94,7 +117,7 @@ def main():
             client=client_from_config(cfg)
             print(grade_run(client,cfg["model"],load_records(args.questions),load_records(args.answers),load_records(args.evidence),read_log(args.responses),args.output,cfg.get("max_tokens",4096),cfg.get("structured_output",False),cfg.get("concurrency",1)))
         else:
-            rows=load_records(args.questions)
+            rows=select(load_records(args.questions),args.items)
             if args.limit is not None:
                 if args.limit<1:
                     raise ValueError("limit must be positive")

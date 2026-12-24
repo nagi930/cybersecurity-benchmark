@@ -2,7 +2,27 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
-from cyberbench.run_cli import load_config
+from cyberbench.control import write_control
+from cyberbench.run_cli import load_config, select
+
+class SelectionTests(unittest.TestCase):
+    def test_discrimination_items(self):
+        pilot=Path(__file__).resolve().parents[1]/"dataset/pilot"
+        questions=[json.loads(l) for l in (pilot/"questions.jsonl").read_text(encoding="utf-8").splitlines()]
+        chosen=select(questions,pilot/"discrimination_items.json")
+        self.assertEqual(len(chosen),15)
+        self.assertEqual({q["level"] for q in chosen},{"EL1","EL2","EL3","EL4","EL5"})
+        with tempfile.TemporaryDirectory() as tmp:
+            path=write_control(chosen,"hedge",tmp)
+            self.assertEqual(len(path.read_text(encoding="utf-8").splitlines()),15)
+            with self.assertRaises(FileExistsError):
+                write_control(chosen,"hedge",tmp)
+    def test_unknown_item(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path=Path(tmp)/"items.json"
+            path.write_text('["missing"]')
+            with self.assertRaisesRegex(ValueError,"unknown items"):
+                select([dict(item_id="q")],path)
 
 class ConfigTests(unittest.TestCase):
     def setUp(self):
