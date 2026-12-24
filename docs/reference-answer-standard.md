@@ -21,3 +21,13 @@ For EL3–EL5, the reference must explain the mechanism connecting each relevant
 ## 질문 중심 답안 작성 기준 (우선 적용)
 
 이 절은 앞선 고정 구조 예시보다 우선한다. 첫 문단에서 질문의 핵심 결론 또는 정의를 직접 제시한다. 헤더는 필요한 경우에만 사용하며 '종합 판단', '기술적 원리', '판단 한계' 같은 일반적인 분류 대신 해당 문항의 기술적 쟁점을 나타낸다. EL1은 정확한 정의, EL2는 작동 원리와 조건, EL3은 데이터 해석, EL4는 근거 기반 판단, EL5는 통합 분석과 필요한 대응을 중심으로 한다. 질문에 없는 대응 절차나 형식적 경쟁 가설을 강제하지 않는다. 관측 사실을 반복하기보다 증거가 결론을 지지하는 이유와 판정을 바꿀 증거를 설명한다. Markdown 표와 ASCII 도식은 실제 reference_answer 문자열에 저장하되 본문과 불필요하게 중복하지 않는다. 도식이나 분량 자체는 채점하지 않는다. 배점은 핵심 역량과 오류의 중요도에 비례하도록 설계하며 결론과 근거를 구분한다. 기존 calibration과 연결된 배점을 바꾸면 기대 점수도 재검토한다. 중대한 오류는 별도 기록하고 일반 점수로 상쇄된 것으로 간주하지 않는다. 기존 37개 수정 문항은 이 기준으로 다시 검토하며 최종 승인은 원자료 및 채점 검증 후에만 가능하다.
+
+## Question-led answer standard (supersedes fixed section templates)
+
+- Begin with the direct answer to the actual question, including scope and decisive reason where relevant. No mandatory introductory heading or repeated conclusion.
+- Use content-specific headings that communicate the technical issue, not generic labels such as judgment, principle, limitation or investigation. Short factual answers need no headings.
+- Explain how evidence supports the conclusion; distinguish observations, inference, assumptions and policy. Compare plausible alternatives only when relevant, and explain what evidence would change the judgment.
+- Use Markdown tables and fenced text diagrams only when they add clarity. Store them directly in reference_answer. Do not require candidates to reproduce formatting.
+- Tailor depth to the question and evaluation level. Do not add unrelated incident response or arbitrary length requirements.
+- Allocate criterion points according to substantive importance, with explicit partial-credit conditions. Separate critical errors from raw score; a correct unsupported conclusion must not earn all reasoning points. Recalibrate any changed rubric before approval.
+- Review question, scenario, answer, rubric and evidence together. Check each example against the actual scenario, each criterion's partial-credit sum against its maximum, and all added technical claims against sources before approval. Draft revision is not source verification.
