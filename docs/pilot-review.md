@@ -133,7 +133,7 @@ AI authored. 35 drafts cover C09 (encoding), C10 (ATT&CK), C11 and C12 (vulnerab
 
 - CVSS, EPSS, KEV, backporting and ECS quotes come from search excerpts, not full page reads. The CVSS guide quote is a section title, and the RFC 4648 quote must be compared with the RFC text.
 - The EPSS definition is cited from CERT/CC and CMS pages because the FIRST page was not opened.
-- C10-004 states that ATT&CK v17 used the name Defense Evasion. The version in which the name changed must be confirmed.
+- C10-004: resolved on 2026-12-25. ATT&CK v18.1 still used Defense Evasion and v19.2 uses Stealth.
 
 ## 2026-12-24 third common batch
 
@@ -142,3 +142,16 @@ AI authored. 39 drafts cover C17 (time), C18 (correlation), C19 (collection gaps
 - The NIST SP 800-92 and ODNI quotes come from search excerpts. Compare their wording and section numbers with the originals.
 - Many items in this batch rest on the scenario alone and cite no external source. Reviewers should check that each scenario supports its verdict.
 - C24-003 and C25-003 (EL5) give example deadlines and an example 30 day watch period. Legal notification duties are left to the legal owner and are not stated as law.
+
+## 2026-12-25 source check
+
+An AI pass over all 328 quoted source records. `docs/source-check.csv` lists how each one was checked.
+
+- 189 confirmed: 89 by text match in official documentation repositories, 65 in RFC text, 10 in the official ATT&CK STIX data and 25 through a page reader. Page reader results rely on a summarizer and are weaker than a text match.
+- 139 not rechecked in this pass. Their evidence status is now `draft` instead of `verified`. They include the CWE, AWS WAF, Defender for Endpoint, Falcon, SentinelOne and Trellix quotes.
+- Corrected the addresses of events 4698, 4732 and 1102, which pointed to the pages of events 4697, 4731 and 1100. Replaced localized and retired Microsoft addresses.
+- The ODNI page is gone. The records now cite the archived ICD 203 with its section numbers.
+- The PowerShell execution policy page has new wording. PS-POLICY now quotes it.
+- COM-C10-004 and EDR-E25-001 now state that ATT&CK v19 renamed TA0005 to Stealth and split part of it into Defense Impairment (TA0112). The scenario, answer, rubric and two probes of C10-004 changed.
+
+A quote match shows that the text exists. It does not show that the source supports the answer. A human reviewer must still judge that.

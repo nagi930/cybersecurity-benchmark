@@ -1,0 +1,329 @@
+evidence_id,source_id,check,locator,url
+AD-TRANSITIVE,MS-ADTRUST,pending,Transitive trusts,https://learn.microsoft.com/en-us/entra/identity/domain-services/concepts-forest-trust
+AD-TRUSTDIR,MS-ADTRUST,pending,Trust types,https://learn.microsoft.com/en-us/entra/identity/domain-services/concepts-forest-trust
+AMCACHE-PRESENCE,MS-IRGUIDE,pending,AmCache,https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/microsoft-brand/documents/IR-Guidebook-Final.pdf
+APACHE-LOG,APACHE-LOG-CONFIG,pending,Custom Log Formats,https://httpd.apache.org/docs/2.4/mod/mod_log_config.html
+ATT-PROCEDURE,ATTACK-FAQ,pending,Procedures,https://attack.mitre.org/resources/faq/
+ATT-TACTIC,ATTACK-FAQ,pending,Tactics,https://attack.mitre.org/resources/faq/
+ATT-TECHNIQUE,ATTACK-FAQ,pending,Techniques,https://attack.mitre.org/resources/faq/
+AWS-ACTION,AWS-WAF-LOG,pending,action,https://docs.aws.amazon.com/waf/latest/developerguide/logging-fields.html
+AWS-COUNT,AWS-WAF-LOG,pending,nonTerminatingMatchingRules,https://docs.aws.amazon.com/waf/latest/developerguide/logging-fields.html
+AWS-DEFAULT,AWS-WAF-LOG,pending,terminatingRuleId,https://docs.aws.amazon.com/waf/latest/developerguide/logging-fields.html
+AWS-OVERSIZE,AWS-WAF-OVERSIZE,pending,Component inspection size limits,https://docs.aws.amazon.com/waf/latest/developerguide/waf-oversize-request-components.html
+AWS-REQID,AWS-WAF-LOG,pending,requestId,https://docs.aws.amazon.com/waf/latest/developerguide/logging-fields.html
+AWS-RULETYPE,AWS-WAF-LOG,pending,terminatingRuleType,https://docs.aws.amazon.com/waf/latest/developerguide/logging-fields.html
+AWS-STOP,AWS-WAF-LOG,pending,terminatingRuleMatchDetails,https://docs.aws.amazon.com/waf/latest/developerguide/logging-fields.html
+AZ-ACTION,AZ-WAF-TABLE,pending,Action,https://learn.microsoft.com/azure/azure-monitor/reference/tables/agwfirewalllogs
+AZ-MATCHED,AZ-WAF-MODE,pending,Logging / action,https://learn.microsoft.com/azure/web-application-firewall/ag/web-application-firewall-logs
+AZ-MODE,AZ-WAF-MODE,pending,Logging / action,https://learn.microsoft.com/azure/web-application-firewall/ag/web-application-firewall-logs
+AZ-TRANSACTION,AZ-WAF-REF,pending,transactionId,https://learn.microsoft.com/en-us/azure/application-gateway/monitor-application-gateway-reference
+AZ-WARNSCORE,AZ-WAF-RULES,pending,Anomaly scoring,https://learn.microsoft.com/en-us/azure/web-application-firewall/ag/application-gateway-crs-rulegroups-rules
+CAPEC-DEF,CWE-FAQ,pending,CWE and CAPEC,https://cwe.mitre.org/about/faq.html
+CERT-WILDCARD,RFC9525,pending,6.3,https://www.rfc-editor.org/rfc/rfc9525.html
+CMD-BACKSLASH,MS-CMDPARSE,pending,Rules,https://learn.microsoft.com/en-us/cpp/c-language/parsing-c-command-line-arguments
+CMD-QUOTE,MS-CMDPARSE,pending,Rules,https://learn.microsoft.com/en-us/cpp/c-language/parsing-c-command-line-arguments
+CS-AID,PANTHER-FDR,pending,aid,https://docs.panther.com/data-onboarding/supported-logs/crowdstrike/falcon-data-replicator
+CS-COMPOSITE,CS-ALERTS,pending,PatchEntitiesAlertsV3,https://developer.crowdstrike.com/api-reference/collections/alerts/
+CS-CONFIDENCE,CS-DETECTS,pending,max_confidence,https://developer.crowdstrike.com/api-reference/collections/detects/
+CS-CONTAIN,CS-HOSTS,pending,PerformActionV2,https://developer.crowdstrike.com/api-reference/collections/hosts/
+CS-CONTAINSTATE,CS-HOSTS,pending,status,https://developer.crowdstrike.com/api-reference/collections/hosts/
+CS-DETDEPR,CS-DETECTS,pending,Detects,https://developer.crowdstrike.com/api-reference/collections/detects/
+CS-RAWPID,PANTHER-FDR,pending,RawProcessId,https://docs.panther.com/data-onboarding/supported-logs/crowdstrike/falcon-data-replicator
+CS-SEVERITY,CS-DETECTS,pending,max_severity,https://developer.crowdstrike.com/api-reference/collections/detects/
+CS-SHOWUI,CS-ALERTS,pending,show_in_ui,https://developer.crowdstrike.com/api-reference/collections/alerts/
+CS-TARGETPID,PANTHER-FDR,pending,TargetProcessId,https://docs.panther.com/data-onboarding/supported-logs/crowdstrike/falcon-data-replicator
+CSP-MODE,W3C-CSP3,pending,3.2,https://www.w3.org/TR/CSP3/
+CVE-ID,CVE-TERMS,pending,CVE ID,https://www.cve.org/Resources/Media/Archives/OldWebsite/about/terminology.html
+CWE-DEF,CWE-FAQ,pending,What is CWE,https://cwe.mitre.org/about/faq.html
+CWE-VS-CVE,CWE-FAQ,pending,CWE and CVE,https://cwe.mitre.org/about/faq.html
+CWE1336-TEMPLATE,CWE1336,pending,Description,https://cwe.mitre.org/data/definitions/1336.html
+CWE1395-DEP,CWE1395,pending,Description,https://cwe.mitre.org/data/definitions/1395.html
+CWE200-EXPOSE,CWE-TOP25-2024,pending,CWE-200 Description,https://cwe.mitre.org/data/definitions/1430.html
+CWE209-ERROR,CWE209,pending,Description,https://cwe.mitre.org/data/definitions/209.html
+CWE22-PATH,CWE-TOP25-2024,pending,CWE-22 Description,https://cwe.mitre.org/data/definitions/1430.html
+CWE352-INTENT,CWE-TOP25-2024,pending,CWE-352 Description,https://cwe.mitre.org/data/definitions/1430.html
+CWE362-WINDOW,CWE-VIEW1003,pending,CWE-362 Description,https://cwe.mitre.org/data/slices/1003.html
+CWE434-UPLOAD,CWE-TOP25-2024,pending,CWE-434 Description,https://cwe.mitre.org/data/definitions/1430.html
+CWE489-DEBUG,CWE489,pending,Description,https://cwe.mitre.org/data/definitions/489
+CWE502-DESER,CWE-TOP25-2024,pending,CWE-502 Description,https://cwe.mitre.org/data/definitions/1430.html
+CWE532-LOG,CWE-VIEW1003,pending,CWE-532 Description,https://cwe.mitre.org/data/slices/1003.html
+CWE611-XXE,CWE-VIEW1003,pending,CWE-611 Description,https://cwe.mitre.org/data/slices/1003.html
+CWE639-IDOR,CWE-OWASP2017,pending,CWE-639 Description,https://cwe.mitre.org/data/slices/1026.html
+CWE78-OS,CWE-TOP25-2024,pending,CWE-78 Description,https://cwe.mitre.org/data/definitions/1430.html
+CWE79-OUTPUT,CWE-TOP25-2024,pending,CWE-79 Description,https://cwe.mitre.org/data/definitions/1430.html
+CWE79-TYPES,CWE-4.17,pending,CWE-79 Alternate Terms,https://cwe.mitre.org/data/published/cwe_v4.17.pdf
+CWE841-ORDER,CWE841,pending,Description,https://cwe.mitre.org/data/definitions/841.html
+CWE862-MISSING,CWE-TOP25-2024,pending,CWE-862 Description,https://cwe.mitre.org/data/definitions/1430.html
+CWE89-PARAM,CWE89,pending,Potential Mitigations / Parameterization,https://cwe.mitre.org/data/definitions/89.html
+CWE89-SQL,CWE89,pending,Description,https://cwe.mitre.org/data/definitions/89.html
+CWE918-DEST,CWE-TOP25-2024,pending,CWE-918 Description,https://cwe.mitre.org/data/definitions/1430.html
+CWE94-CODE,CWE-TOP25-2024,pending,CWE-94 Description,https://cwe.mitre.org/data/definitions/1430.html
+CWE943-LOGIC,CWE-OWASP2017,pending,CWE-943 Description,https://cwe.mitre.org/data/slices/1026.html
+DEF-1116,MS-DEFTROUBLE,pending,Event ID 1116,https://learn.microsoft.com/en-us/defender-endpoint/troubleshoot-microsoft-defender-antivirus
+DEF-1119,MS-DEFTROUBLE,pending,Event ID 1119,https://learn.microsoft.com/en-us/defender-endpoint/troubleshoot-microsoft-defender-antivirus
+DEF-5001,MS-DEFEVENTS,pending,Event 5001,https://technet.microsoft.com/library/dn913615.aspx
+DEF-5007,MS-DEFEVENTS,pending,Event 5007,https://technet.microsoft.com/library/dn913615.aspx
+DRV-BLOCKLIMIT,MS-DRVBLOCK,pending,Vulnerable driver blocklist,https://learn.microsoft.com/en-us/windows/security/application-security/application-control/app-control-for-business/design/microsoft-recommended-driver-block-rules
+ELASTIC-FP,ELASTIC-LSASS,pending,False positive analysis,https://www.elastic.co/docs/reference/security/prebuilt-rules/rules/windows/credential_access_suspicious_lsass_access_generic
+ELASTIC-GUIDE,ELASTIC-LSASS,pending,Investigation guide,https://www.elastic.co/docs/reference/security/prebuilt-rules/rules/windows/credential_access_suspicious_lsass_access_generic
+ELASTIC-REQ,ELASTIC-LSASS,pending,Setup,https://www.elastic.co/docs/reference/security/prebuilt-rules/rules/windows/credential_access_suspicious_lsass_access_generic
+FETCH-CORS,WHATWG-FETCH,pending,3.3.1 General,https://fetch.spec.whatwg.org/
+FP-DEF,NIST-IDSTEST,pending,False alarms,https://csrc.nist.gov/files/pubs/shared/itlb/itlbul2003-07.pdf
+FP-ENV,NIST-IDSTEST,pending,False alarms,https://csrc.nist.gov/files/pubs/shared/itlb/itlbul2003-07.pdf
+GOOGLEBOT-VERIFY,GOOGLE-CRAWLER,pending,Use command line tools,https://developers.google.com/crawling/docs/crawlers-fetchers/verify-google-requests
+GRAPHQL-ALIAS,GRAPHQL-SPEC,pending,"2 Language, Field Alias",https://spec.graphql.org/September2026/
+GRPC-STATUS,GRPC-HTTP2,pending,Responses,https://github.com/grpc/grpc/blob/master/doc/PROTOCOL-HTTP2.md
+HASH-COLLISION,NIST-HASH,pending,FIPS 186-5,https://csrc.nist.gov/glossary/term/hash_function
+HASH-ONEWAY,NIST-HASH,pending,FIPS 186-5,https://csrc.nist.gov/glossary/term/hash_function
+HTML-DOM,WHATWG-HTML,pending,1.10,https://html.spec.whatwg.org/
+HTML-ELEMENTS,WHATWG-HTML,pending,1.10,https://html.spec.whatwg.org/
+HTML-ORIGIN,WHATWG-HTML,pending,7.1.1 Origins,https://html.spec.whatwg.org/
+HTML-STORAGE-SCOPE,WHATWG-HTML,pending,12.1 Introduction,https://html.spec.whatwg.org/
+HX-IOCALERT,HX-APPLIANCE,pending,Overview,https://docs.trellix.com/docs/how-trellix-appliance-alerts-become-endpoint-security-hx-alerts
+HX-NOTONE,HX-APPLIANCE,pending,Alert disparity,https://docs.trellix.com/docs/how-trellix-appliance-alerts-become-endpoint-security-hx-alerts
+HX-PRSEXC,HX-FPREPORT,pending,Determine alert type,https://support.trellix.com/s/article/000001802?language=en_US
+HX-REQNOT,HX-REQCONTAIN,pending,Request containment,https://docs.trellix.com/docs/request-containment-of-a-host-endpoint-2
+HX-SNAPSHOT,HX-TRIAGE,pending,Triages,https://docs.trellix.com/docs/triages
+KR-PIPA39,KR-PIPA-DECREE,pending,제39조제1항,https://law.go.kr/lsLinkCommonInfo.do?lspttninfSeq=67073
+KR-PIPA40,CIO-PIPA40,pending,시행령 제40조제1항제3호,https://www.cio.com/article/3801998/강은성의-보안-아키텍트-개인정보-유출-사고-시-할-일.html
+LP-DEF,NIST-LEASTPRIV,pending,CNSSI 4009-2022,https://csrc.nist.gov/glossary/term/least_privilege
+MDE-INACTIVE,MDE-SENSOR,pending,Inactive devices,https://learn.microsoft.com/en-us/defender-endpoint/fix-unhealthy-sensors
+MDE-ISOLATE,MDE-DEVICE,pending,Isolate devices,https://learn.microsoft.com/en-us/defender-endpoint/respond-machine-alerts
+MDE-ISORETRY,MDE-DEVICE,pending,Isolate devices,https://learn.microsoft.com/en-us/defender-endpoint/respond-machine-alerts
+MDE-NODATA,MDE-SENSOR,pending,No sensor data,https://learn.microsoft.com/en-us/defender-endpoint/fix-unhealthy-sensors
+MDE-PENDING,MDE-FILE,pending,Action center,https://learn.microsoft.com/en-us/defender-endpoint/respond-file-alerts
+MDE-STOPQ,MDE-FILE,pending,Stop and quarantine,https://learn.microsoft.com/en-us/defender-endpoint/respond-file-alerts
+MODSEC-DETECTION,MODSEC-V3,pending,SecRuleEngine,https://github.com/owasp-modsecurity/ModSecurity/wiki/Reference-Manual-(v3.x)
+MODSEC-PHASES,MODSEC-V2,pending,Processing Phases,https://github.com/owasp-modsecurity/ModSecurity/wiki/Reference-Manual-(v2.x)
+MODSEC-RESPBODY,MODSEC-V2,pending,SecResponseBodyAccess,https://github.com/owasp-modsecurity/ModSecurity/wiki/Reference-Manual-(v2.x)
+MODSEC-URLDECODEUNI,MODSEC-V2,pending,urlDecodeUni,https://github.com/owasp-modsecurity/ModSecurity/wiki/Reference-Manual-(v2.x)
+NGINX-LOG,NGINX-LOG-MODULE,pending,$msec,https://nginx.org/en/docs/http/ngx_http_log_module.html
+NGINX-VHOST,NGINX-REQUEST,pending,Name-based virtual servers,https://nginx.org/en/docs/http/request_processing.html
+OIDC-AUD,OIDC-CORE,pending,2,https://openid.net/specs/openid-connect-core-1_0.html
+OTP-PHISH,SP800-63B,pending,3.1.5,https://pages.nist.gov/800-63-4/sp800-63b.html
+OWASP-CREDTYPES,OWASP-STUFFING,pending,Introduction,https://cheatsheetseries.owasp.org/cheatsheets/Credential_Stuffing_Prevention_Cheat_Sheet.html
+PF-EIGHT,VELO-EXEC,pending,Prefetch,https://docs.velociraptor.app/docs/forensic/evidence_of_execution/
+PF-SERVER,MS-IRGUIDE,pending,Prefetch,https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/microsoft-brand/documents/IR-Guidebook-Final.pdf
+PROC-QLIMITED,SYSMON-COMMUNITY,pending,Access rights,https://techbrunch.github.io/WebSysmonCommunityGuide/process-access
+PROC-READMEM,SPLUNK-LSASS,pending,GrantedAccess,https://www.splunk.com/en_us/blog/security/you-bet-your-lsass-hunting-lsass-access.html
+PROC-VMREAD,SYSMON-COMMUNITY,pending,Access rights,https://techbrunch.github.io/WebSysmonCommunityGuide/process-access
+PW-SALT,SP800-63B,pending,3.1.1.2,https://pages.nist.gov/800-63-4/sp800-63b.html
+PY-C,PY-CMDLINE,pending,-c,https://docs.python.org/3/using/cmdline.html
+PY-M,PY-CMDLINE,pending,-m,https://docs.python.org/3/using/cmdline.html
+REG-HIVEFILES,MS-REGADV,pending,Registry hives,https://support.microsoft.com/en-us/kb/256986
+REG-USERFIRST,MS-REGSTRUCT,pending,HKEY_CLASSES_ROOT,https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2003/cc776231(v=ws.10)
+RISK-DEF,NIST-RISK,pending,CNSSI 4009,https://csrc.nist.gov/glossary/term/risk
+RMM-AUDIT,CISA-RMM,pending,Mitigations,https://www.cisa.gov/ncas/alerts/aa23-025a
+RMM-PORTABLE,CISA-RMM,pending,Portable executables,https://www.cisa.gov/ncas/alerts/aa23-025a
+S1-KILL,S1-HANDBOOK,pending,Mitigation actions,https://www.sentinelone.com/wp-content/uploads/2022/04/SentinelOne-IR-Handbook.pdf
+S1-MITSTATUS,S1-THREATPARAM,pending,mitigationStatuses,https://celerium.github.io/SentinelOne-PowerShellWrapper/site/Threats/Get-SentinelOneThreats.html
+S1-REMEDIATE,S1-HANDBOOK,pending,Mitigation actions,https://www.sentinelone.com/wp-content/uploads/2022/04/SentinelOne-IR-Handbook.pdf
+S1-ROLLBACK,S1-HANDBOOK,pending,Mitigation actions,https://www.sentinelone.com/wp-content/uploads/2022/04/SentinelOne-IR-Handbook.pdf
+S1-VERDICT,S1-THREATPARAM,pending,analystVerdicts,https://celerium.github.io/SentinelOne-PowerShellWrapper/site/Threats/Get-SentinelOneThreats.html
+SHIM-INTERACT,MANDIANT-EXEC,pending,ShimCache,https://cloud.google.com/blog/topics/threat-intelligence/execute
+SIGMA-FP,SIGMA-RULES,pending,falsepositives,https://sigmahq.io/docs/basics/rules.html
+SIGMA-LEVEL,SIGMA-RULES,pending,level,https://sigmahq.io/docs/basics/rules.html
+SIGMA-LOGSOURCE,SIGMA-RULES,pending,logsource,https://sigmahq.io/docs/basics/rules.html
+SIGMA-MAP,PYSIGMA-PIPE,pending,Processing Pipelines,https://sigmahq-pysigma.readthedocs.io/en/v1.0.0/_sources/Processing_Pipelines.rst.txt
+STORAGE-SCOPE,WHATWG-HTML,pending,12.1 Introduction,https://html.spec.whatwg.org/
+VULN-DEF,NIST-VULN,pending,FIPS 200,https://csrc.nist.gov/glossary/term/vulnerability
+W4625-BADPWD,MS-4625,pending,Status codes,https://learn.microsoft.com/windows/security/threat-protection/auditing/event-4625
+W4625-NOUSER,MS-4625,pending,Status codes,https://learn.microsoft.com/windows/security/threat-protection/auditing/event-4625
+W4657-SACL,MS-4657,pending,Event Description,https://learn.microsoft.com/windows/security/threat-protection/auditing/event-4657
+W4769-DC,MS-4769,pending,Event Description,https://learn.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4769
+W4776-WHERE,MS-4776,pending,Event Description,https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4776
+WAF-W06-002-E,XML10,pending,3,https://www.w3.org/TR/xml/
+WIN-DENYONLY,MS-ACCESSCHECK2,pending,deny-only SIDs,https://learn.microsoft.com/en-us/archive/blogs/larryosterman/access-checks-part-2
+WIN-EVENT41,MS-EVENT41,pending,Title,https://support.Microsoft.com/kb/2028504
+WIN-SVCDLL,MS-SVCHOST,pending,Overview,https://learn.microsoft.com/en-us/windows/application-management/svchost-service-refactoring
+WIN-SVCSPLIT,MS-SVCHOST,pending,Separating SvcHost services,https://learn.microsoft.com/en-us/windows/application-management/svchost-service-refactoring
+WIN-UACTOKENS,MS-UAC,pending,Logon process,https://learn.microsoft.com/en-us/windows/security/application-security/application-control/user-account-control/how-it-works
+ATT-ENCRYPT,ATTACK-T1486,ATT&CK STIX data,Description,https://attack.mitre.org/techniques/T1486/
+ATT-EXFILC2,ATTACK-T1041,ATT&CK STIX data,Description,https://attack.mitre.org/techniques/T1041/
+ATT-HOLLOW,ATTACK-T1055-012,ATT&CK STIX data,Description,https://attack.mitre.org/techniques/T1055/012/
+ATT-RECOVERY,ATTACK-T1490,ATT&CK STIX data,Description,https://attack.mitre.org/techniques/T1490/
+ATT-RUNDLL,ATTACK-T1218-011,ATT&CK STIX data,Description,https://attack.mitre.org/techniques/T1218/011/
+ATT-SMB,ATTACK-T1021-002,ATT&CK STIX data,Description,https://attack.mitre.org/techniques/T1021/002/
+ATT-SPLIT,ATTACK-STIX20,ATT&CK STIX data,x-mitre-tactic TA0112,https://github.com/mitre-attack/attack-stix-data/blob/master/enterprise-attack/enterprise-attack-20.2.json
+ATT-STAGED,ATTACK-T1074,ATT&CK STIX data,Description,https://attack.mitre.org/techniques/T1074/
+ATT-SVCEXEC,ATTACK-T1569-002,ATT&CK STIX data,Description,https://attack.mitre.org/techniques/T1569/002/
+RMM-ATTACK,ATTACK-T1219,ATT&CK STIX data,Description,https://attack.mitre.org/techniques/T1219/
+B64-DEF,RFC4648,RFC text,4,https://www.rfc-editor.org/rfc/rfc4648.html
+CERT-VALIDITY,RFC5280,RFC text,4.1.2.5,https://www.rfc-editor.org/rfc/rfc5280.html
+COOKIE-EXPIRY,RFC6265,RFC text,4.1.2.2,https://www.rfc-editor.org/rfc/rfc6265.txt
+COOKIE-HTTPONLY,RFC6265,RFC text,4.1.2.6,https://www.rfc-editor.org/rfc/rfc6265.txt
+COOKIE-SECURE,RFC6265,RFC text,4.1.2.5,https://www.rfc-editor.org/rfc/rfc6265.txt
+DNS-AUTH,RFC1034,RFC text,2.4,https://www.rfc-editor.org/rfc/rfc1034.html
+DNS-CNAME,RFC1034,RFC text,3.6.2,https://www.rfc-editor.org/rfc/rfc1034.html
+DNS-NXDOMAIN,RFC1034,RFC text,4.3.1,https://www.rfc-editor.org/rfc/rfc1034.html
+DNS-RECURSIVE,RFC1034,RFC text,4.3.1,https://www.rfc-editor.org/rfc/rfc1034.html
+DNS-TTL,RFC1034,RFC text,3.6,https://www.rfc-editor.org/rfc/rfc1034.html
+IP-PRIVATE,RFC1918,RFC text,3,https://www.rfc-editor.org/rfc/rfc1918.html
+IP-PRIVNOROUTE,RFC1918,RFC text,3,https://www.rfc-editor.org/rfc/rfc1918.html
+IP6-LINKLOCAL,RFC4291,RFC text,2.4,https://www.rfc-editor.org/rfc/rfc4291.html
+IP6-ZEROS,RFC4291,RFC text,2.2,https://www.rfc-editor.org/rfc/rfc4291.html
+JWT-ALG,RFC8725,RFC text,3.1,https://www.rfc-editor.org/rfc/rfc8725.html
+JWT-AUD,RFC8725,RFC text,3.9,https://www.rfc-editor.org/rfc/rfc8725.html
+JWT-EXP,RFC7519,RFC text,4.1.4,https://www.rfc-editor.org/info/rfc7519/
+NAPT-DEF,RFC3022,RFC text,Abstract,https://www.rfc-editor.org/rfc/rfc3022.html
+OAUTH-TOKEN,RFC6749,RFC text,1.4,https://www.rfc-editor.org/info/rfc6749/
+RFC-ORDER,RFC3227,RFC text,2.1 Order of Volatility,https://www.rfc-editor.org/rfc/rfc3227.html
+RFC-SHUTDOWN,RFC3227,RFC text,2.2 Things to avoid,https://www.rfc-editor.org/rfc/rfc3227.html
+RFC3986-CHARSET,RFC3986,RFC text,1.2.1,https://www.rfc-editor.org/rfc/rfc3986.html
+RFC3986-FRAGMENT,RFC3986,RFC text,3.5,https://www.rfc-editor.org/rfc/rfc3986.html
+RFC3986-IDENTIFICATION,RFC3986,RFC text,1.2.2,https://www.rfc-editor.org/rfc/rfc3986.html
+RFC6585-429,RFC6585,RFC text,4,https://www.rfc-editor.org/rfc/rfc6585.html
+RFC7239-W11,RFC7239,RFC text,8.1,https://www.rfc-editor.org/rfc/rfc7239.html
+RFC9110-200,RFC9110,RFC text,15.3.1,https://www.rfc-editor.org/rfc/rfc9110.html#section-15.3.1
+RFC9110-METHOD,RFC9110,RFC text,9.1 Table 4,https://www.rfc-editor.org/rfc/rfc9110.html#section-15.3.1
+RFC9110-SAFE,RFC9110,RFC text,9.2.1,https://www.rfc-editor.org/rfc/rfc9110.html#section-15.3.1
+RFC9111-AGE,RFC9111,RFC text,5.1,https://www.rfc-editor.org/rfc/rfc9111.html
+RFC9111-PRIVATE,RFC9111,RFC text,5.2.2.7,https://www.rfc-editor.org/rfc/rfc9111.html
+RFC9111-STALE,RFC9111,RFC text,4.2.4,https://www.rfc-editor.org/rfc/rfc9111.html
+RFC9112-BOTH,RFC9112,RFC text,6.3,https://www.rfc-editor.org/rfc/rfc9112.html
+RFC9113-STREAM,RFC9113,RFC text,2,https://www.rfc-editor.org/rfc/rfc9113.html
+RFC9113-TRANSPORT,RFC9113,RFC text,2,https://www.rfc-editor.org/rfc/rfc9113.html
+RFC9114-PRIOR,RFC9114,RFC text,1.1,https://www.rfc-editor.org/rfc/rfc9114.html
+RFC9114-TRANSPORT,RFC9114,RFC text,1.2,https://www.rfc-editor.org/rfc/rfc9114.html
+TCP-ESTAB,RFC9293,RFC text,3.3.2,https://www.rfc-editor.org/rfc/rfc9293.html
+TCP-RETX,RFC9293,RFC text,3.8,https://www.rfc-editor.org/rfc/rfc9293.html
+TCP-STREAM,RFC9293,RFC text,2.2,https://www.rfc-editor.org/rfc/rfc9293.html
+TIME-OFFSET,RFC3339,RFC text,4.2,https://www.rfc-editor.org/rfc/rfc3339.html
+TIME-Z,RFC3339,RFC text,2,https://www.rfc-editor.org/rfc/rfc3339.html
+TLS-AUTH,RFC8446,RFC text,1,https://www.rfc-editor.org/rfc/rfc8446.html
+TLS-CONF,RFC8446,RFC text,1,https://www.rfc-editor.org/rfc/rfc8446.html
+TLS-LENGTH,RFC8446,RFC text,1,https://www.rfc-editor.org/rfc/rfc8446.html
+UDP-NOGUAR,RFC768,RFC text,Introduction,https://www.rfc-editor.org/rfc/rfc768.html
+UTF8-INVALID,RFC3629,RFC text,3,https://www.rfc-editor.org/rfc/rfc3629.html
+UTF8-LEN,RFC3629,RFC text,3,https://www.rfc-editor.org/rfc/rfc3629.html
+WAF-W01-002-E1,RFC9110,RFC text,15.5.5,https://www.rfc-editor.org/rfc/rfc9110.html#section-15.3.1
+WAF-W01-002-E401,RFC9110,RFC text,15.5.2,https://www.rfc-editor.org/rfc/rfc9110.html#section-15.3.1
+WAF-W01-002-E403,RFC9110,RFC text,15.5.4,https://www.rfc-editor.org/rfc/rfc9110.html#section-15.3.1
+WAF-W01-005-IDEM,RFC9110,RFC text,9.2.2,https://www.rfc-editor.org/rfc/rfc9110.html#section-15.3.1
+WAF-W01-005-SAFE,RFC9110,RFC text,9.2.1,https://www.rfc-editor.org/rfc/rfc9110.html#section-15.3.1
+WAF-W02-001-E,RFC9112,RFC text,2.1,https://www.rfc-editor.org/rfc/rfc9112.html
+WAF-W02-002-E,RFC9112,RFC text,2.1–2.2,https://www.rfc-editor.org/rfc/rfc9112.html
+WAF-W02-003-E,RFC9112,RFC text,2.2,https://www.rfc-editor.org/rfc/rfc9112.html
+WAF-W04-001-E,RFC3986,RFC text,3,https://www.rfc-editor.org/rfc/rfc3986.html
+WAF-W04-002-E,RFC3986,RFC text,3.3–3.4,https://www.rfc-editor.org/rfc/rfc3986.html
+WAF-W04-003-E,RFC3986,RFC text,5.2,https://www.rfc-editor.org/rfc/rfc3986.html
+WAF-W05-001-E,RFC3986,RFC text,2.1,https://www.rfc-editor.org/rfc/rfc3986.html
+WAF-W06-001-E,RFC8259,RFC text,1,https://www.rfc-editor.org/rfc/rfc8259.html
+WAF-W06-003-E,RFC7578,RFC text,4.1,https://www.rfc-editor.org/rfc/rfc7578.html
+WAF-W06-004-E,RFC8259,RFC text,11,https://www.rfc-editor.org/rfc/rfc8259.html
+WAF-W06-005-E,RFC8259,RFC text,1,https://www.rfc-editor.org/rfc/rfc8259.html
+WS-FRAMES,RFC6455,RFC text,5.1,https://www.rfc-editor.org/info/rfc6455/
+AD-BACKUPOPS,MS-ADPRIV,official repository,Backup Operators,https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/security-best-practices/appendix-b--privileged-accounts-and-groups-in-active-directory
+AD-DOMAINADMINS,MS-ADPRIV,official repository,Domain Admins,https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/security-best-practices/appendix-b--privileged-accounts-and-groups-in-active-directory
+API-ALLOCEX,MS-VIRTUALALLOCEX,official repository,Description,https://learn.microsoft.com/en-us/windows/win32/api/memoryapi/nf-memoryapi-virtualallocex
+API-CPRETURN,MS-CREATEPROCESS,official repository,Return value,https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-createprocessw
+API-LASTERROR,MS-GETLASTERROR,official repository,Remarks,https://learn.microsoft.com/en-us/windows/win32/api/errhandlingapi/nf-errhandlingapi-getlasterror
+API10-CONSUME,OWASP-API-2023,official repository,API10:2023,https://api-security.owasp.org/editions/2023/en/0x11-t10/
+API4-RESOURCE,OWASP-API-2023,official repository,API4:2023,https://api-security.owasp.org/editions/2023/en/0x11-t10/
+API6-FLOW,OWASP-API-2023,official repository,API6:2023,https://api-security.owasp.org/editions/2023/en/0x11-t10/
+API8-CONFIG,OWASP-API-2023,official repository,API8:2023,https://api-security.owasp.org/editions/2023/en/0x11-t10/
+API9-INVENTORY,OWASP-API-2023,official repository,API9:2023,https://api-security.owasp.org/editions/2023/en/0x11-t10/
+CMD-AND,MS-CMD,official repository,&&,https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/cmd
+CMD-C,MS-CMD,official repository,/c,https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/cmd
+CMD-OR,MS-CMD,official repository,||,https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/cmd
+COM-CLSID,MS-CLSID,official repository,CLSIDs,https://learn.microsoft.com/en-us/windows/win32/com/com-class-objects-and-clsids
+CRS-EXCLUDE,CRS-TUNING,official repository,Rule Exclusions,https://coreruleset.org/docs/2-how-crs-works/2-3-false-positives-and-tuning/
+CRS-FP,CRS-TUNING,official repository,False Positives,https://coreruleset.org/docs/2-how-crs-works/2-3-false-positives-and-tuning/
+CRS-LOGFIELDS,CRS-TUNING,official repository,Example log entry,https://coreruleset.org/docs/2-how-crs-works/2-3-false-positives-and-tuning/
+CRS-SCORE,CRS-ANOMALY,official repository,Severity Levels,https://coreruleset.org/docs/2-how-crs-works/2-1-anomaly_scoring/
+CRS-THRESHOLD,CRS-ANOMALY,official repository,How Anomaly Scoring Mode Works,https://coreruleset.org/docs/2-how-crs-works/2-1-anomaly_scoring/
+DLL-APPDIR,MS-DLLSEARCH,official repository,Search order,https://learn.microsoft.com/en-us/windows/win32/dlls/dynamic-link-library-search-order
+DLL-DATAFILE,MS-LOADLIBEX,official repository,LOAD_LIBRARY_AS_DATAFILE,https://learn.microsoft.com/en-us/windows/win32/api/libloaderapi/nf-libloaderapi-loadlibraryexw
+DLL-KNOWN,MS-DLLSEARCH,official repository,Search order,https://learn.microsoft.com/en-us/windows/win32/dlls/dynamic-link-library-search-order
+DLL-MAIN,MS-DLLMAIN,official repository,DLL_PROCESS_ATTACH,https://learn.microsoft.com/en-us/windows/win32/dlls/dllmain
+DRV-CROSS,MS-DRVSIGN,official repository,Exceptions,https://learn.microsoft.com/en-us/windows-hardware/drivers/install/kernel-mode-code-signing-policy--windows-vista-and-later-
+DRV-DEVPORTAL,MS-DRVSIGN,official repository,"Windows 10, version 1607",https://learn.microsoft.com/en-us/windows-hardware/drivers/install/kernel-mode-code-signing-policy--windows-vista-and-later-
+ECS-ORIGINAL,ECS-EVENT18,official repository,event.original,https://www.elastic.co/guide/en/ecs/1.8/ecs-event.html
+GP-ORDER,MS-GPPROC,official repository,Processing order,https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-processing
+GP-REFRESH,MS-GPPROC,official repository,Refresh interval,https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-processing
+LOGON-NOREUSE,MS-LOGONREF,official repository,Column Definitions,https://learn.microsoft.com/windows-server/identity/securing-privileged-access/reference-tools-logon-types
+LOL-SIGNED,LOLBAS-README,official repository,Criteria,https://github.com/LOLBAS-Project/LOLBAS
+LOL-USEFUL,LOLBAS-README,official repository,Criteria,https://github.com/LOLBAS-Project/LOLBAS
+MEM-ALLOCPROT,MS-MEMBASIC,official repository,AllocationProtect,https://learn.microsoft.com/en-us/windows/win32/api/winnt/ns-winnt-memory_basic_information
+MEM-COW,MS-MEMPROT,official repository,PAGE_EXECUTE_WRITECOPY,https://learn.microsoft.com/en-us/windows/win32/memory/memory-protection-constants
+MEM-IMAGE,MS-MEMBASIC,official repository,Type,https://learn.microsoft.com/en-us/windows/win32/api/winnt/ns-winnt-memory_basic_information
+MEM-NX,MS-MEMPROT,official repository,PAGE_READWRITE,https://learn.microsoft.com/en-us/windows/win32/memory/memory-protection-constants
+MEM-PRIVATE,MS-MEMBASIC,official repository,Type,https://learn.microsoft.com/en-us/windows/win32/api/winnt/ns-winnt-memory_basic_information
+NTFS-ATIME,MS-FILETIMES,official repository,File Times,https://learn.microsoft.com/en-us/windows/win32/sysinfo/file-times
+NTFS-MFT,MS-MFT,official repository,Master File Table,https://learn.microsoft.com/en-us/windows/win32/fileio/master-file-table
+NTFS-MFTFREE,MS-MFT,official repository,Master File Table,https://learn.microsoft.com/en-us/windows/win32/fileio/master-file-table
+NTFS-STREAM,MS-STREAMS,official repository,File Streams,https://learn.microsoft.com/en-us/windows/win32/fileio/file-streams
+NTFS-UTC,MS-FILETIMES,official repository,File Times,https://learn.microsoft.com/en-us/windows/win32/sysinfo/file-times
+PATH-83,MS-NAMING,official repository,Short vs. long names,https://learn.microsoft.com/en-us/windows/win32/fileio/naming-a-file
+PATH-DOTS,MS-NAMING,official repository,Relative paths,https://learn.microsoft.com/en-us/windows/win32/fileio/naming-a-file
+PATH-TRAIL,MS-NAMING,official repository,Naming conventions,https://learn.microsoft.com/en-us/windows/win32/fileio/naming-a-file
+PE-CERTNOTLOADED,MS-PEFORMAT,official repository,Certificate Table,https://learn.microsoft.com/en-us/windows/win32/debug/pe-format
+PE-ENTRY,MS-PEFORMAT,official repository,"Optional Header, AddressOfEntryPoint",https://learn.microsoft.com/en-us/windows/win32/debug/pe-format
+PE-TIME,MS-PEFORMAT,official repository,"COFF File Header, TimeDateStamp",https://learn.microsoft.com/en-us/windows/win32/debug/pe-format
+PIPE-DEF,MS-NAMEDPIPE,official repository,Definition,https://learn.microsoft.com/en-us/windows/win32/ipc/named-pipes
+PIPE-REMOTE,MS-NAMEDPIPE,official repository,Network use,https://learn.microsoft.com/en-us/windows/win32/ipc/named-pipes
+PROC-DUP,MS-PROCRIGHTS,official repository,PROCESS_DUP_HANDLE (0x0040),https://learn.microsoft.com/en-us/windows/win32/procthread/process-security-and-access-rights
+PROC-OPENFAIL,MS-OPENPROCESS,official repository,Return value,https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-openprocess
+PROC-WPMFAIL,MS-WRITEPROCMEM,official repository,Return value,https://learn.microsoft.com/en-us/windows/win32/api/memoryapi/nf-memoryapi-writeprocessmemory
+PROC-WRITE,MS-PROCRIGHTS,official repository,PROCESS_VM_WRITE (0x0020),https://learn.microsoft.com/en-us/windows/win32/procthread/process-security-and-access-rights
+PS-GPO,MS-PSEXECPOL,official repository,Group Policy,https://learn.microsoft.com/powershell/module/microsoft.powershell.core/about/about_execution_policies
+PS-POLICY,MS-PSEXECPOL,official repository,Long description,https://learn.microsoft.com/powershell/module/microsoft.powershell.core/about/about_execution_policies
+PS-SCRIPTBLOCK,MS-PSLOG,official repository,Script Block Logging,https://learn.microsoft.com/powershell/module/microsoft.powershell.core/about/about_logging
+REG-RUN,MS-RUNKEY,official repository,Overview,https://learn.microsoft.com/windows/win32/setupapi/run-and-runonce-registry-keys
+SIGN-PUBLISHER,MS-AUTHENTICODE,official repository,Overview,https://learn.microsoft.com/en-us/windows-hardware/drivers/install/authenticode
+SIGN-TIME,MS-TIMESTAMP,official repository,About Cryptographic Time Stamping,https://learn.microsoft.com/en-us/windows/win32/seccrypto/time-stamping-authenticode-signatures
+SVC-AUTO,MS-AUTOSTART,official repository,Overview,https://learn.microsoft.com/en-us/windows/win32/services/automatically-starting-services
+SVC-DB,MS-SCMDB,official repository,Overview,https://learn.microsoft.com/en-us/windows/win32/services/database-of-installed-services
+SVC-LOCALSYSTEM,MS-LOCALSYSTEM,official repository,Overview,https://learn.microsoft.com/en-us/windows/win32/services/localsystem-account
+SYSMON-ACCESS,MS-SYSMON,official repository,Event ID 10,https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon
+SYSMON-CREATE,MS-SYSMON,official repository,Event ID 11,https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon
+SYSMON-DNS,MS-SYSMON,official repository,Event ID 22,https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon
+SYSMON-EXCLUDE,MS-SYSMON,official repository,Event filtering,https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon
+SYSMON-GUID,MS-SYSMON,official repository,Overview,https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon
+SYSMON-NET,MS-SYSMON,official repository,Event ID 3,https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon
+SYSMON-NETOFF,MS-SYSMON,official repository,Event ID 3,https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon
+SYSMON-P1,MS-SYSMON,official repository,Event ID 1,https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon
+SYSMON-REG13,MS-SYSMON,official repository,Event ID 13,https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon
+TASK-S4U,MS-TASKLOGON,official repository,TASK_LOGON_S4U,https://learn.microsoft.com/en-us/windows/Win32/taskschd/principal-logontype
+TIME-ORDER,ECS-EVENT,official repository,event.ingested,https://www.elastic.co/docs/reference/ecs/ecs-event
+TIME-SEQ,ECS-EVENT14,official repository,event.sequence,https://www.elastic.co/guide/en/ecs/1.4/ecs-event.html
+W4688-AUDIT,MS-CMDLINEAUDIT,official repository,Overview,https://learn.microsoft.com/windows-server/identity/ad-ds/manage/component-updates/command-line-process-auditing
+WIN-ACEORDER,MS-ACEORDER,official repository,Preferred order,https://learn.microsoft.com/en-us/windows/win32/secauthz/order-of-aces-in-a-dacl
+WIN-ADJUST,MS-ADJUSTPRIV,official repository,Remarks,https://learn.microsoft.com/windows/win32/api/securitybaseapi/nf-securitybaseapi-adjusttokenprivileges
+WIN-KERNELSHARED,MS-USERKERNEL,official repository,Kernel mode,https://learn.microsoft.com/windows-hardware/drivers/gettingstarted/user-mode-and-kernel-mode
+WIN-MIC,MS-MIC,official repository,Overview,https://learn.microsoft.com/en-us/windows/win32/secauthz/mandatory-integrity-control
+WIN-PARENTATTR,MS-UPDATEPROCATTR,official repository,PROC_THREAD_ATTRIBUTE_PARENT_PROCESS,https://learn.microsoft.com/en-us/windows/desktop/api/processthreadsapi/nf-processthreadsapi-updateprocthreadattribute
+WIN-PARENTRIGHT,MS-UPDATEPROCATTR,official repository,PROC_THREAD_ATTRIBUTE_PARENT_PROCESS,https://learn.microsoft.com/en-us/windows/desktop/api/processthreadsapi/nf-processthreadsapi-updateprocthreadattribute
+WIN-PID,MS-GETPROCESSID,official repository,Remarks,https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-getprocessid
+WIN-REMOTETHREAD,MS-REMOTETHREAD,official repository,Parameters,https://learn.microsoft.com/windows/win32/api/processthreadsapi/nf-processthreadsapi-createremotethread
+WIN-SESSION0,MS-SESSION0,official repository,Session 0 Isolation,https://learn.microsoft.com/en-us/windows/win32/services/service-changes-for-windows-vista
+WIN-TOKEN,MS-ACCESSTOKEN,official repository,Access Tokens,https://learn.microsoft.com/en-us/windows/win32/secauthz/access-tokens
+WIN-USERPRIVATE,MS-USERKERNEL,official repository,User mode,https://learn.microsoft.com/windows-hardware/drivers/gettingstarted/user-mode-and-kernel-mode
+WMI-CREATE0,MS-WMICREATE,official repository,Return value,https://learn.microsoft.com/en-us/windows/win32/cimwin32prov/create-method-in-class-win32-process
+WMI-REMOTE,MS-WMI,official repository,About WMI,https://learn.microsoft.com/en-us/windows/win32/wmisdk/about-wmi
+WSH-ENV,MS-WSH,official repository,Description,https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/wscript
+ATT-VERSION,ATTACK-VERSIONS,page reader,Current version,https://attack.mitre.org/resources/versions/
+BACKPORT,RH-BACKPORT,page reader,Backporting,https://access.redhat.com/security/updates/backporting/
+CVSS-SEVERITY,CVSS4-GUIDE,page reader,Changes in CVSS Version 4.0,https://www.first.org/cvss/v4-0/user-guide
+EPSS-30,CERT-EPSS,page reader,EPSS Data and Outputs,https://sei.cmu.edu/blog/probably-dont-rely-on-epss-yet/
+ICD-ALTERNATIVES,DNI-OBJECTIVITY,page reader,D.6.e.(4),https://archive.dni.gov/files/documents/ICD/ICD-203.pdf
+ICD-SEPARATE,DNI-OBJECTIVITY,page reader,D.6.e.(3),https://archive.dni.gov/files/documents/ICD/ICD-203.pdf
+IOC-CONTEXT,RFC9424,page reader,5.2.2,https://www.rfc-editor.org/rfc/rfc9424.html
+IOC-DEF,RFC9424,page reader,3.1,https://www.rfc-editor.org/rfc/rfc9424.html
+IOC-EXPIRE,RFC9424,page reader,3.2.7,https://www.rfc-editor.org/rfc/rfc9424.html
+IOC-HOSTING,RFC9424,page reader,5.2.2,https://www.rfc-editor.org/rfc/rfc9424.html
+KEV-EXPLOITED,CISA-KEV,page reader,Criteria,https://cisa.gov/known-exploited-vulnerabilities
+LOG-CLOCK,SP800-92,page reader,"2.3.1, Inconsistent Timestamps",https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-92.pdf
+RISK-LI,CMS-EPSS,page reader,Definition of risk,https://security.cms.gov/posts/assessing-vulnerability-risks-exploit-prediction-scoring-system-epss
+W1102-CLEAR,MS-1102,page reader,Event Description,https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-1102
+W4624-CACHED,MS-4624,page reader,Logon Type 11,https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4624
+W4624-NETACCOUNT,MS-4624,page reader,Network Account Name,https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4624
+W4624-RDP,MS-4624,page reader,Logon Type 10,https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4624
+W4624-SERVICE,MS-4624,page reader,Logon Type 5,https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4624
+W4624-WHERE,MS-4624,page reader,Event Description,https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4624
+W4688-CMDLINE,MS-4688,page reader,Process Command Line,https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4688
+W4688-TOKEN,MS-4688,page reader,Token Elevation Type,https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4688
+W4688-VERSION,MS-4688,page reader,Event Versions,https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4688
+W4697-FILE,MS-4697,page reader,Service File Name,https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4697
+W4698-CONTENT,MS-4698,page reader,Task Content,https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4698
+W4732-ADD,MS-4732,page reader,Event Description,https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4732
