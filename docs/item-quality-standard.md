@@ -1,0 +1,3 @@
+# Item quality standard (draft)
+
+Build at least five items per authoring batch. EL1 may test essential facts; EL2 explains mechanisms; EL3 interprets concrete data; EL4 compares conditions, exceptions and competing explanations; EL5 integrates evidence across layers and prioritizes investigation. Difficulty is separate from EL. Avoid rewarding generic deferral when evidence supports a conclusion. Use synthetic logs, explicit observation boundaries, actionable follow-up and criterion-specific partial credit. Review the existing 28 items for level alignment, source accuracy, redundancy and rubric specificity before approval. New items remain drafts until source and semantic review. Do not claim independent review or real model validation without evidence.

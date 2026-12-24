@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Benchmark question",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "item_id",
+    "competency_id",
+    "item_family_id",
+    "level",
+    "question",
+    "scenario",
+    "status"
+  ],
+  "properties": {
+    "item_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "competency_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "item_family_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "level": {
+      "enum": [
+        "EL1",
+        "EL2",
+        "EL3",
+        "EL4",
+        "EL5"
+      ]
+    },
+    "question": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scenario": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "approved"
+      ]
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "base_url": "http://localhost:8001/v1",
+  "model": "YOUR_JUDGE_MODEL_NAME",
+  "api_key_env": "JUDGE_API_KEY",
+  "timeout": 180,
+  "max_tokens": 4096
+}
