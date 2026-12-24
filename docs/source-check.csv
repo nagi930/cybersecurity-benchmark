@@ -174,9 +174,9 @@ RFC3986-FRAGMENT,RFC3986,RFC text,3.5,https://www.rfc-editor.org/rfc/rfc3986.htm
 RFC3986-IDENTIFICATION,RFC3986,RFC text,1.2.2,https://www.rfc-editor.org/rfc/rfc3986.html
 RFC6585-429,RFC6585,RFC text,4,https://www.rfc-editor.org/rfc/rfc6585.html
 RFC7239-W11,RFC7239,RFC text,8.1,https://www.rfc-editor.org/rfc/rfc7239.html
-RFC9110-200,RFC9110,RFC text,15.3.1,https://www.rfc-editor.org/rfc/rfc9110.html#section-15.3.1
-RFC9110-METHOD,RFC9110,RFC text,9.1 Table 4,https://www.rfc-editor.org/rfc/rfc9110.html#section-15.3.1
-RFC9110-SAFE,RFC9110,RFC text,9.2.1,https://www.rfc-editor.org/rfc/rfc9110.html#section-15.3.1
+RFC9110-200,RFC9110,RFC text,15.3.1,https://www.rfc-editor.org/rfc/rfc9110.html
+RFC9110-METHOD,RFC9110,RFC text,9.1 Table 4,https://www.rfc-editor.org/rfc/rfc9110.html
+RFC9110-SAFE,RFC9110,RFC text,9.2.1,https://www.rfc-editor.org/rfc/rfc9110.html
 RFC9111-AGE,RFC9111,RFC text,5.1,https://www.rfc-editor.org/rfc/rfc9111.html
 RFC9111-PRIVATE,RFC9111,RFC text,5.2.2.7,https://www.rfc-editor.org/rfc/rfc9111.html
 RFC9111-STALE,RFC9111,RFC text,4.2.4,https://www.rfc-editor.org/rfc/rfc9111.html
@@ -196,11 +196,11 @@ TLS-LENGTH,RFC8446,RFC text,1,https://www.rfc-editor.org/rfc/rfc8446.html
 UDP-NOGUAR,RFC768,RFC text,Introduction,https://www.rfc-editor.org/rfc/rfc768.html
 UTF8-INVALID,RFC3629,RFC text,3,https://www.rfc-editor.org/rfc/rfc3629.html
 UTF8-LEN,RFC3629,RFC text,3,https://www.rfc-editor.org/rfc/rfc3629.html
-WAF-W01-002-E1,RFC9110,RFC text,15.5.5,https://www.rfc-editor.org/rfc/rfc9110.html#section-15.3.1
-WAF-W01-002-E401,RFC9110,RFC text,15.5.2,https://www.rfc-editor.org/rfc/rfc9110.html#section-15.3.1
-WAF-W01-002-E403,RFC9110,RFC text,15.5.4,https://www.rfc-editor.org/rfc/rfc9110.html#section-15.3.1
-WAF-W01-005-IDEM,RFC9110,RFC text,9.2.2,https://www.rfc-editor.org/rfc/rfc9110.html#section-15.3.1
-WAF-W01-005-SAFE,RFC9110,RFC text,9.2.1,https://www.rfc-editor.org/rfc/rfc9110.html#section-15.3.1
+WAF-W01-002-E1,RFC9110,RFC text,15.5.5,https://www.rfc-editor.org/rfc/rfc9110.html
+WAF-W01-002-E401,RFC9110,RFC text,15.5.2,https://www.rfc-editor.org/rfc/rfc9110.html
+WAF-W01-002-E403,RFC9110,RFC text,15.5.4,https://www.rfc-editor.org/rfc/rfc9110.html
+WAF-W01-005-IDEM,RFC9110,RFC text,9.2.2,https://www.rfc-editor.org/rfc/rfc9110.html
+WAF-W01-005-SAFE,RFC9110,RFC text,9.2.1,https://www.rfc-editor.org/rfc/rfc9110.html
 WAF-W02-001-E,RFC9112,RFC text,2.1,https://www.rfc-editor.org/rfc/rfc9112.html
 WAF-W02-002-E,RFC9112,RFC text,2.1–2.2,https://www.rfc-editor.org/rfc/rfc9112.html
 WAF-W02-003-E,RFC9112,RFC text,2.2,https://www.rfc-editor.org/rfc/rfc9112.html
