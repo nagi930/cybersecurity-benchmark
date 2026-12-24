@@ -55,3 +55,13 @@ Owner decision. All 95 EL4 and EL5 WAF items gained a final criterion worth 2 po
 - The other 55 items still have no probes.
 - The five development cases on W01-004 were rescored for its seven criteria. The former full-credit case now earns 7, because it lacks the expert analysis.
 - Each expert criterion rests on an inference record (`-X`). AWS, Azure and privacy law claims also cite official or quoted sources. The rest need source checks.
+
+## 2026-12-24 probes for the remaining EL4 and EL5 items
+
+AI pass. Added conclusion-only, hedging and misconception answers for the 55 EL4 and EL5 items that had none (165 cases). All 95 EL4 and EL5 items and all 84 designed items now have probes, and CI enforces it. The author wrote and scored them, so they show gaps in the rubrics but not Judge accuracy.
+
+- Mean expected totals for the 55 items: conclusion only 2.7 (max 4), hedging 0.5 (max 2), misconception 0.5 (max 2).
+- Tightened nine criteria in eight items where the hedging answer could collect points for generic wording: W01-004, W02-003, W05-004, W06-004, W08-001, W08-002, W08-005 and W08-011.
+- Replaced generic critical errors in 54 items with the specific mistake a reader would make. W01-004 keeps its text because development cases refer to it.
+
+Still open: 23 EL1 to EL3 items without probes, human grading, and real model output.
