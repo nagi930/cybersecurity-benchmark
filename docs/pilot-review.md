@@ -134,3 +134,11 @@ AI authored. 35 drafts cover C09 (encoding), C10 (ATT&CK), C11 and C12 (vulnerab
 - CVSS, EPSS, KEV, backporting and ECS quotes come from search excerpts, not full page reads. The CVSS guide quote is a section title, and the RFC 4648 quote must be compared with the RFC text.
 - The EPSS definition is cited from CERT/CC and CMS pages because the FIRST page was not opened.
 - C10-004 states that ATT&CK v17 used the name Defense Evasion. The version in which the name changed must be confirmed.
+
+## 2026-12-24 third common batch
+
+AI authored. 39 drafts cover C17 (time), C18 (correlation), C19 (collection gaps), C20 (asset and user context), C21 (evidence), C22 (causality and hypotheses), C23 (verdicts), C24 (response) and C25 (reporting). All 110 common competencies now have one draft. Levels: EL1 2, EL2 8, EL3 17, EL4 10, EL5 2. Verdicts: concept 10, confirmed 1, refuted 7, mixed 16, insufficient 5.
+
+- The NIST SP 800-92 and ODNI quotes come from search excerpts. Compare their wording and section numbers with the originals.
+- Many items in this batch rest on the scenario alone and cite no external source. Reviewers should check that each scenario supports its verdict.
+- C24-003 and C25-003 (EL5) give example deadlines and an example 30 day watch period. Legal notification duties are left to the legal owner and are not stated as law.
