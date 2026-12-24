@@ -57,6 +57,8 @@ def quality_issues(answers, evidence):
                 issues.append(f"circular inference: {row['item_id']}/{ref}")
     return sorted(set(issues + style_issues(answers, evidence)))
 
+PLAIN_ENDING = re.compile(r"(?<!니)다(?:\*\*)?(?:\.(?!\w)|\s*\||\s*$)", re.M)
+
 def style_issues(answers, evidence):
     """House style from docs/reference-answer-standard.md that a machine can check."""
     issues = []
@@ -66,6 +68,8 @@ def style_issues(answers, evidence):
             issues.append(f"middle dot: {row['item_id']}")
         if GENERIC_HEADING.search(row["reference_answer"]):
             issues.append(f"generic heading: {row['item_id']}")
+        if PLAIN_ENDING.search(re.sub(r"```.*?```", "", row["reference_answer"], flags=re.S)):
+            issues.append(f"plain sentence ending: {row['item_id']}")
     # Scenario facts repeat the scenario, so this covers the scenario text too.
     issues += [f"middle dot: {r['evidence_id']}" for r in evidence if "·" in r["statement"]]
     return issues
