@@ -13,3 +13,5 @@
 {"source_id":"APACHE-LOG-CONFIG","title":"Apache mod_log_config","url":"https://httpd.apache.org/docs/2.4/mod/mod_log_config.html","version":"pending verification","accessed_on":"2026-12-24","rights_status":"pending","status":"draft"}
 {"source_id":"NGINX-LOG-MODULE","title":"NGINX HTTP log module","url":"https://nginx.org/en/docs/http/ngx_http_log_module.html","version":"pending verification","accessed_on":"2026-12-24","rights_status":"pending","status":"draft"}
 {"source_id":"NGINX-REQUEST","title":"How nginx processes a request","url":"https://nginx.org/en/docs/http/request_processing.html","version":"pending verification","accessed_on":"2026-12-24","rights_status":"pending","status":"draft"}
+{"source_id":"RFC7239","title":"Forwarded HTTP Extension","url":"https://www.rfc-editor.org/rfc/rfc7239.html","version":"pending verification","accessed_on":"2026-12-24","rights_status":"pending","status":"draft"}
+{"source_id":"RFC9111","title":"HTTP Caching","url":"https://www.rfc-editor.org/rfc/rfc9111.html","version":"pending verification","accessed_on":"2026-12-24","rights_status":"pending","status":"draft"}
