@@ -96,3 +96,10 @@ AI authored. 14 drafts cover E23 (living off the land), E25 (ATT&CK mapping), E2
 - Quotes come from fetched pages (MITRE ATT&CK, LOLBAS, Microsoft Sysmon), read through a page summarizer. A reviewer should compare them with the live pages.
 - The ATT&CK page for T1218.011 lists TA0005 as Stealth. E25-001 records the name change; the ATT&CK version should be pinned before release.
 - Statements that still need a source or lab check: BITS job persistence and notify command behaviour, session token revocation after a password change, RDP failures logged as logon type 3, typical entropy of compressed formats, and partial recovery of split archives.
+
+## 2026-12-24 fifth and sixth EDR batches
+
+AI authored. 32 drafts cover E06 (memory), E07 (handles and IPC), E08 (file system), E12 (WMI and COM), E16 (PE and DLL), E17 (drivers), E18 (command line) and E21 (Windows API). Levels: EL1 4, EL2 5, EL3 13, EL4 8, EL5 2. Verdicts: concept 9, confirmed 5, refuted 6, mixed 9, insufficient 3.
+
+- Quotes come from fetched Microsoft pages read through a page summarizer. A reviewer should compare them with the live pages.
+- Statements that still need a source or lab check: module stomping and sleep masking behaviour, $FILE_NAME timestamp propagation on rename, default Prefetch state on Windows Server, BAM and SRUM retention, Authenticode hash exclusions, Known DLL membership of version.dll, APC alertable wait, and vulnerable driver effects on sensors.
