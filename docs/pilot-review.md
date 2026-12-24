@@ -73,3 +73,11 @@ AI authored. 18 drafts cover E05 process relationships, E11 task scheduler, E19 
 - Nineteen evidence records quote Microsoft documentation. Quotes came from page fetches and search excerpts on 2026-12-24.
 - These statements rest on general knowledge and need a source check or a lab test: job objects, PowerShell 7 log and policy locations, missing script block logging in PowerShell 2.0, PSReadLine history, the 7009 and 7000 behaviour of a non-service program, error 0x80070002 with event 203, and recovery of files from a truncated ZIP.
 - The expected probe scores are the author's. No model or human has graded these items.
+
+## 2026-12-24 second EDR batch
+
+AI authored. 23 drafts cover E01 to E04 (Windows internals, boot, core processes, processes and threads), E13 (security model) and E14 (authentication). Levels: EL1 3, EL2 5, EL3 7, EL4 6, EL5 2. Verdicts: concept 8, confirmed 3, refuted 4, mixed 7, insufficient 1.
+
+- Eighteen new evidence records quote Microsoft pages, from fetches or search excerpts.
+- LOGON-NOREUSE quotes only a column heading. The network logon rows in that table must be checked by hand.
+- Statements that still need a source or lab check: the smss session startup sequence, which processes stop the system when ended, per-user services, the fodhelper registry sequence, CRL requests from lsass, credentials kept after logoff, and event 4703.
