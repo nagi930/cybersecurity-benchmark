@@ -1,3 +1,4 @@
 {"item_id":"WAF-W01-004","competency_id":"W01-K004","item_family_id":"W01-http-vs-exploit","level":"EL4","question":"이 WAF 이벤트로 SQL 인젝션 성공 여부를 판단하고, 확인된 사실과 미확인 사항, 대안 설명 및 추가 조사 항목을 제시하시오.","scenario":"합성 로그: GET /search, rule_category=SQLi, action=allow, response_status=200. 요청 파라미터 원문, 응답 본문, 애플리케이션 및 DB 로그는 제공되지 않았다.","status":"draft"}
 {"item_id":"WAF-W01-001","competency_id":"W01-K001","item_family_id":"http-method","level":"EL1","question":"GET과 POST의 표준 의미를 비교하시오.","scenario":"","status":"draft"}
 {"item_id":"WAF-W01-003","competency_id":"W01-K003","item_family_id":"http-safe","level":"EL4","question":"GET 요청이라는 이유로 서버 상태 변경 가능성을 배제할 수 있는가?","scenario":"합성 사례: GET 요청 이후 애플리케이션 상태 변경이 보고됐으나 서버 로그는 없다.","status":"draft"}
+{"item_id":"WAF-W01-002","competency_id":"W01-K002","item_family_id":"http-status-semantics","level":"EL2","question":"HTTP 401, 403, 404의 의미를 비교하고 404만으로 리소스가 존재하지 않는다고 확정할 수 있는지 설명하시오.","scenario":"","status":"draft"}
