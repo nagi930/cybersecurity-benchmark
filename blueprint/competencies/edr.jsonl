@@ -1,0 +1,155 @@
+{"competency_id":"E01-K001","topic_id":"E01","title":"커널 사용자 모드 경계","status":"draft","source_review":"pending"}
+{"competency_id":"E01-K002","topic_id":"E01","title":"시스템 호출과 권한 경계","status":"draft","source_review":"pending"}
+{"competency_id":"E01-K003","topic_id":"E01","title":"시스템 객체와 핸들","status":"draft","source_review":"pending"}
+{"competency_id":"E02-K001","topic_id":"E02","title":"부팅 단계와 세션 초기화","status":"draft","source_review":"pending"}
+{"competency_id":"E02-K002","topic_id":"E02","title":"시스템 시작 프로세스 역할","status":"draft","source_review":"pending"}
+{"competency_id":"E02-K003","topic_id":"E02","title":"부팅 시점 이벤트 해석","status":"draft","source_review":"pending"}
+{"competency_id":"E03-K001","topic_id":"E03","title":"System 및 smss 역할","status":"draft","source_review":"pending"}
+{"competency_id":"E03-K002","topic_id":"E03","title":"csrss wininit winlogon 역할","status":"draft","source_review":"pending"}
+{"competency_id":"E03-K003","topic_id":"E03","title":"services lsass 역할","status":"draft","source_review":"pending"}
+{"competency_id":"E03-K004","topic_id":"E03","title":"svchost 인스턴스와 서비스 관계","status":"draft","source_review":"pending"}
+{"competency_id":"E03-K005","topic_id":"E03","title":"경로 계정 세션의 정상 범위","status":"draft","source_review":"pending"}
+{"competency_id":"E04-K001","topic_id":"E04","title":"프로세스와 스레드 차이","status":"draft","source_review":"pending"}
+{"competency_id":"E04-K002","topic_id":"E04","title":"생성 종료 상태 해석","status":"draft","source_review":"pending"}
+{"competency_id":"E04-K003","topic_id":"E04","title":"실행 이미지와 명령줄 구분","status":"draft","source_review":"pending"}
+{"competency_id":"E05-K001","topic_id":"E05","title":"부모 자식 관계의 의미","status":"draft","source_review":"pending"}
+{"competency_id":"E05-K002","topic_id":"E05","title":"PID 재사용","status":"draft","source_review":"pending"}
+{"competency_id":"E05-K003","topic_id":"E05","title":"Process GUID 적용 범위","status":"draft","source_review":"pending"}
+{"competency_id":"E05-K004","topic_id":"E05","title":"생성 시간과 관계 검증","status":"draft","source_review":"pending"}
+{"competency_id":"E05-K005","topic_id":"E05","title":"부모 관계와 인과관계 구분","status":"draft","source_review":"pending"}
+{"competency_id":"E06-K001","topic_id":"E06","title":"가상 주소 공간","status":"draft","source_review":"pending"}
+{"competency_id":"E06-K002","topic_id":"E06","title":"메모리 보호 속성","status":"draft","source_review":"pending"}
+{"competency_id":"E06-K003","topic_id":"E06","title":"파일 매핑과 사적 메모리","status":"draft","source_review":"pending"}
+{"competency_id":"E06-K004","topic_id":"E06","title":"메모리 관측 한계","status":"draft","source_review":"pending"}
+{"competency_id":"E07-K001","topic_id":"E07","title":"프로세스 핸들과 접근 권한","status":"draft","source_review":"pending"}
+{"competency_id":"E07-K002","topic_id":"E07","title":"프로세스 간 통신","status":"draft","source_review":"pending"}
+{"competency_id":"E07-K003","topic_id":"E07","title":"교차 프로세스 접근의 정상 사례","status":"draft","source_review":"pending"}
+{"competency_id":"E07-K004","topic_id":"E07","title":"접근 요청과 성공 구분","status":"draft","source_review":"pending"}
+{"competency_id":"E08-K001","topic_id":"E08","title":"NTFS 메타데이터","status":"draft","source_review":"pending"}
+{"competency_id":"E08-K002","topic_id":"E08","title":"경로 정규화와 환경변수","status":"draft","source_review":"pending"}
+{"competency_id":"E08-K003","topic_id":"E08","title":"대체 데이터 스트림의 의미","status":"draft","source_review":"pending"}
+{"competency_id":"E08-K004","topic_id":"E08","title":"파일 생성 수정 삭제 해석","status":"draft","source_review":"pending"}
+{"competency_id":"E08-K005","topic_id":"E08","title":"파일 존재와 실행 구분","status":"draft","source_review":"pending"}
+{"competency_id":"E09-K001","topic_id":"E09","title":"하이브 및 키 값 구조","status":"draft","source_review":"pending"}
+{"competency_id":"E09-K002","topic_id":"E09","title":"사용자별 시스템별 설정","status":"draft","source_review":"pending"}
+{"competency_id":"E09-K003","topic_id":"E09","title":"레지스트리 변경과 적용 구분","status":"draft","source_review":"pending"}
+{"competency_id":"E09-K004","topic_id":"E09","title":"정상 설정 변경의 맥락","status":"draft","source_review":"pending"}
+{"competency_id":"E10-K001","topic_id":"E10","title":"서비스 제어 관리자 역할","status":"draft","source_review":"pending"}
+{"competency_id":"E10-K002","topic_id":"E10","title":"서비스 계정과 실행 이미지","status":"draft","source_review":"pending"}
+{"competency_id":"E10-K003","topic_id":"E10","title":"서비스 등록과 시작 구분","status":"draft","source_review":"pending"}
+{"competency_id":"E10-K004","topic_id":"E10","title":"정상 서비스 변경 판단","status":"draft","source_review":"pending"}
+{"competency_id":"E11-K001","topic_id":"E11","title":"작업 정의와 트리거","status":"draft","source_review":"pending"}
+{"competency_id":"E11-K002","topic_id":"E11","title":"실행 계정 및 조건","status":"draft","source_review":"pending"}
+{"competency_id":"E11-K003","topic_id":"E11","title":"작업 등록과 실제 실행 구분","status":"draft","source_review":"pending"}
+{"competency_id":"E11-K004","topic_id":"E11","title":"정상 예약 작업 판단","status":"draft","source_review":"pending"}
+{"competency_id":"E12-K001","topic_id":"E12","title":"WMI 관리 기능","status":"draft","source_review":"pending"}
+{"competency_id":"E12-K002","topic_id":"E12","title":"COM 객체 활성화","status":"draft","source_review":"pending"}
+{"competency_id":"E12-K003","topic_id":"E12","title":"관리 요청과 실행 결과 구분","status":"draft","source_review":"pending"}
+{"competency_id":"E12-K004","topic_id":"E12","title":"정상 원격 관리 맥락","status":"draft","source_review":"pending"}
+{"competency_id":"E13-K001","topic_id":"E13","title":"SID 및 ACL","status":"draft","source_review":"pending"}
+{"competency_id":"E13-K002","topic_id":"E13","title":"액세스 토큰","status":"draft","source_review":"pending"}
+{"competency_id":"E13-K003","topic_id":"E13","title":"무결성 수준","status":"draft","source_review":"pending"}
+{"competency_id":"E13-K004","topic_id":"E13","title":"UAC와 권한 상승 상태","status":"draft","source_review":"pending"}
+{"competency_id":"E13-K005","topic_id":"E13","title":"권한 보유와 사용 구분","status":"draft","source_review":"pending"}
+{"competency_id":"E14-K001","topic_id":"E14","title":"로그온 유형","status":"draft","source_review":"pending"}
+{"competency_id":"E14-K002","topic_id":"E14","title":"Kerberos와 NTLM 역할","status":"draft","source_review":"pending"}
+{"competency_id":"E14-K003","topic_id":"E14","title":"인증 성공 실패 이벤트","status":"draft","source_review":"pending"}
+{"competency_id":"E14-K004","topic_id":"E14","title":"네트워크 로그온과 대화형 로그온 구분","status":"draft","source_review":"pending"}
+{"competency_id":"E15-K001","topic_id":"E15","title":"도메인 및 신뢰 관계","status":"draft","source_review":"pending"}
+{"competency_id":"E15-K002","topic_id":"E15","title":"계정 그룹과 권한","status":"draft","source_review":"pending"}
+{"competency_id":"E15-K003","topic_id":"E15","title":"그룹 정책 적용","status":"draft","source_review":"pending"}
+{"competency_id":"E15-K004","topic_id":"E15","title":"도메인 컨트롤러 관측 범위","status":"draft","source_review":"pending"}
+{"competency_id":"E16-K001","topic_id":"E16","title":"PE 헤더 및 이미지 구조","status":"draft","source_review":"pending"}
+{"competency_id":"E16-K002","topic_id":"E16","title":"DLL 로딩과 실행 관계","status":"draft","source_review":"pending"}
+{"competency_id":"E16-K003","topic_id":"E16","title":"서명 검증의 PE 적용","status":"draft","source_review":"pending"}
+{"competency_id":"E16-K004","topic_id":"E16","title":"이미지 경로와 실제 파일 식별","status":"draft","source_review":"pending"}
+{"competency_id":"E17-K001","topic_id":"E17","title":"커널 드라이버 역할","status":"draft","source_review":"pending"}
+{"competency_id":"E17-K002","topic_id":"E17","title":"드라이버 서명 정책","status":"draft","source_review":"pending"}
+{"competency_id":"E17-K003","topic_id":"E17","title":"설치와 로딩 구분","status":"draft","source_review":"pending"}
+{"competency_id":"E17-K004","topic_id":"E17","title":"취약 드라이버 관측과 악용 구분","status":"draft","source_review":"pending"}
+{"competency_id":"E18-K001","topic_id":"E18","title":"명령줄 인자와 인용 처리","status":"draft","source_review":"pending"}
+{"competency_id":"E18-K002","topic_id":"E18","title":"셸 내장 명령과 실행 파일 구분","status":"draft","source_review":"pending"}
+{"competency_id":"E18-K003","topic_id":"E18","title":"명령의 의도와 실제 결과 구분","status":"draft","source_review":"pending"}
+{"competency_id":"E18-K004","topic_id":"E18","title":"정상 관리 명령 해석","status":"draft","source_review":"pending"}
+{"competency_id":"E19-K001","topic_id":"E19","title":"PowerShell 호스트와 버전","status":"draft","source_review":"pending"}
+{"competency_id":"E19-K002","topic_id":"E19","title":"스크립트 블록과 명령 기록","status":"draft","source_review":"pending"}
+{"competency_id":"E19-K003","topic_id":"E19","title":"실행 정책의 범위","status":"draft","source_review":"pending"}
+{"competency_id":"E19-K004","topic_id":"E19","title":"정상 자동화와 의심 행위 구분","status":"draft","source_review":"pending"}
+{"competency_id":"E20-K001","topic_id":"E20","title":"WSH 실행 환경","status":"draft","source_review":"pending"}
+{"competency_id":"E20-K002","topic_id":"E20","title":"Python 인터프리터 실행 관계","status":"draft","source_review":"pending"}
+{"competency_id":"E20-K003","topic_id":"E20","title":"스크립트 파일과 실제 실행 구분","status":"draft","source_review":"pending"}
+{"competency_id":"E21-K001","topic_id":"E21","title":"API 호출과 반환값","status":"draft","source_review":"pending"}
+{"competency_id":"E21-K002","topic_id":"E21","title":"프로세스 파일 메모리 API 역할","status":"draft","source_review":"pending"}
+{"competency_id":"E21-K003","topic_id":"E21","title":"호출 관측과 결과 구분","status":"draft","source_review":"pending"}
+{"competency_id":"E22-K001","topic_id":"E22","title":"설치 및 업데이트 프로세스","status":"draft","source_review":"pending"}
+{"competency_id":"E22-K002","topic_id":"E22","title":"백업 및 보안 소프트웨어 행위","status":"draft","source_review":"pending"}
+{"competency_id":"E22-K003","topic_id":"E22","title":"승인된 관리 도구의 기준선","status":"draft","source_review":"pending"}
+{"competency_id":"E22-K004","topic_id":"E22","title":"자동 배포와 사용자 실행 구분","status":"draft","source_review":"pending"}
+{"competency_id":"E23-K001","topic_id":"E23","title":"정상 바이너리의 이중 용도","status":"draft","source_review":"pending"}
+{"competency_id":"E23-K002","topic_id":"E23","title":"LOLBAS 등재와 악성 판정 구분","status":"draft","source_review":"pending"}
+{"competency_id":"E23-K003","topic_id":"E23","title":"실행 맥락과 후속 증거 평가","status":"draft","source_review":"pending"}
+{"competency_id":"E24-K001","topic_id":"E24","title":"원격 관리 도구 정상 기능","status":"draft","source_review":"pending"}
+{"competency_id":"E24-K002","topic_id":"E24","title":"승인 여부 및 사용자 맥락","status":"draft","source_review":"pending"}
+{"competency_id":"E24-K003","topic_id":"E24","title":"원격 세션 증거와 설치 구분","status":"draft","source_review":"pending"}
+{"competency_id":"E25-K001","topic_id":"E25","title":"엔드포인트 ATT&CK 매핑","status":"draft","source_review":"pending"}
+{"competency_id":"E25-K002","topic_id":"E25","title":"기법 성립 조건과 관측 증거","status":"draft","source_review":"pending"}
+{"competency_id":"E25-K003","topic_id":"E25","title":"복수 기법 후보 비교","status":"draft","source_review":"pending"}
+{"competency_id":"E26-K001","topic_id":"E26","title":"자동 시작 구성의 의미","status":"draft","source_review":"pending"}
+{"competency_id":"E26-K002","topic_id":"E26","title":"지속성 설정과 실제 재실행 구분","status":"draft","source_review":"pending"}
+{"competency_id":"E26-K003","topic_id":"E26","title":"정상 자동 시작 예외","status":"draft","source_review":"pending"}
+{"competency_id":"E27-K001","topic_id":"E27","title":"권한 변화의 증거","status":"draft","source_review":"pending"}
+{"competency_id":"E27-K002","topic_id":"E27","title":"자격 증명 접근 의심과 실제 노출 구분","status":"draft","source_review":"pending"}
+{"competency_id":"E27-K003","topic_id":"E27","title":"정상 인증 관련 접근 맥락","status":"draft","source_review":"pending"}
+{"competency_id":"E28-K001","topic_id":"E28","title":"보안 설정 변경의 관측","status":"draft","source_review":"pending"}
+{"competency_id":"E28-K002","topic_id":"E28","title":"센서 가시성 변화","status":"draft","source_review":"pending"}
+{"competency_id":"E28-K003","topic_id":"E28","title":"정상 유지보수와 방어 회피 구분","status":"draft","source_review":"pending"}
+{"competency_id":"E29-K001","topic_id":"E29","title":"프로세스와 네트워크 연결 관계","status":"draft","source_review":"pending"}
+{"competency_id":"E29-K002","topic_id":"E29","title":"원격 접근 증거","status":"draft","source_review":"pending"}
+{"competency_id":"E29-K003","topic_id":"E29","title":"데이터 이동과 유출 구분","status":"draft","source_review":"pending"}
+{"competency_id":"E29-K004","topic_id":"E29","title":"후속 통신의 정상 가능성","status":"draft","source_review":"pending"}
+{"competency_id":"E30-K001","topic_id":"E30","title":"악성코드 행위 분류","status":"draft","source_review":"pending"}
+{"competency_id":"E30-K002","topic_id":"E30","title":"랜섬웨어 영향 증거","status":"draft","source_review":"pending"}
+{"competency_id":"E30-K003","topic_id":"E30","title":"파일 변경과 암호화 피해 구분","status":"draft","source_review":"pending"}
+{"competency_id":"E30-K004","topic_id":"E30","title":"차단 이후 잔존 위험","status":"draft","source_review":"pending"}
+{"competency_id":"E31-K001","topic_id":"E31","title":"Sigma 로그 소스와 조건","status":"draft","source_review":"pending"}
+{"competency_id":"E31-K002","topic_id":"E31","title":"필드 매핑 및 변환 한계","status":"draft","source_review":"pending"}
+{"competency_id":"E31-K003","topic_id":"E31","title":"규칙 일치와 악성 판정 구분","status":"draft","source_review":"pending"}
+{"competency_id":"E31-K004","topic_id":"E31","title":"Elastic 조사 지침 적용 범위","status":"draft","source_review":"pending"}
+{"competency_id":"E32-K001","topic_id":"E32","title":"Sysmon 프로세스 생성 이벤트","status":"draft","source_review":"pending"}
+{"competency_id":"E32-K002","topic_id":"E32","title":"네트워크 이벤트 수집 조건","status":"draft","source_review":"pending"}
+{"competency_id":"E32-K003","topic_id":"E32","title":"파일 및 레지스트리 이벤트","status":"draft","source_review":"pending"}
+{"competency_id":"E32-K004","topic_id":"E32","title":"프로세스 접근 이벤트","status":"draft","source_review":"pending"}
+{"competency_id":"E32-K005","topic_id":"E32","title":"구성 및 필터링 영향","status":"draft","source_review":"pending"}
+{"competency_id":"E33-K001","topic_id":"E33","title":"Windows 감사 정책","status":"draft","source_review":"pending"}
+{"competency_id":"E33-K002","topic_id":"E33","title":"4688 프로세스 생성 관측 조건","status":"draft","source_review":"pending"}
+{"competency_id":"E33-K003","topic_id":"E33","title":"4624 및 4625 로그온 해석","status":"draft","source_review":"pending"}
+{"competency_id":"E33-K004","topic_id":"E33","title":"서비스 및 작업 관련 이벤트","status":"draft","source_review":"pending"}
+{"competency_id":"E33-K005","topic_id":"E33","title":"이벤트 버전별 필드 차이","status":"draft","source_review":"pending"}
+{"competency_id":"E34-K001","topic_id":"E34","title":"Prefetch와 실행 흔적 한계","status":"draft","source_review":"pending"}
+{"competency_id":"E34-K002","topic_id":"E34","title":"Amcache 및 Shimcache 해석 한계","status":"draft","source_review":"pending"}
+{"competency_id":"E34-K003","topic_id":"E34","title":"파일 시간 정보와 변경 가능성","status":"draft","source_review":"pending"}
+{"competency_id":"E34-K004","topic_id":"E34","title":"휘발성 증거와 수집 시점","status":"draft","source_review":"pending"}
+{"competency_id":"E35-K001","topic_id":"E35","title":"센서 상태와 수집 범위","status":"draft","source_review":"pending"}
+{"competency_id":"E35-K002","topic_id":"E35","title":"정책 및 제외 설정","status":"draft","source_review":"pending"}
+{"competency_id":"E35-K003","topic_id":"E35","title":"오프라인 호스트와 지연","status":"draft","source_review":"pending"}
+{"competency_id":"E35-K004","topic_id":"E35","title":"센서 장애와 행위 부재 구분","status":"draft","source_review":"pending"}
+{"competency_id":"E36-K001","topic_id":"E36","title":"탐지 상태와 대응 상태 구분","status":"draft","source_review":"pending"}
+{"competency_id":"E36-K002","topic_id":"E36","title":"프로세스 종료와 파일 격리 구분","status":"draft","source_review":"pending"}
+{"competency_id":"E36-K003","topic_id":"E36","title":"호스트 격리 범위","status":"draft","source_review":"pending"}
+{"competency_id":"E36-K004","topic_id":"E36","title":"대응 요청과 완료 검증","status":"draft","source_review":"pending"}
+{"competency_id":"E37-K001","topic_id":"E37","title":"Falcon Alert 및 Detection 관계","status":"draft","source_review":"pending"}
+{"competency_id":"E37-K002","topic_id":"E37","title":"프로세스 및 호스트 식별자","status":"draft","source_review":"pending"}
+{"competency_id":"E37-K003","topic_id":"E37","title":"탐지 심각도와 판정 구분","status":"draft","source_review":"pending"}
+{"competency_id":"E37-K004","topic_id":"E37","title":"대응 상태 및 조회 범위","status":"draft","source_review":"pending"}
+{"competency_id":"E38-K001","topic_id":"E38","title":"Singularity Storyline 관계","status":"draft","source_review":"pending"}
+{"competency_id":"E38-K002","topic_id":"E38","title":"Threat 상태와 Analyst Verdict 구분","status":"draft","source_review":"pending"}
+{"competency_id":"E38-K003","topic_id":"E38","title":"Mitigation 상태 해석","status":"draft","source_review":"pending"}
+{"competency_id":"E38-K004","topic_id":"E38","title":"Deep Visibility 관측 범위","status":"draft","source_review":"pending"}
+{"competency_id":"E39-K001","topic_id":"E39","title":"HX Alert 및 Source Alert 관계","status":"draft","source_review":"pending"}
+{"competency_id":"E39-K002","topic_id":"E39","title":"IOC 및 조건 의미","status":"draft","source_review":"pending"}
+{"competency_id":"E39-K003","topic_id":"E39","title":"Audit 및 Acquisition 범위","status":"draft","source_review":"pending"}
+{"competency_id":"E39-K004","topic_id":"E39","title":"Triage 결과와 대응 상태","status":"draft","source_review":"pending"}
+{"competency_id":"E40-K001","topic_id":"E40","title":"프로세스 파일 통신 종합 해석","status":"draft","source_review":"pending"}
+{"competency_id":"E40-K002","topic_id":"E40","title":"정상 악성 대안 가설 비교","status":"draft","source_review":"pending"}
+{"competency_id":"E40-K003","topic_id":"E40","title":"공격 성공 및 영향 범위 판단","status":"draft","source_review":"pending"}
+{"competency_id":"E40-K004","topic_id":"E40","title":"추가 조사 및 보고서 작성","status":"draft","source_review":"pending"}
