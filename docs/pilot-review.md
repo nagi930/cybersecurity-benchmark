@@ -111,3 +111,11 @@ AI authored. 29 drafts cover E22 (normal software), E31 (Sigma and Elastic), E32
 - The Microsoft incident response guidebook confirms that Prefetch is off by default on Windows Server. EDR-E08-005 now cites it.
 - Guidebook, Velociraptor and Mandiant quotes come from search excerpts. The other new quotes come from fetched pages read through a summarizer.
 - Statements that still need a source or lab check: Shimcache time meaning on Windows 10, the Prefetch write delay, the Sysmon event 11 behaviour of common editors, CallTrace UNKNOWN for JIT programs, and Fast Startup effects on hiberfil.sys.
+
+## 2026-12-24 ninth EDR batch
+
+AI authored. 22 drafts cover E15 (Active Directory), E20 (WSH and Python), E24 (remote management tools), E37 (Falcon), E38 (SentinelOne) and E39 (Trellix HX). Every EDR competency now has one draft. Levels: EL1 1, EL2 3, EL3 10, EL4 8. Verdicts: concept 4, confirmed 2, refuted 6, mixed 7, insufficient 3.
+
+- Product items state the product terms they rely on inside the scenario. A user of each product must confirm those terms and the answers.
+- Falcon identifiers come from a Panther schema page, and SentinelOne statuses from a community PowerShell module. SentinelOne IR Handbook quotes come from a search excerpt of the November 2021 edition, because the page refused fetching. None of these is current vendor documentation.
+- Statements that still need a source or lab check: Storyline separation across scheduled tasks, whether a false positive verdict lifts a quarantine, Falcon behaviour after a sensor reinstall, directory replication rights abuse, the Python virtual environment launcher on Windows, and default Triage contents.
