@@ -65,3 +65,11 @@ AI pass. Added conclusion-only, hedging and misconception answers for the 55 EL4
 - Replaced generic critical errors in 54 items with the specific mistake a reader would make. W01-004 keeps its text because development cases refer to it.
 
 Still open: 23 EL1 to EL3 items without probes, human grading, and real model output.
+
+## 2026-12-24 first EDR batch
+
+AI authored. 18 drafts cover E05 process relationships, E11 task scheduler, E19 PowerShell and E33 Windows security events. Levels: EL1 1, EL2 4, EL3 5, EL4 6, EL5 2. Verdicts: concept 5, confirmed 3, refuted 3, mixed 5, insufficient 2.
+
+- Nineteen evidence records quote Microsoft documentation. Quotes came from page fetches and search excerpts on 2026-12-24.
+- These statements rest on general knowledge and need a source check or a lab test: job objects, PowerShell 7 log and policy locations, missing script block logging in PowerShell 2.0, PSReadLine history, the 7009 and 7000 behaviour of a non-service program, error 0x80070002 with event 203, and recovery of files from a truncated ZIP.
+- The expected probe scores are the author's. No model or human has graded these items.
