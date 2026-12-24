@@ -42,3 +42,16 @@
 {"evidence_id":"WAF-W03-003-F","kind":"scenario_fact","item_id":"WAF-W03-003","statement":"합성 로그: WAF inbound=HTTP/2, backend access log=HTTP/1.1. 요청 상관 ID 미제공.","status":"draft"}
 {"evidence_id":"WAF-W03-003-I","kind":"derived_inference","premise_ids":["WAF-W03-003-F","RFC9113-STREAM","RFC9114-PRIOR"],"statement":"중간 장비가 서로 다른 HTTP 버전으로 통신할 수 있다. 기록 차이만으로 공격이나 동일 요청 여부를 확정할 수 없다. 프록시 설정과 양측 요청 상관 ID를 확인한다.","status":"draft"}
 {"evidence_id":"WAF-W03-003-P","kind":"assessment_policy","statement":"연결 및 요청 상관관계와 중간 장비 설정을 확인한다.","status":"draft"}
+{"evidence_id":"WAF-W06-001-E","kind":"direct_source","statement":"관련 형식의 표준 정의를 참조한다. 세부 인용 및 적용 범위 검토 필요.","source_id":"RFC8259","locator":"1","quote":"An array is an ordered sequence of zero or more values.","status":"draft"}
+{"evidence_id":"WAF-W06-001-P","kind":"assessment_policy","statement":"표준 구문과 관측된 사례 및 실제 처리 결과를 구분한다.","status":"draft"}
+{"evidence_id":"WAF-W06-002-E","kind":"direct_source","statement":"관련 형식의 표준 정의를 참조한다. 세부 인용 및 적용 범위 검토 필요.","source_id":"XML10","locator":"3.1","quote":"Start-Tags, End-Tags, and Empty-Element Tags","status":"draft"}
+{"evidence_id":"WAF-W06-002-F","kind":"scenario_fact","item_id":"WAF-W06-002","statement":"합성 XML: <book id=\"7\">Title</book>","status":"draft"}
+{"evidence_id":"WAF-W06-002-P","kind":"assessment_policy","statement":"표준 구문과 관측된 사례 및 실제 처리 결과를 구분한다.","status":"draft"}
+{"evidence_id":"WAF-W06-003-E","kind":"direct_source","statement":"관련 형식의 표준 정의를 참조한다. 세부 인용 및 적용 범위 검토 필요.","source_id":"RFC7578","locator":"1, 4.1","quote":"a set of values","status":"draft"}
+{"evidence_id":"WAF-W06-003-P","kind":"assessment_policy","statement":"표준 구문과 관측된 사례 및 실제 처리 결과를 구분한다.","status":"draft"}
+{"evidence_id":"WAF-W06-004-E","kind":"direct_source","statement":"관련 형식의 표준 정의를 참조한다. 세부 인용 및 적용 범위 검토 필요.","source_id":"RFC8259","locator":"11","quote":"IANA Considerations","status":"draft"}
+{"evidence_id":"WAF-W06-004-F","kind":"scenario_fact","item_id":"WAF-W06-004","statement":"합성 로그: Content-Type=application/json, body 미수집, parser 결과 미제공.","status":"draft"}
+{"evidence_id":"WAF-W06-004-P","kind":"assessment_policy","statement":"표준 구문과 관측된 사례 및 실제 처리 결과를 구분한다.","status":"draft"}
+{"evidence_id":"WAF-W06-005-E","kind":"direct_source","statement":"관련 형식의 표준 정의를 참조한다. 세부 인용 및 적용 범위 검토 필요.","source_id":"RFC8259","locator":"1","quote":"An object is an unordered collection","status":"draft"}
+{"evidence_id":"WAF-W06-005-F","kind":"scenario_fact","item_id":"WAF-W06-005","statement":"합성 JSON: {\"tags\":[\"blue\",\"green\"],\"count\":2}","status":"draft"}
+{"evidence_id":"WAF-W06-005-P","kind":"assessment_policy","statement":"표준 구문과 관측된 사례 및 실제 처리 결과를 구분한다.","status":"draft"}
