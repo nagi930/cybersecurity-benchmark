@@ -1,12 +1,11 @@
 """Run a single calibration split and report observed metrics."""
 import json
 from pathlib import Path
-from .judge import grade
-from .client import ClientError
+from .judge import PROMPT_VERSION, grade_row
 from .calibration import evaluate
 from .calibration_checks import check_calibration
 
-def calibrate(root, client, model, records, questions, answers, evidence, output, split="development", max_tokens=4096):
+def calibrate(root, client, model, records, questions, answers, evidence, output, split="development", max_tokens=4096, structured=False):
     errors=check_calibration(root,records,questions,answers,release=(split=="validation"))
     if errors:
         raise ValueError("; ".join(errors))
@@ -23,16 +22,11 @@ def calibrate(root, client, model, records, questions, answers, evidence, output
     grades=[]
     with path.open("x",encoding="utf-8") as stream:
         for r in selected:
-            row={"calibration_id":r["calibration_id"]}
             key=r["item_id"]
-            try:
-                row.update(grade(client,model,q[key],a[key],r["candidate"],evidence,max_tokens))
-                row["status"]="graded"
-            except (ClientError,ValueError,KeyError,TypeError,IndexError,AttributeError) as exc:
-                row.update(status="judge_error",error_type=type(exc).__name__)
+            row=dict(calibration_id=r["calibration_id"],**grade_row(client,model,q[key],a[key],r["candidate"],evidence,max_tokens,structured))
             grades.append(row)
             stream.write(json.dumps(row,ensure_ascii=False)+"\n")
             stream.flush()
-    report=dict(model=model,split=split,metrics=evaluate(selected,grades),approval="not_assessed")
+    report=dict(model=model,prompt=PROMPT_VERSION,split=split,metrics=evaluate(selected,grades),approval="not_assessed")
     (output/"calibration_report.json").write_text(json.dumps(report,indent=2),encoding="utf-8")
     return report

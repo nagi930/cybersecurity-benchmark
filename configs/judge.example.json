@@ -3,5 +3,8 @@
   "model": "YOUR_JUDGE_MODEL_NAME",
   "api_key_env": "JUDGE_API_KEY",
   "timeout": 180,
-  "max_tokens": 4096
+  "max_tokens": 4096,
+  "concurrency": 4,
+  "max_retries": 2,
+  "structured_output": true
 }

@@ -23,6 +23,17 @@ class ConfigTests(unittest.TestCase):
         self.cfg["base_url"]="http://user:secret@localhost/v1"
         with self.assertRaises(ValueError):
             self.check()
+    def test_new_fields(self):
+        self.cfg.update(concurrency=4,max_retries=0,structured_output=True)
+        self.assertEqual(self.check(),self.cfg)
+        for bad in (dict(concurrency=0),dict(max_retries=-1),dict(structured_output="yes")):
+            self.cfg.update(concurrency=4,max_retries=0,structured_output=True)
+            self.cfg.update(bad)
+            with self.assertRaises(ValueError):
+                self.check()
+    def test_examples(self):
+        for path in (Path(__file__).resolve().parents[1]/"configs").glob("*.json"):
+            load_config(path)
     def test_invalid_repeats(self):
         self.cfg["repeats"]=0
         with self.assertRaises(ValueError):

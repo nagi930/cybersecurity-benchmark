@@ -1,55 +1,55 @@
-"""Sequential baseline runner with append-only results and identity checks."""
-import hashlib
-import json
+"""Baseline runner with append-only results and identity checks."""
 import time
+from datetime import datetime, timezone
 from pathlib import Path
-from .client import Client, ClientError
-from .target_input import target_messages
+from .client import ClientError, client_from_config
+from .storage import digest, open_manifest, process, read_log
+from .target_input import PROMPT_VERSION, target_messages
+from .textutil import strip_reasoning
 
-def digest(value):
-    return hashlib.sha256(json.dumps(value,sort_keys=True,ensure_ascii=False).encode()).hexdigest()
+# Repeating these with unchanged settings is not expected to help.
+FINAL={"ok","truncated","empty","context_exceeded"}
+
+def read_response(raw):
+    """Return (status, answer) for a completion, without trusting its structure."""
+    choices=raw.get("choices")
+    choice=choices[0] if isinstance(choices,list) and choices else None
+    if not isinstance(choice,dict) or not isinstance(choice.get("message"),dict):
+        return "invalid_response",None
+    answer=choice["message"].get("content")
+    if isinstance(answer,str):
+        answer=strip_reasoning(answer)
+    if choice.get("finish_reason")=="length":
+        return "truncated",answer
+    return ("ok" if isinstance(answer,str) and answer.strip() else "empty"),answer
 
 def run(questions, config, output, client=None):
     output=Path(output)
     ids=[q["item_id"] for q in questions]
     if len(set(ids))!=len(ids):
         raise ValueError("duplicate question IDs")
-    identity=digest({"config":config,"questions":questions,"messages":[target_messages(q) for q in questions]})
+    temperature=config.get("temperature",0.0)
+    max_tokens=config.get("max_tokens",4096)
+    messages={q["item_id"]:target_messages(q) for q in questions}
+    # Only settings that can change an answer belong to the identity.
+    identity=digest(dict(model=config["model"],temperature=float(temperature),max_tokens=max_tokens,prompt=PROMPT_VERSION))
     output.mkdir(parents=True,exist_ok=True)
-    manifest=output/"manifest.json"
     results=output/"responses.jsonl"
-    if manifest.exists():
-        if json.loads(manifest.read_text())["identity"]!=identity:
-            raise ValueError("experiment identity mismatch")
-    else:
-        if results.exists():
-            raise ValueError("results exist without manifest")
-        manifest.write_text(json.dumps({"identity":identity,"config":config},indent=2),encoding="utf-8")
-    done=set()
-    if results.exists():
-        for line in results.read_text(encoding="utf-8").splitlines():
-            row=json.loads(line)
-            if row["status"]=="ok":
-                done.add((row["item_id"],row["repeat"]))
-    client=client or Client(config["base_url"],config.get("api_key_env","VLLM_API_KEY"),config.get("timeout",120))
-    with results.open("a",encoding="utf-8") as stream:
-        for q in questions:
-            for repeat in range(config.get("repeats",1)):
-                if (q["item_id"],repeat) in done:
-                    continue
-                start=time.monotonic()
-                row={"item_id":q["item_id"],"repeat":repeat}
-                try:
-                    raw=client.complete(config["model"],target_messages(q),config.get("temperature",0.0),config.get("max_tokens",4096))
-                    row["raw"]=raw
-                    choices=raw.get("choices") or []
-                    choice=choices[0] if choices else {}
-                    answer=(choice.get("message") or {}).get("content")
-                    row["answer"]=answer
-                    row["status"]="truncated" if choice.get("finish_reason")=="length" else "ok" if isinstance(answer,str) and answer.strip() else "empty"
-                except ClientError as exc:
-                    row.update(status="api_error",error=str(exc))
-                row["elapsed_seconds"]=time.monotonic()-start
-                stream.write(json.dumps(row,ensure_ascii=False)+"\n")
-                stream.flush()
+    open_manifest(output/"manifest.json",results,identity,{k:digest(m) for k,m in messages.items()},
+                  dict(started_at=datetime.now(timezone.utc).isoformat(),prompt=PROMPT_VERSION,config=config))
+    done={(r["item_id"],r["repeat"]) for r in read_log(results) if r["status"] in FINAL}
+    client=client or client_from_config(config)
+    def work(job):
+        item_id,repeat=job
+        row={"item_id":item_id,"repeat":repeat}
+        start=time.monotonic()
+        try:
+            row["raw"]=client.complete(config["model"],messages[item_id],temperature,max_tokens)
+            row["status"],row["answer"]=read_response(row["raw"])
+        except ClientError as exc:
+            row.update(status="context_exceeded" if exc.context_exceeded else "api_error",error=str(exc))
+        row["elapsed_seconds"]=time.monotonic()-start
+        return row
+    jobs=[(k,n) for k in ids for n in range(config.get("repeats",1)) if (k,n) not in done]
+    process(jobs,work,results,config.get("concurrency",1))
     return results

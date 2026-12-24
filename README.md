@@ -26,7 +26,7 @@ cyberbench run --config configs/baseline.example.json \
   --questions dataset/pilot/questions.jsonl --output runs/baseline
 ```
 
-채점은 [채점 가이드](docs/grading-guide.md), Judge 보정은 [보정 가이드](docs/calibration-guide.md)를 참고하세요.
+`cyberbench grade`로 채점하고 `cyberbench report`로 집계합니다. 채점은 [채점 가이드](docs/grading-guide.md), Judge 보정은 [보정 가이드](docs/calibration-guide.md)를 참고하세요.
 
 ## 구성
 

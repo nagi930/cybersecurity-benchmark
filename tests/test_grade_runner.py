@@ -36,6 +36,21 @@ class GradeRunnerTests(unittest.TestCase):
     def test_bad_judge(self):
         self.client.complete=lambda *args: {}
         self.assertEqual(self.run_grade()[0]["status"],"judge_error")
+    def test_judge_error_keeps_raw(self):
+        self.client.complete=lambda *args: {"choices":[{"message":{"content":"not json"},"finish_reason":"stop"}]}
+        row=self.run_grade()[0]
+        self.assertIn("not json",str(row["raw"]))
+        self.assertTrue(row["error"])
+    def test_new_responses_are_added(self):
+        self.run_grade()
+        self.r.append(dict(item_id="q",repeat=1,status="ok",answer="second"))
+        self.assertEqual(len(self.run_grade()),2)
+        self.assertEqual(self.client.calls,2)
+    def test_recovered_response_is_graded(self):
+        self.r[0]["status"]="api_error"
+        self.run_grade()
+        self.r.append(dict(item_id="q",repeat=0,status="ok",answer="late"))
+        self.assertEqual([r["status"] for r in self.run_grade()],["target_failed","graded"])
     def test_identity(self):
         self.run_grade()
         self.r[0]["answer"]="changed"
