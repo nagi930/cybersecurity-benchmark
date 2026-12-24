@@ -1,0 +1,60 @@
+"""Mechanical quality checks. Passing does not establish semantic correctness."""
+import re
+from difflib import SequenceMatcher
+
+# Partial credit is written as "label N점, label N점; 미충족 ... 0점."
+# A "...하면 N점" segment is a lower alternative score, not an additional part.
+PART = re.compile(r"(\d+)점(?!\s*:)")
+SHORTHAND = re.compile(r"(?<![가-힣])각각?\s*\d+점")
+PLACEHOLDER = re.compile(r"\b(?:PENDING|TODO|TBD)\b|검토 예정|검토 필요")
+CIRCULAR_RATIO = 0.9
+
+def _parts(description):
+    segments = description.split("미충족")[0].split(";")
+    return [int(n) for s in segments if "하면" not in s for n in PART.findall(s) if int(n)]
+
+def rubric_errors(answers):
+    """Contradictory partial credit; always an error, drafts included."""
+    errors = []
+    for row in answers:
+        for c in row["criteria"]:
+            label = f"{row['item_id']}/{c['criterion_id']}"
+            if SHORTHAND.search(c["description"]):
+                errors.append(f"shorthand partial credit: {label}")
+                continue
+            parts = _parts(c["description"])
+            if parts and sum(parts) != c["points"]:
+                errors.append(f"partial credit sum {sum(parts)} != {c['points']}: {label}")
+    return errors
+
+def quality_issues(answers, evidence):
+    """Unfinished authoring: tolerated in tracked drafts, rejected in release mode."""
+    issues = []
+    by_id = {r["evidence_id"]: r for r in evidence}
+    for r in evidence:
+        # Scenario facts quote case data, where such words are ordinary content.
+        if r["kind"] == "scenario_fact":
+            continue
+        if PLACEHOLDER.search(r.get("quote", "")) or PLACEHOLDER.search(r["statement"]):
+            issues.append(f"placeholder evidence: {r['evidence_id']}")
+    for row in answers:
+        for c in row["criteria"]:
+            if not _parts(c["description"]):
+                issues.append(f"vague rubric: {row['item_id']}/{c['criterion_id']}")
+        answer = " ".join(row["reference_answer"].split())
+        for ref in sorted({ref for c in row["criteria"] for ref in c["evidence_ids"]}):
+            record = by_id.get(ref)
+            if not record or record["kind"] != "derived_inference":
+                continue
+            statement = " ".join(record["statement"].split())
+            if statement == answer or (
+                "\n" in record["statement"]
+                and SequenceMatcher(None, answer, statement, autojunk=False).ratio() >= CIRCULAR_RATIO
+            ):
+                issues.append(f"circular inference: {row['item_id']}/{ref}")
+    return sorted(set(issues))
+
+def compare_known(issues, known):
+    """Ratchet: new issues fail, and resolved ones must leave the known list."""
+    return ([f"new quality issue: {i}" for i in sorted(set(issues) - set(known))]
+            + [f"resolved issue still listed: {i}" for i in sorted(set(known) - set(issues))])

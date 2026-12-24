@@ -1,55 +1,49 @@
 """Independent grading of successful target responses."""
-import json
+from datetime import datetime, timezone
 from pathlib import Path
-from .judge import grade
-from .runner import digest
-from .client import ClientError
+from .judge import PROMPT_VERSION, grade_row, judge_messages
+from .storage import digest, open_manifest, process, read_log
 
-def grade_run(client, model, questions, answers, evidence, responses, output, max_tokens=4096):
+def latest_responses(responses):
+    """Keep one response per item and repeat: the first success, else the last attempt."""
+    latest={}
+    for r in responses:
+        key=(r["item_id"],r["repeat"])
+        if key not in latest or latest[key]["status"]!="ok":
+            latest[key]=r
+    return latest
+
+def grade_run(client, model, questions, answers, evidence, responses, output, max_tokens=4096, structured=False, concurrency=1):
     q={r["item_id"]:r for r in questions}
     a={r["item_id"]:r for r in answers}
     if len(q)!=len(questions) or len(a)!=len(answers):
         raise ValueError("duplicate item IDs")
     if set(q)!=set(a):
         raise ValueError("question/answer mismatch")
-    latest={}
-    for r in responses:
-        key=(r["item_id"],r["repeat"])
-        if key not in latest or latest[key]["status"]!="ok":
-            latest[key]=r
+    latest=latest_responses(responses)
     if any(k[0] not in q for k in latest):
         raise ValueError("unknown response item")
     output=Path(output)
     output.mkdir(parents=True,exist_ok=True)
     path=output/"grades.jsonl"
-    manifest=output/"judge_manifest.json"
-    identity=digest([model,max_tokens,questions,answers,evidence,responses])
-    if manifest.exists():
-        if json.loads(manifest.read_text())["identity"]!=identity:
-            raise ValueError("grading identity mismatch")
-    else:
-        if path.exists():
-            raise ValueError("grades exist without manifest")
-        manifest.write_text(json.dumps({"identity":identity,"model":model,"max_tokens":max_tokens}),encoding="utf-8")
+    identity=digest(dict(model=model,max_tokens=max_tokens,prompt=PROMPT_VERSION,structured=structured))
+    items={k:digest(judge_messages(q[k],a[k],"",evidence)) for k in sorted({k for k,_ in latest})}
+    open_manifest(output/"judge_manifest.json",path,identity,items,
+                  dict(started_at=datetime.now(timezone.utc).isoformat(),prompt=PROMPT_VERSION,model=model,max_tokens=max_tokens,structured=structured,concurrency=concurrency))
+    hashes={k:digest([r["status"],r.get("answer")]) for k,r in latest.items()}
     done=set()
-    if path.exists():
-        for line in path.read_text(encoding="utf-8").splitlines():
-            r=json.loads(line)
-            if r["status"] in ("graded","target_failed"):
-                done.add((r["item_id"],r["repeat"]))
-    with path.open("a",encoding="utf-8") as stream:
-        for key,r in latest.items():
-            if key in done:
-                continue
-            row=dict(item_id=key[0],repeat=key[1])
-            if r["status"]!="ok":
-                row.update(status="target_failed",target_status=r["status"])
-            else:
-                try:
-                    row.update(grade(client,model,q[key[0]],a[key[0]],r["answer"],evidence,max_tokens))
-                    row["status"]="graded"
-                except (ClientError,ValueError,KeyError,TypeError,IndexError,AttributeError) as exc:
-                    row.update(status="judge_error",error_type=type(exc).__name__)
-            stream.write(json.dumps(row,ensure_ascii=False)+"\n")
-            stream.flush()
+    for r in read_log(path):
+        key=(r["item_id"],r["repeat"])
+        if r["status"]=="graded" and hashes.get(key,r["response_sha256"])!=r["response_sha256"]:
+            raise ValueError(f"graded response changed: {key[0]} repeat {key[1]}")
+        # A failed response that later succeeded has a new hash and is graded then.
+        if r["status"] in ("graded","target_failed") and hashes.get(key)==r["response_sha256"]:
+            done.add(key)
+    def work(key):
+        r=latest[key]
+        row=dict(item_id=key[0],repeat=key[1],response_sha256=hashes[key])
+        if r["status"]!="ok":
+            return dict(row,status="target_failed",target_status=r["status"])
+        return dict(row,**grade_row(client,model,q[key[0]],a[key[0]],r["answer"],evidence,max_tokens,structured))
+    process([k for k in latest if k not in done],work,path,concurrency)
     return path

@@ -1,0 +1,84 @@
+{"item_id": "WAF-W23-001", "verdict": "concept"}
+{"item_id": "WAF-W23-002", "verdict": "refuted"}
+{"item_id": "WAF-W23-003", "verdict": "confirmed"}
+{"item_id": "WAF-W23-004", "verdict": "confirmed"}
+{"item_id": "WAF-W24-001", "verdict": "concept"}
+{"item_id": "WAF-W24-002", "verdict": "mixed"}
+{"item_id": "WAF-W24-003", "verdict": "confirmed"}
+{"item_id": "WAF-W25-001", "verdict": "concept"}
+{"item_id": "WAF-W25-002", "verdict": "mixed"}
+{"item_id": "WAF-W25-003", "verdict": "confirmed"}
+{"item_id": "WAF-W26-001", "verdict": "concept"}
+{"item_id": "WAF-W26-002", "verdict": "confirmed"}
+{"item_id": "WAF-W26-003", "verdict": "refuted"}
+{"item_id": "WAF-W27-001", "verdict": "concept"}
+{"item_id": "WAF-W27-002", "verdict": "mixed"}
+{"item_id": "WAF-W27-003", "verdict": "mixed"}
+{"item_id": "WAF-W28-001", "verdict": "mixed"}
+{"item_id": "WAF-W28-002", "verdict": "insufficient"}
+{"item_id": "WAF-W28-003", "verdict": "mixed"}
+{"item_id": "WAF-W29-001", "verdict": "concept"}
+{"item_id": "WAF-W29-002", "verdict": "mixed"}
+{"item_id": "WAF-W29-003", "verdict": "refuted"}
+{"item_id": "WAF-W18-001", "verdict": "mixed"}
+{"item_id": "WAF-W18-002", "verdict": "confirmed"}
+{"item_id": "WAF-W18-003", "verdict": "mixed"}
+{"item_id": "WAF-W18-004", "verdict": "mixed"}
+{"item_id": "WAF-W36-001", "verdict": "concept"}
+{"item_id": "WAF-W36-002", "verdict": "refuted"}
+{"item_id": "WAF-W36-003", "verdict": "confirmed"}
+{"item_id": "WAF-W36-004", "verdict": "mixed"}
+{"item_id": "WAF-W37-001", "verdict": "mixed"}
+{"item_id": "WAF-W37-002", "verdict": "refuted"}
+{"item_id": "WAF-W37-003", "verdict": "confirmed"}
+{"item_id": "WAF-W37-004", "verdict": "mixed"}
+{"item_id":"WAF-W16-001","verdict":"concept"}
+{"item_id":"WAF-W16-002","verdict":"confirmed"}
+{"item_id":"WAF-W16-003","verdict":"insufficient"}
+{"item_id":"WAF-W17-001","verdict":"concept"}
+{"item_id":"WAF-W17-002","verdict":"concept"}
+{"item_id":"WAF-W17-003","verdict":"confirmed"}
+{"item_id":"WAF-W17-004","verdict":"mixed"}
+{"item_id":"WAF-W19-001","verdict":"refuted"}
+{"item_id":"WAF-W19-002","verdict":"confirmed"}
+{"item_id":"WAF-W19-003","verdict":"confirmed"}
+{"item_id":"WAF-W19-004","verdict":"insufficient"}
+{"item_id":"WAF-W20-001","verdict":"mixed"}
+{"item_id":"WAF-W20-002","verdict":"confirmed"}
+{"item_id":"WAF-W20-003","verdict":"confirmed"}
+{"item_id":"WAF-W20-004","verdict":"insufficient"}
+{"item_id":"WAF-W21-001","verdict":"concept"}
+{"item_id":"WAF-W21-002","verdict":"mixed"}
+{"item_id":"WAF-W21-003","verdict":"refuted"}
+{"item_id":"WAF-W22-001","verdict":"concept"}
+{"item_id":"WAF-W22-002","verdict":"confirmed"}
+{"item_id":"WAF-W22-003","verdict":"insufficient"}
+{"item_id":"WAF-W30-001","verdict":"concept"}
+{"item_id":"WAF-W30-002","verdict":"concept"}
+{"item_id":"WAF-W30-003","verdict":"insufficient"}
+{"item_id":"WAF-W31-001","verdict":"concept"}
+{"item_id":"WAF-W31-002","verdict":"confirmed"}
+{"item_id":"WAF-W31-003","verdict":"insufficient"}
+{"item_id":"WAF-W32-001","verdict":"concept"}
+{"item_id":"WAF-W32-002","verdict":"confirmed"}
+{"item_id":"WAF-W32-003","verdict":"confirmed"}
+{"item_id":"WAF-W32-004","verdict":"insufficient"}
+{"item_id":"WAF-W33-001","verdict":"mixed"}
+{"item_id":"WAF-W33-002","verdict":"mixed"}
+{"item_id":"WAF-W33-003","verdict":"mixed"}
+{"item_id":"WAF-W33-004","verdict":"mixed"}
+{"item_id":"WAF-W34-001","verdict":"refuted"}
+{"item_id":"WAF-W34-002","verdict":"refuted"}
+{"item_id":"WAF-W34-003","verdict":"mixed"}
+{"item_id":"WAF-W35-001","verdict":"concept"}
+{"item_id":"WAF-W35-002","verdict":"confirmed"}
+{"item_id":"WAF-W35-003","verdict":"insufficient"}
+{"item_id":"WAF-W35-004","verdict":"confirmed"}
+{"item_id":"WAF-W38-001","verdict":"concept"}
+{"item_id":"WAF-W38-002","verdict":"mixed"}
+{"item_id":"WAF-W38-003","verdict":"insufficient"}
+{"item_id":"WAF-W38-004","verdict":"mixed"}
+{"item_id":"WAF-W40-001","verdict":"confirmed"}
+{"item_id":"WAF-W40-002","verdict":"refuted"}
+{"item_id":"WAF-W40-003","verdict":"mixed"}
+{"item_id":"WAF-W40-004","verdict":"insufficient"}

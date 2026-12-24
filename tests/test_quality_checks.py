@@ -1,0 +1,47 @@
+import json
+import unittest
+from pathlib import Path
+from cyberbench.dataset_cli import load_records
+from cyberbench.quality_checks import rubric_errors, quality_issues, compare_known
+
+PILOT=Path(__file__).resolve().parents[1]/"dataset/pilot"
+
+def answer(description, points=3, text="결론. 근거를 설명한다."):
+    return [dict(item_id="q",reference_answer=text,criteria=[dict(criterion_id="r",description=description,points=points,evidence_ids=["e"])])]
+
+def inference(statement):
+    return [dict(evidence_id="e",kind="derived_inference",statement=statement)]
+
+class QualityTests(unittest.TestCase):
+    def test_valid_sum(self):
+        self.assertEqual(rubric_errors(answer("구분; A 1점, B 2점; 미충족 또는 모순 요소 0점.")),[])
+    def test_wrong_sum(self):
+        self.assertEqual(rubric_errors(answer("구분; A 2점, B 2점; 미충족 요소 0점.")),["partial credit sum 4 != 3: q/r"])
+    def test_shorthand_rejected(self):
+        for text in ("A·B·C 각 1점","세 필드 각각 1점"):
+            self.assertEqual(rubric_errors(answer(text)),["shorthand partial credit: q/r"])
+    def test_alternative_and_word_ending_in_gak(self):
+        self.assertEqual(rubric_errors(answer("의미; 조회 의미 3점; 조회만 언급하면 1점; 미충족 0점")),[])
+        self.assertEqual(rubric_errors(answer("설정 시각 1점, 정책 2점")),[])
+    def test_vague_rubric(self):
+        for text in ("구분; 만점: 모두 충족; 부분점수: 일부; 0점: 누락","구분 (2점: 정확, 1점: 일부, 0점: 누락)"):
+            a=answer(text)
+            self.assertEqual(rubric_errors(a),[])
+            self.assertIn("vague rubric: q/r",quality_issues(a,[]))
+    def test_circular_inference(self):
+        a=answer("A 3점",text="결론.\n\n근거를 설명한다.")
+        self.assertEqual(quality_issues(a,inference("결론.\n근거를 설명한다.")),["circular inference: q/e"])
+        self.assertEqual(quality_issues(a,inference("거부 기록이 있으므로 변경되지 않았다.")),[])
+    def test_placeholder(self):
+        e=[dict(evidence_id="s",kind="direct_source",statement="의미",quote="PENDING EXACT QUOTATION")]
+        self.assertEqual(quality_issues(answer("A 3점"),e),["placeholder evidence: s"])
+    def test_scenario_text_is_not_a_placeholder(self):
+        e=[dict(evidence_id="f",kind="scenario_fact",item_id="q",statement="ticket PENDING")]
+        self.assertEqual(quality_issues(answer("A 3점"),e),[])
+    def test_ratchet(self):
+        self.assertEqual(compare_known(["a"],["a"]),[])
+        self.assertEqual(compare_known(["b"],["a"]),["new quality issue: b","resolved issue still listed: a"])
+    def test_pilot_known_issues_current(self):
+        issues=quality_issues(load_records(PILOT/"answers.jsonl"),load_records(PILOT/"evidence.jsonl"))
+        known=json.loads((PILOT/"known_issues.json").read_text(encoding="utf-8"))
+        self.assertEqual(compare_known(issues,known),[])

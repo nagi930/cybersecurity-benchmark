@@ -9,4 +9,4 @@ class TargetInputTests(unittest.TestCase):
         self.assertIn("Scenario text",messages[1]["content"])
         self.assertNotIn("SECRET_",str(messages))
     def test_empty_scenario(self):
-        self.assertIn("Question text",target_messages(dict(question="Question text"))[1]["content"])
+        self.assertEqual(target_messages(dict(question="Question text",scenario=""))[1]["content"],"Question:\nQuestion text")
