@@ -19,3 +19,15 @@ This pass was done by an AI assistant. It is not a human or independent review, 
 - Rewrote W39-003: in Prevention mode, Matched defers to the final anomaly scoring rule.
 
 Still open: depth of EL4 and EL5 answers, generic headings, publication rights for sources, and human review.
+
+## 2026-12-24 answer review
+
+Also an AI pass, not a human or independent review. All 162 WAF items remain drafts.
+
+- Rewrote the answers of the first 78 items. Most used generic headings and restated the log without explaining why it supports the conclusion. Each rewrite was compared with its scenario and rubric.
+- W40-004: the plan relied on a March 2025 backup that an 18-month retention period no longer holds, and it misread customers who had left in 2024. The answer and R03 were corrected.
+- W35-001: replaced a citation that did not support the claim with ModSecurity's processing phases and response body access.
+- W37-004: added a sampling range (about 4 to 11 percent) to the estimate from 200 requests.
+- Removed middle dots from answers, rubrics and scenarios. Some rubric labels were reworded; points changed only in W40-004 R03, whose three points are now split 1/1/1.
+
+Still open: human review, probes for the first 78 items, and a check of the rubrics against real model output.

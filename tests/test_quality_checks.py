@@ -38,6 +38,11 @@ class QualityTests(unittest.TestCase):
     def test_scenario_text_is_not_a_placeholder(self):
         e=[dict(evidence_id="f",kind="scenario_fact",item_id="q",statement="ticket PENDING")]
         self.assertEqual(quality_issues(answer("A 3점"),e),[])
+    def test_house_style(self):
+        self.assertEqual(quality_issues(answer("A 3점",text="탐지·허용"),[]),["middle dot: q"])
+        self.assertEqual(quality_issues(answer("A·B 3점"),[]),["middle dot: q"])
+        self.assertEqual(quality_issues(answer("A 3점",text="답.\n\n## 판단 한계\n설명"),[]),["generic heading: q"])
+        self.assertEqual(quality_issues(answer("A 3점",text="답.\n\n## 유출 판정\n설명"),[]),[])
     def test_ratchet(self):
         self.assertEqual(compare_known(["a"],["a"]),[])
         self.assertEqual(compare_known(["b"],["a"]),["new quality issue: b","resolved issue still listed: a"])
