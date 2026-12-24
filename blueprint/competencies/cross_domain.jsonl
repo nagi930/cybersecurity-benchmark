@@ -1,0 +1,30 @@
+{"competency_id":"X01-K001","topic_id":"X01","title":"호스트 및 요청 식별자 연결","status":"draft","source_review":"pending"}
+{"competency_id":"X01-K002","topic_id":"X01","title":"공유 식별자 충돌","status":"draft","source_review":"pending"}
+{"competency_id":"X01-K003","topic_id":"X01","title":"시간 오차 반영","status":"draft","source_review":"pending"}
+{"competency_id":"X02-K001","topic_id":"X02","title":"웹 요청과 서버 프로세스 연결","status":"draft","source_review":"pending"}
+{"competency_id":"X02-K002","topic_id":"X02","title":"애플리케이션 처리 증거","status":"draft","source_review":"pending"}
+{"competency_id":"X02-K003","topic_id":"X02","title":"인과관계 한계","status":"draft","source_review":"pending"}
+{"competency_id":"X03-K001","topic_id":"X03","title":"웹 사용자와 OS 계정 구분","status":"draft","source_review":"pending"}
+{"competency_id":"X03-K002","topic_id":"X03","title":"인증 세션 연결","status":"draft","source_review":"pending"}
+{"competency_id":"X03-K003","topic_id":"X03","title":"공유 계정 한계","status":"draft","source_review":"pending"}
+{"competency_id":"X04-K001","topic_id":"X04","title":"DNS 프록시 EDR 통신 연결","status":"draft","source_review":"pending"}
+{"competency_id":"X04-K002","topic_id":"X04","title":"NAT 경계 해석","status":"draft","source_review":"pending"}
+{"competency_id":"X04-K003","topic_id":"X04","title":"후속 통신 증거","status":"draft","source_review":"pending"}
+{"competency_id":"X05-K001","topic_id":"X05","title":"취약점 성립과 실제 영향","status":"draft","source_review":"pending"}
+{"competency_id":"X05-K002","topic_id":"X05","title":"요청과 실행 증거 연결","status":"draft","source_review":"pending"}
+{"competency_id":"X05-K003","topic_id":"X05","title":"대안 원인 검토","status":"draft","source_review":"pending"}
+{"competency_id":"X06-K001","topic_id":"X06","title":"다중 로그 시간 정렬","status":"draft","source_review":"pending"}
+{"competency_id":"X06-K002","topic_id":"X06","title":"순서 불확실성","status":"draft","source_review":"pending"}
+{"competency_id":"X06-K003","topic_id":"X06","title":"사건 타임라인 작성","status":"draft","source_review":"pending"}
+{"competency_id":"X07-K001","topic_id":"X07","title":"제품별 판정 의미 비교","status":"draft","source_review":"pending"}
+{"competency_id":"X07-K002","topic_id":"X07","title":"상충 증거 해결","status":"draft","source_review":"pending"}
+{"competency_id":"X07-K003","topic_id":"X07","title":"독립 증거 확인","status":"draft","source_review":"pending"}
+{"competency_id":"X08-K001","topic_id":"X08","title":"영향 호스트 식별","status":"draft","source_review":"pending"}
+{"competency_id":"X08-K002","topic_id":"X08","title":"영향 사용자 및 데이터","status":"draft","source_review":"pending"}
+{"competency_id":"X08-K003","topic_id":"X08","title":"미관측 범위 명시","status":"draft","source_review":"pending"}
+{"competency_id":"X09-K001","topic_id":"X09","title":"차단 이후 잔존 위험","status":"draft","source_review":"pending"}
+{"competency_id":"X09-K002","topic_id":"X09","title":"대응 완료 증거","status":"draft","source_review":"pending"}
+{"competency_id":"X09-K003","topic_id":"X09","title":"추가 조사 우선순위","status":"draft","source_review":"pending"}
+{"competency_id":"X10-K001","topic_id":"X10","title":"사실 추론 결론 구분","status":"draft","source_review":"pending"}
+{"competency_id":"X10-K002","topic_id":"X10","title":"교차 증거 인용","status":"draft","source_review":"pending"}
+{"competency_id":"X10-K003","topic_id":"X10","title":"업무 보고 작성","status":"draft","source_review":"pending"}
