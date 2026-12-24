@@ -65,3 +65,49 @@ AI pass. Added conclusion-only, hedging and misconception answers for the 55 EL4
 - Replaced generic critical errors in 54 items with the specific mistake a reader would make. W01-004 keeps its text because development cases refer to it.
 
 Still open: 23 EL1 to EL3 items without probes, human grading, and real model output.
+
+## 2026-12-24 first EDR batch
+
+AI authored. 18 drafts cover E05 process relationships, E11 task scheduler, E19 PowerShell and E33 Windows security events. Levels: EL1 1, EL2 4, EL3 5, EL4 6, EL5 2. Verdicts: concept 5, confirmed 3, refuted 3, mixed 5, insufficient 2.
+
+- Nineteen evidence records quote Microsoft documentation. Quotes came from page fetches and search excerpts on 2026-12-24.
+- These statements rest on general knowledge and need a source check or a lab test: job objects, PowerShell 7 log and policy locations, missing script block logging in PowerShell 2.0, PSReadLine history, the 7009 and 7000 behaviour of a non-service program, error 0x80070002 with event 203, and recovery of files from a truncated ZIP.
+- The expected probe scores are the author's. No model or human has graded these items.
+
+## 2026-12-24 second EDR batch
+
+AI authored. 23 drafts cover E01 to E04 (Windows internals, boot, core processes, processes and threads), E13 (security model) and E14 (authentication). Levels: EL1 3, EL2 5, EL3 7, EL4 6, EL5 2. Verdicts: concept 8, confirmed 3, refuted 4, mixed 7, insufficient 1.
+
+- Eighteen new evidence records quote Microsoft pages, from fetches or search excerpts.
+- LOGON-NOREUSE quotes only a column heading. The network logon rows in that table must be checked by hand.
+- Statements that still need a source or lab check: the smss session startup sequence, which processes stop the system when ended, per-user services, the fodhelper registry sequence, CRL requests from lsass, credentials kept after logoff, and event 4703.
+
+## 2026-12-24 third EDR batch
+
+AI authored. 17 drafts cover E09 (registry), E10 (services), E26 (persistence), E27 (privilege and credentials) and E28 (defense evasion). Levels: EL1 2, EL2 2, EL3 6, EL4 5, EL5 2. Verdicts: concept 4, confirmed 3, refuted 3, mixed 5, insufficient 2.
+
+- Source quotes come from search excerpts, not full page reads. Two of the thirteen sources (Sysmon Community Guide, Splunk) are not Microsoft pages.
+- Statements that still need a source or lab check: Terminal Services policy precedence, StartupApproved, event 7009 timing when a service runs an ordinary command, Credential Guard scope, which exclusion changes tamper protection blocks, and removal of sensor kernel callbacks.
+
+## 2026-12-24 fourth EDR batch
+
+AI authored. 14 drafts cover E23 (living off the land), E25 (ATT&CK mapping), E29 (network, remote access, exfiltration) and E30 (malware and ransomware). Levels: EL1 1, EL2 2, EL3 4, EL4 5, EL5 2. Verdicts: concept 3, confirmed 2, refuted 3, mixed 4, insufficient 2.
+
+- Quotes come from fetched pages (MITRE ATT&CK, LOLBAS, Microsoft Sysmon), read through a page summarizer. A reviewer should compare them with the live pages.
+- The ATT&CK page for T1218.011 lists TA0005 as Stealth. E25-001 records the name change; the ATT&CK version should be pinned before release.
+- Statements that still need a source or lab check: BITS job persistence and notify command behaviour, session token revocation after a password change, RDP failures logged as logon type 3, typical entropy of compressed formats, and partial recovery of split archives.
+
+## 2026-12-24 fifth and sixth EDR batches
+
+AI authored. 32 drafts cover E06 (memory), E07 (handles and IPC), E08 (file system), E12 (WMI and COM), E16 (PE and DLL), E17 (drivers), E18 (command line) and E21 (Windows API). Levels: EL1 4, EL2 5, EL3 13, EL4 8, EL5 2. Verdicts: concept 9, confirmed 5, refuted 6, mixed 9, insufficient 3.
+
+- Quotes come from fetched Microsoft pages read through a page summarizer. A reviewer should compare them with the live pages.
+- Statements that still need a source or lab check: module stomping and sleep masking behaviour, $FILE_NAME timestamp propagation on rename, default Prefetch state on Windows Server, BAM and SRUM retention, Authenticode hash exclusions, Known DLL membership of version.dll, APC alertable wait, and vulnerable driver effects on sensors.
+
+## 2026-12-24 seventh and eighth EDR batches
+
+AI authored. 29 drafts cover E22 (normal software), E31 (Sigma and Elastic), E32 (Sysmon), E34 (forensic artifacts), E35 (sensor visibility), E36 (response state) and E40 (synthesis). Levels: EL1 1, EL2 4, EL3 12, EL4 8, EL5 4. Verdicts: concept 5, confirmed 4, refuted 6, mixed 10, insufficient 4.
+
+- The Microsoft incident response guidebook confirms that Prefetch is off by default on Windows Server. EDR-E08-005 now cites it.
+- Guidebook, Velociraptor and Mandiant quotes come from search excerpts. The other new quotes come from fetched pages read through a summarizer.
+- Statements that still need a source or lab check: Shimcache time meaning on Windows 10, the Prefetch write delay, the Sysmon event 11 behaviour of common editors, CallTrace UNKNOWN for JIT programs, and Fast Startup effects on hiberfil.sys.
