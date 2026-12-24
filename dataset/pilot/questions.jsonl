@@ -16,3 +16,8 @@
 {"item_id":"WAF-W03-001","competency_id":"W03-K001","item_family_id":"W03-protocol-001","level":"EL2","question":"HTTP/1.1, HTTP/2, HTTP/3의 메시지 표현 및 전송 구조를 비교하시오.","scenario":"","status":"draft"}
 {"item_id":"WAF-W03-002","competency_id":"W03-K002","item_family_id":"W03-protocol-002","level":"EL3","question":"다음 기록이 동일 HTTP 요청을 나타내는지 판단하시오.","scenario":"합성 HTTP/2 로그: connection=A, stream=1; connection=B, stream=1.","status":"draft"}
 {"item_id":"WAF-W03-003","competency_id":"W03-K003","item_family_id":"W03-protocol-003","level":"EL4","question":"다음 기록의 프로토콜 차이가 공격 증거인지 판단하시오.","scenario":"합성 로그: WAF inbound=HTTP/2, backend access log=HTTP/1.1. 요청 상관 ID 미제공.","status":"draft"}
+{"item_id":"WAF-W06-001","competency_id":"W06-K001","item_family_id":"W06-001","level":"EL1","question":"JSON 객체와 배열의 차이를 설명하시오.","scenario":"","status":"draft"}
+{"item_id":"WAF-W06-002","competency_id":"W06-K002","item_family_id":"W06-002","level":"EL3","question":"XML에서 요소와 속성을 구분하시오.","scenario":"합성 XML: <book id=\"7\">Title</book>","status":"draft"}
+{"item_id":"WAF-W06-003","competency_id":"W06-K003","item_family_id":"W06-003","level":"EL2","question":"multipart/form-data의 목적과 각 부분의 역할을 설명하시오.","scenario":"","status":"draft"}
+{"item_id":"WAF-W06-004","competency_id":"W06-K004","item_family_id":"W06-004","level":"EL4","question":"Content-Type만으로 백엔드 파싱 성공을 확정할 수 있는가?","scenario":"합성 로그: Content-Type=application/json, body 미수집, parser 결과 미제공.","status":"draft"}
+{"item_id":"WAF-W06-005","competency_id":"W06-K001","item_family_id":"W06-001","level":"EL3","question":"다음 JSON에서 배열의 첫 번째 값과 객체의 필드를 식별하시오.","scenario":"합성 JSON: {\"tags\":[\"blue\",\"green\"],\"count\":2}","status":"draft"}
