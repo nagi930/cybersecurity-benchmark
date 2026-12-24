@@ -57,4 +57,19 @@ def check_records(questions, answers, evidence, competency_ids, release=False):
         done.add(key)
     for key in e:
         visit(key)
+    # Follow every premise, not just direct criterion references.
+    for item_id,row in a.items():
+        seen=set()
+        pending=[ref for c in row["criteria"] for ref in c["evidence_ids"]]
+        while pending:
+            ref=pending.pop()
+            if ref in seen or ref not in e:
+                continue
+            seen.add(ref)
+            record=e[ref]
+            if record["kind"]=="scenario_fact" and record.get("item_id")!=item_id:
+                message=f"foreign scenario evidence: {item_id}/{ref}"
+                if message not in errors:
+                    errors.append(message)
+            pending.extend(record.get("premise_ids",[]))
     return errors
