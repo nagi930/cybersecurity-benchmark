@@ -2,7 +2,7 @@
 
 보안 분석 LLM을 평가하는 한국어 벤치마크입니다. WAF, EDR, 공통 보안 지식과 증거 기반 판단 능력을 rubric으로 채점합니다.
 
-> **개발 중입니다.** 현재 WAF 파일럿 78문항은 모두 초안이며, 실제 모델로 검증되지 않았습니다. 점수를 모델 비교에 사용하지 마세요.
+> **개발 중입니다.** 현재 WAF 112문항은 모두 초안이며, 실제 모델로 검증되지 않았습니다. 점수를 모델 비교에 사용하지 마세요.
 
 ## 설치와 검사
 
@@ -33,7 +33,7 @@ cyberbench run --config configs/baseline.example.json \
 - `blueprint/`: 평가 주제와 역량
 - `dataset/`: 문항, 모범답안, 근거, 출처, 보정 사례
 - `src/cyberbench/`: 검증기, 실행기, 채점기
-- `docs/`: [명세](docs/project-spec.md), [진행 상태](docs/progress.md), [결정 기록](docs/decisions.md)
+- `docs/`: [명세](docs/project-spec.md), [진행 상태](docs/progress.md), [결정 기록](docs/decisions.md), [문항 제작 지침](docs/item-authoring-guide.md)
 
 문항과 정답이 모두 공개되어 있어 모델이 이미 학습했을 가능성을 배제할 수 없습니다.
 
