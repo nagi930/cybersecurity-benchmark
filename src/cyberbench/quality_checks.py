@@ -8,6 +8,9 @@ PART = re.compile(r"(\d+)점(?!\s*:)")
 SHORTHAND = re.compile(r"(?<![가-힣])각각?\s*\d+점")
 PLACEHOLDER = re.compile(r"\b(?:PENDING|TODO|TBD)\b|검토 예정|검토 필요")
 CIRCULAR_RATIO = 0.9
+# Headings that name an answer section instead of the technical point at issue.
+GENERIC_HEADING = re.compile(
+    r"^#{1,6}\s*(?:최종\s*|종합\s*)?(?:결론|판단|판정|근거|조사|한계|분석|원리|해석|기술적 (?:원리|근거|해석)|판단 한계|추가 (?:조사|확인))\s*$", re.M)
 
 def _parts(description):
     segments = description.split("미충족")[0].split(";")
@@ -52,7 +55,24 @@ def quality_issues(answers, evidence):
                 and SequenceMatcher(None, answer, statement, autojunk=False).ratio() >= CIRCULAR_RATIO
             ):
                 issues.append(f"circular inference: {row['item_id']}/{ref}")
-    return sorted(set(issues))
+    return sorted(set(issues + style_issues(answers, evidence)))
+
+PLAIN_ENDING = re.compile(r"(?<!니)다(?:\*\*)?(?:\.(?!\w)|\s*\||\s*$)", re.M)
+
+def style_issues(answers, evidence):
+    """House style from docs/reference-answer-standard.md that a machine can check."""
+    issues = []
+    for row in answers:
+        texts = [row["reference_answer"], *row.get("critical_errors", []), *(c["description"] for c in row["criteria"])]
+        if any("·" in t for t in texts):
+            issues.append(f"middle dot: {row['item_id']}")
+        if GENERIC_HEADING.search(row["reference_answer"]):
+            issues.append(f"generic heading: {row['item_id']}")
+        if PLAIN_ENDING.search(re.sub(r"```.*?```", "", row["reference_answer"], flags=re.S)):
+            issues.append(f"plain sentence ending: {row['item_id']}")
+    # Scenario facts repeat the scenario, so this covers the scenario text too.
+    issues += [f"middle dot: {r['evidence_id']}" for r in evidence if "·" in r["statement"]]
+    return issues
 
 def compare_known(issues, known):
     """Ratchet: new issues fail, and resolved ones must leave the known list."""

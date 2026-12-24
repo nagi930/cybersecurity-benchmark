@@ -18,7 +18,8 @@ class ProbeTests(unittest.TestCase):
                 self.assertLessEqual(sum(r["expected_scores"].values()),LIMITS[r["variant"]])
                 if r["variant"]=="misconception":
                     self.assertTrue(r["expected_critical_errors"])
-    def test_every_designed_item_is_probed(self):
+    def test_designed_and_advanced_items_are_probed(self):
         designed={r["item_id"] for r in load_records(ROOT/"dataset/pilot/item_design.jsonl")}
+        advanced={r["item_id"] for r in self.q if r["level"] in ("EL4","EL5")}
         for name in LIMITS:
-            self.assertEqual({r["item_id"] for r in self.p if r["variant"]==name},designed)
+            self.assertEqual({r["item_id"] for r in self.p if r["variant"]==name},designed|advanced)

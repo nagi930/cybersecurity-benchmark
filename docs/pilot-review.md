@@ -19,3 +19,49 @@ This pass was done by an AI assistant. It is not a human or independent review, 
 - Rewrote W39-003: in Prevention mode, Matched defers to the final anomaly scoring rule.
 
 Still open: depth of EL4 and EL5 answers, generic headings, publication rights for sources, and human review.
+
+## 2026-12-24 answer review
+
+Also an AI pass, not a human or independent review. All 162 WAF items remain drafts.
+
+- Rewrote the answers of the first 78 items. Most used generic headings and restated the log without explaining why it supports the conclusion. Each rewrite was compared with its scenario and rubric.
+- W40-004: the plan relied on a March 2025 backup that an 18-month retention period no longer holds, and it misread customers who had left in 2024. The answer and R03 were corrected.
+- W35-001: replaced a citation that did not support the claim with ModSecurity's processing phases and response body access.
+- W37-004: added a sampling range (about 4 to 11 percent) to the estimate from 200 requests.
+- Removed middle dots from answers, rubrics and scenarios. Some rubric labels were reworded; points changed only in W40-004 R03, whose three points are now split 1/1/1.
+
+Still open: human review, probes for the first 78 items, and a check of the rubrics against real model output.
+
+## 2026-12-24 expert depth pass
+
+Also an AI pass. All 162 answers now use the formal 합니다 style and carry practitioner-level detail. Rubrics and points did not change, so the added material is enrichment, not scored content.
+
+Checked against official pages in this pass:
+- AWS WAF log fields (`requestId` as the ALB trace ID, terminating rule types, `ruleMatchDetails`, `overriddenAction`, `oversizeFields`): https://docs.aws.amazon.com/waf/latest/developerguide/logging-fields.html
+- AWS WAF inspection limits: https://docs.aws.amazon.com/waf/latest/developerguide/waf-oversize-request-components.html
+- Azure anomaly scoring, a single Warning rule adds 3 and does not block: https://learn.microsoft.com/en-us/troubleshoot/azure/application-gateway/troubleshoot-waf-anomaly-scoring-rule-949110-blocks
+- CRS 941320 as a paranoia level 2 false positive example: https://coreruleset.org/docs/2-how-crs-works/2-3-false-positives-and-tuning/
+- Personal data breach notice and report within 72 hours: https://law.go.kr/lsLinkCommonInfo.do?lspttninfSeq=67073
+
+The other added statements come from the author's general knowledge and still need source checks by a reviewer.
+
+- W32-002: the request body size changed from 380KB to 760KB, because 20,000 aliases do not fit in 380KB.
+
+## 2026-12-24 expert scoring for EL4 and EL5
+
+Owner decision. All 95 EL4 and EL5 WAF items gained a final criterion worth 2 points (22 items) or 3 points (73 items) for practitioner analysis, and the older criteria were compressed to 7 or 8 points. Each question now asks for that analysis. EL1 to EL3 items did not change.
+
+- Expected probe scores were redone for the 40 probed items. The conclusion-only probe fell from a mean of 3.1 to 2.2 points. These are the author's scores, not model or human results.
+- The other 55 items still have no probes.
+- The five development cases on W01-004 were rescored for its seven criteria. The former full-credit case now earns 7, because it lacks the expert analysis.
+- Each expert criterion rests on an inference record (`-X`). AWS, Azure and privacy law claims also cite official or quoted sources. The rest need source checks.
+
+## 2026-12-24 probes for the remaining EL4 and EL5 items
+
+AI pass. Added conclusion-only, hedging and misconception answers for the 55 EL4 and EL5 items that had none (165 cases). All 95 EL4 and EL5 items and all 84 designed items now have probes, and CI enforces it. The author wrote and scored them, so they show gaps in the rubrics but not Judge accuracy.
+
+- Mean expected totals for the 55 items: conclusion only 2.7 (max 4), hedging 0.5 (max 2), misconception 0.5 (max 2).
+- Tightened nine criteria in eight items where the hedging answer could collect points for generic wording: W01-004, W02-003, W05-004, W06-004, W08-001, W08-002, W08-005 and W08-011.
+- Replaced generic critical errors in 54 items with the specific mistake a reader would make. W01-004 keeps its text because development cases refer to it.
+
+Still open: 23 EL1 to EL3 items without probes, human grading, and real model output.
