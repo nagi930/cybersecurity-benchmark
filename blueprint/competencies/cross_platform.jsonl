@@ -1,0 +1,30 @@
+{"competency_id":"EX01-K001","topic_id":"EX01","title":"Linux 프로세스와 PID","status":"draft","source_review":"pending"}
+{"competency_id":"EX01-K002","topic_id":"EX01","title":"procfs 관측 범위","status":"draft","source_review":"pending"}
+{"competency_id":"EX01-K003","topic_id":"EX01","title":"네임스페이스 식별","status":"draft","source_review":"pending"}
+{"competency_id":"EX02-K001","topic_id":"EX02","title":"셸과 실행 파일","status":"draft","source_review":"pending"}
+{"competency_id":"EX02-K002","topic_id":"EX02","title":"명령 인자 해석","status":"draft","source_review":"pending"}
+{"competency_id":"EX02-K003","topic_id":"EX02","title":"정상 관리 명령","status":"draft","source_review":"pending"}
+{"competency_id":"EX03-K001","topic_id":"EX03","title":"UID GID 권한","status":"draft","source_review":"pending"}
+{"competency_id":"EX03-K002","topic_id":"EX03","title":"sudo 및 인증 로그","status":"draft","source_review":"pending"}
+{"competency_id":"EX03-K003","topic_id":"EX03","title":"권한 변경 증거","status":"draft","source_review":"pending"}
+{"competency_id":"EX04-K001","topic_id":"EX04","title":"systemd 서비스 상태","status":"draft","source_review":"pending"}
+{"competency_id":"EX04-K002","topic_id":"EX04","title":"cron 작업 등록과 실행","status":"draft","source_review":"pending"}
+{"competency_id":"EX04-K003","topic_id":"EX04","title":"정상 유지보수","status":"draft","source_review":"pending"}
+{"competency_id":"EX05-K001","topic_id":"EX05","title":"audit 이벤트 연결","status":"draft","source_review":"pending"}
+{"competency_id":"EX05-K002","topic_id":"EX05","title":"journald 시간 및 필드","status":"draft","source_review":"pending"}
+{"competency_id":"EX05-K003","topic_id":"EX05","title":"수집 정책 한계","status":"draft","source_review":"pending"}
+{"competency_id":"EX06-K001","topic_id":"EX06","title":"정상 도구 이중 용도","status":"draft","source_review":"pending"}
+{"competency_id":"EX06-K002","topic_id":"EX06","title":"GTFOBins 등재와 판정 구분","status":"draft","source_review":"pending"}
+{"competency_id":"EX06-K003","topic_id":"EX06","title":"승인된 관리 맥락","status":"draft","source_review":"pending"}
+{"competency_id":"EX07-K001","topic_id":"EX07","title":"macOS 프로세스 및 실행 이미지","status":"draft","source_review":"pending"}
+{"competency_id":"EX07-K002","topic_id":"EX07","title":"launchd 역할","status":"draft","source_review":"pending"}
+{"competency_id":"EX07-K003","topic_id":"EX07","title":"플랫폼 로그 관측","status":"draft","source_review":"pending"}
+{"competency_id":"EX08-K001","topic_id":"EX08","title":"TCC 권한","status":"draft","source_review":"pending"}
+{"competency_id":"EX08-K002","topic_id":"EX08","title":"Gatekeeper 및 서명","status":"draft","source_review":"pending"}
+{"competency_id":"EX08-K003","topic_id":"EX08","title":"SIP 보호 범위","status":"draft","source_review":"pending"}
+{"competency_id":"EX09-K001","topic_id":"EX09","title":"LaunchAgent 및 Daemon 의미","status":"draft","source_review":"pending"}
+{"competency_id":"EX09-K002","topic_id":"EX09","title":"설치와 실행 구분","status":"draft","source_review":"pending"}
+{"competency_id":"EX09-K003","topic_id":"EX09","title":"정상 자동 시작","status":"draft","source_review":"pending"}
+{"competency_id":"EX10-K001","topic_id":"EX10","title":"플랫폼별 증거 비교","status":"draft","source_review":"pending"}
+{"competency_id":"EX10-K002","topic_id":"EX10","title":"센서 가시성 차이","status":"draft","source_review":"pending"}
+{"competency_id":"EX10-K003","topic_id":"EX10","title":"종합 판단","status":"draft","source_review":"pending"}
