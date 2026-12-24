@@ -1,0 +1,14 @@
+{
+  "status": "provisional",
+  "counts": {
+    "C": 400,
+    "E": 700,
+    "W": 700,
+    "EX": 150,
+    "X": 200,
+    "R": 150,
+    "J": 500
+  },
+  "target_total": 2300,
+  "judge_records": 500
+}
