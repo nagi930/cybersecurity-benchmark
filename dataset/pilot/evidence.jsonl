@@ -29,3 +29,6 @@
 {"evidence_id":"WAF-W05-003-F","kind":"scenario_fact","item_id":"WAF-W05-003","statement":"합성 로그: raw_uri=/search?q=%62ook, normalized_uri=/search?q=book. 백엔드 로그 없음.","status":"draft"}
 {"evidence_id":"WAF-W05-003-I","kind":"derived_inference","premise_ids":["WAF-W05-003-F","RFC3986-CHARSET"],"statement":"두 필드의 기록값은 다르며 백엔드 처리 결과는 확인되지 않았다.","status":"draft"}
 {"evidence_id":"WAF-W05-003-P","kind":"assessment_policy","statement":"원본과 변환값을 보존하고 수집 및 변환 설정을 확인한다.","status":"draft"}
+{"evidence_id":"WAF-W05-004-F","kind":"scenario_fact","item_id":"WAF-W05-004","statement":"합성 로그: raw_value=%2562ook, stage1_value=%62ook. 이후 처리 단계 및 백엔드 로그는 제공되지 않았다.","status":"draft"}
+{"evidence_id":"WAF-W05-004-I","kind":"derived_inference","premise_ids":["WAF-W05-004-F","WAF-W05-001-E"],"statement":"기록은 한 단계의 변환과 일치하지만 후속 디코딩 여부는 확인되지 않는다.","status":"draft"}
+{"evidence_id":"WAF-W05-004-P","kind":"assessment_policy","statement":"각 처리 단계의 설정과 원본 기록을 확인하고 공격 의도나 결과를 단정하지 않는다.","status":"draft"}
