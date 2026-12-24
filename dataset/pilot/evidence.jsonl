@@ -18,3 +18,5 @@
 {"evidence_id":"WAF-W02-003-F","kind":"scenario_fact","statement":"합성 사례: HTTP/1.1, Content-Length=1000, captured_body_bytes=100. 수집 제한 및 연결 종료 여부 미상.","item_id":"WAF-W02-003","status":"draft"}
 {"evidence_id":"WAF-W01-002-E401","kind":"direct_source","source_id":"RFC9110","locator":"15.5.2","quote":"lacks valid authentication credentials","statement":"401은 유효한 인증 자격 증명 부족으로 요청이 적용되지 않았음을 의미한다.","status":"verified"}
 {"evidence_id":"WAF-W01-002-E403","kind":"direct_source","source_id":"RFC9110","locator":"15.5.4","quote":"understood the request but refuses to fulfill it","statement":"403은 요청을 이해했으나 이행을 거부한다는 의미다.","status":"verified"}
+{"evidence_id":"WAF-W01-005-SAFE","kind":"direct_source","source_id":"RFC9110","locator":"9.2.1","quote":"their defined semantics are essentially read-only","statement":"안전성은 메서드의 정의된 의미가 읽기 중심인지에 관한 속성이다.","status":"draft"}
+{"evidence_id":"WAF-W01-005-IDEM","kind":"direct_source","source_id":"RFC9110","locator":"9.2.2","quote":"the intended effect on the server of multiple identical requests","statement":"멱등성은 동일 요청을 반복할 때 의도된 서버 효과가 단일 요청과 같은 속성이다. PUT과 안전 메서드는 멱등적이다.","status":"draft"}
