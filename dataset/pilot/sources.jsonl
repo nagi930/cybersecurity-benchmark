@@ -4,3 +4,6 @@
 {"source_id":"RFC3986","title":"Uniform Resource Identifier (URI): Generic Syntax","url":"https://www.rfc-editor.org/rfc/rfc3986.html","version":"RFC 3986 (2005-01)","accessed_on":"2026-12-24","rights_status":"pending","status":"verified"}
 {"source_id":"RFC9113","title":"HTTP/2","url":"https://www.rfc-editor.org/rfc/rfc9113.html","version":"RFC 9113 (2022-06)","accessed_on":"2026-12-24","rights_status":"pending","status":"verified"}
 {"source_id":"RFC9114","title":"HTTP/3","url":"https://www.rfc-editor.org/rfc/rfc9114.html","version":"RFC 9114 (2022-06)","accessed_on":"2026-12-24","rights_status":"pending","status":"verified"}
+{"source_id":"RFC8259","title":"JSON","url":"https://www.rfc-editor.org/rfc/rfc8259.html","version":"2017-12","accessed_on":"2026-12-24","rights_status":"pending","status":"verified"}
+{"source_id":"RFC7578","title":"multipart/form-data","url":"https://www.rfc-editor.org/rfc/rfc7578.html","version":"2015-07","accessed_on":"2026-12-24","rights_status":"pending","status":"verified"}
+{"source_id":"XML10","title":"XML 1.0 Fifth Edition","url":"https://www.w3.org/TR/xml/","version":"2008-11-26","accessed_on":"2026-12-24","rights_status":"pending","status":"verified"}
