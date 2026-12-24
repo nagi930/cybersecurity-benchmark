@@ -88,3 +88,11 @@ AI authored. 17 drafts cover E09 (registry), E10 (services), E26 (persistence), 
 
 - Source quotes come from search excerpts, not full page reads. Two of the thirteen sources (Sysmon Community Guide, Splunk) are not Microsoft pages.
 - Statements that still need a source or lab check: Terminal Services policy precedence, StartupApproved, event 7009 timing when a service runs an ordinary command, Credential Guard scope, which exclusion changes tamper protection blocks, and removal of sensor kernel callbacks.
+
+## 2026-12-24 fourth EDR batch
+
+AI authored. 14 drafts cover E23 (living off the land), E25 (ATT&CK mapping), E29 (network, remote access, exfiltration) and E30 (malware and ransomware). Levels: EL1 1, EL2 2, EL3 4, EL4 5, EL5 2. Verdicts: concept 3, confirmed 2, refuted 3, mixed 4, insufficient 2.
+
+- Quotes come from fetched pages (MITRE ATT&CK, LOLBAS, Microsoft Sysmon), read through a page summarizer. A reviewer should compare them with the live pages.
+- The ATT&CK page for T1218.011 lists TA0005 as Stealth. E25-001 records the name change; the ATT&CK version should be pinned before release.
+- Statements that still need a source or lab check: BITS job persistence and notify command behaviour, session token revocation after a password change, RDP failures logged as logon type 3, typical entropy of compressed formats, and partial recovery of split archives.
