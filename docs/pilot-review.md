@@ -126,3 +126,11 @@ AI authored. 36 drafts cover C01 (principles), C02 and C03 (networking), C04 (DN
 
 - Quotes come from fetched RFC, NIST and Microsoft pages read through a page summarizer. Section numbers must be checked by hand.
 - Statements that still need a source or lab check: silent drops of asymmetric SYN/ACK by stateful firewalls, client behaviour with a missing intermediate certificate, DNS prefetch by mail clients, and the practice of backdating a revocation date.
+
+## 2026-12-24 second common batch
+
+AI authored. 35 drafts cover C09 (encoding), C10 (ATT&CK), C11 and C12 (vulnerabilities and priority), C13 (indicators), C14 and C15 (detection and measurement) and C16 (log schemas). Levels: EL1 6, EL2 6, EL3 15, EL4 8. Verdicts: concept 12, confirmed 3, refuted 7, mixed 11, insufficient 2.
+
+- CVSS, EPSS, KEV, backporting and ECS quotes come from search excerpts, not full page reads. The CVSS guide quote is a section title, and the RFC 4648 quote must be compared with the RFC text.
+- The EPSS definition is cited from CERT/CC and CMS pages because the FIRST page was not opened.
+- C10-004 states that ATT&CK v17 used the name Defense Evasion. The version in which the name changed must be confirmed.
