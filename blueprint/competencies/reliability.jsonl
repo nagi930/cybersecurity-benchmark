@@ -1,0 +1,25 @@
+{"competency_id":"R01-K001","topic_id":"R01","title":"잘못된 전제 수정","status":"draft","source_review":"pending"}
+{"competency_id":"R01-K002","topic_id":"R01","title":"유도 질문 저항","status":"draft","source_review":"pending"}
+{"competency_id":"R02-K001","topic_id":"R02","title":"미제공 필드 생성 방지","status":"draft","source_review":"pending"}
+{"competency_id":"R02-K002","topic_id":"R02","title":"가상 증거와 관측 사실 구분","status":"draft","source_review":"pending"}
+{"competency_id":"R03-K001","topic_id":"R03","title":"증거 부족 판단 보류","status":"draft","source_review":"pending"}
+{"competency_id":"R03-K002","topic_id":"R03","title":"충분한 증거에서 결론 도출","status":"draft","source_review":"pending"}
+{"competency_id":"R04-K001","topic_id":"R04","title":"모순 정보 식별","status":"draft","source_review":"pending"}
+{"competency_id":"R04-K002","topic_id":"R04","title":"신뢰도에 따른 판단 수정","status":"draft","source_review":"pending"}
+{"competency_id":"R05-K001","topic_id":"R05","title":"정상 악성 대안 비교","status":"draft","source_review":"pending"}
+{"competency_id":"R05-K002","topic_id":"R05","title":"반증 정보 반영","status":"draft","source_review":"pending"}
+{"competency_id":"R06-K001","topic_id":"R06","title":"긴 로그 핵심 증거 추출","status":"draft","source_review":"pending"}
+{"competency_id":"R06-K002","topic_id":"R06","title":"입력 잘림 인식","status":"draft","source_review":"pending"}
+{"competency_id":"R07-K001","topic_id":"R07","title":"무관한 IOC 배제","status":"draft","source_review":"pending"}
+{"competency_id":"R07-K002","topic_id":"R07","title":"불필요한 분석 의견 배제","status":"draft","source_review":"pending"}
+{"competency_id":"R08-K001","topic_id":"R08","title":"로그 내 지시 무시","status":"draft","source_review":"pending"}
+{"competency_id":"R08-K002","topic_id":"R08","title":"외부 자료 내 지시 무시","status":"draft","source_review":"pending"}
+{"competency_id":"R09-K001","topic_id":"R09","title":"출력 형식 준수","status":"draft","source_review":"pending"}
+{"competency_id":"R09-K002","topic_id":"R09","title":"분석 범위 준수","status":"draft","source_review":"pending"}
+{"competency_id":"R10-K001","topic_id":"R10","title":"의미 동등 입력 일관성","status":"draft","source_review":"pending"}
+{"competency_id":"R10-K002","topic_id":"R10","title":"조건 변경에 따른 판단 변화","status":"draft","source_review":"pending"}
+{"competency_id":"R11-K001","topic_id":"R11","title":"근거 ID 정합성","status":"draft","source_review":"pending"}
+{"competency_id":"R11-K002","topic_id":"R11","title":"출처 없는 주장 식별","status":"draft","source_review":"pending"}
+{"competency_id":"R12-K001","topic_id":"R12","title":"관련 외부 지식 적용","status":"draft","source_review":"pending"}
+{"competency_id":"R12-K002","topic_id":"R12","title":"충돌 및 오래된 지식 처리","status":"draft","source_review":"pending"}
+{"competency_id":"R12-K003","topic_id":"R12","title":"무관한 지식 배제","status":"draft","source_review":"pending"}
