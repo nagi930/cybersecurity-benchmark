@@ -1,0 +1,23 @@
+{
+  "status": "structural_review_pass_semantic_pending",
+  "topics": 149,
+  "competencies": 514,
+  "target_competencies": 490,
+  "judge_competencies": 24,
+  "duplicate_ids": 0,
+  "missing_topics": [],
+  "invalid_topic_refs": [],
+  "exact_title_duplicates": [
+    [
+      "차단 이후 잔존 위험",
+      2
+    ]
+  ],
+  "source_review": "WSTG category-level only; individual claims not verified",
+  "remaining": [
+    "semantic overlap and missing competencies",
+    "source mapping and version verification",
+    "EL and scenario requirements",
+    "final allocation"
+  ]
+}
