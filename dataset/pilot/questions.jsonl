@@ -11,3 +11,4 @@
 {"item_id":"WAF-W04-003","competency_id":"W04-K003","item_family_id":"W04-uri-003","level":"EL2","question":"상대 URI 참조를 해석하려면 어떤 정보가 필요한가?","scenario":"","status":"draft"}
 {"item_id":"WAF-W05-001","competency_id":"W05-K001","item_family_id":"W05-uri-001","level":"EL2","question":"URI 퍼센트 인코딩의 표현 단위와 형식을 설명하시오.","scenario":"","status":"draft"}
 {"item_id":"WAF-W05-002","competency_id":"W05-K002","item_family_id":"W05-character-encoding","level":"EL2","question":"URI 퍼센트 인코딩을 해석할 때 문자 인코딩과 옥텟의 관계를 설명하시오.","scenario":"","status":"draft"}
+{"item_id":"WAF-W05-003","competency_id":"W05-K003","item_family_id":"W05-log-normalization","level":"EL3","question":"두 URI 필드의 차이와 분석상 한계를 설명하시오.","scenario":"합성 로그: raw_uri=/search?q=%62ook, normalized_uri=/search?q=book. 백엔드 로그 없음.","status":"draft"}
