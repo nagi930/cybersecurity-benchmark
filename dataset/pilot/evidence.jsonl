@@ -9,3 +9,10 @@
 {"evidence_id":"RFC9110-SAFE","kind":"direct_source","statement":"안전 메서드의 정의는 읽기 중심 의미이며 실제 구현의 부작용을 배제하지 않는다.","source_id":"RFC9110","locator":"9.2.1","quote":"their defined semantics are essentially read-only","status":"draft"}
 {"evidence_id":"WAF-W01-003-P","kind":"assessment_policy","statement":"표준 의미와 실제 관측을 구분하고 근거가 부족하면 추가 기록을 확인한다.","status":"draft"}
 {"evidence_id":"WAF-W01-002-E1","kind":"direct_source","source_id":"RFC9110","locator":"15.5.2–15.5.5","quote":"or is not willing to disclose that one exists","statement":"401은 유효한 인증 자격 증명 부족, 403은 요청 이해 후 이행 거부, 404는 현재 표현을 찾지 못했거나 존재 공개를 원하지 않는 경우를 포함한다.","status":"draft"}
+{"evidence_id":"WAF-W02-001-E","kind":"direct_source","statement":"HTTP/1.1 메시지 시작 행은 요청 행 또는 상태 행이다.","source_id":"RFC9112","locator":"2.1","quote":"start-line     = request-line / status-line","status":"draft"}
+{"evidence_id":"WAF-W02-001-P","kind":"assessment_policy","statement":"프로토콜 정의와 실제 로그 수집 범위를 구분하며 미확인 사실을 단정하지 않는다.","status":"draft"}
+{"evidence_id":"WAF-W02-002-E","kind":"direct_source","statement":"빈 행은 헤더 영역 종료를 나타낸다.","source_id":"RFC9112","locator":"2.1–2.2","quote":"an empty line indicating the end of the header section","status":"draft"}
+{"evidence_id":"WAF-W02-002-P","kind":"assessment_policy","statement":"프로토콜 정의와 실제 로그 수집 범위를 구분하며 미확인 사실을 단정하지 않는다.","status":"draft"}
+{"evidence_id":"WAF-W02-003-E","kind":"direct_source","statement":"본문 파싱은 메시지 본문 길이 또는 연결 종료를 고려한다.","source_id":"RFC9112","locator":"2.2","quote":"an amount of octets equal to the message body length","status":"draft"}
+{"evidence_id":"WAF-W02-003-P","kind":"assessment_policy","statement":"프로토콜 정의와 실제 로그 수집 범위를 구분하며 미확인 사실을 단정하지 않는다.","status":"draft"}
+{"evidence_id":"WAF-W02-003-F","kind":"scenario_fact","statement":"합성 사례: HTTP/1.1, Content-Length=1000, captured_body_bytes=100. 수집 제한 및 연결 종료 여부 미상.","item_id":"WAF-W02-003","status":"draft"}
