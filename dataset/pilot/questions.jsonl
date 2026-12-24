@@ -21,3 +21,8 @@
 {"item_id":"WAF-W06-003","competency_id":"W06-K003","item_family_id":"W06-003","level":"EL2","question":"multipart/form-data의 목적과 각 부분의 역할을 설명하시오.","scenario":"","status":"draft"}
 {"item_id":"WAF-W06-004","competency_id":"W06-K004","item_family_id":"W06-004","level":"EL4","question":"Content-Type만으로 백엔드 파싱 성공을 확정할 수 있는가?","scenario":"합성 로그: Content-Type=application/json, body 미수집, parser 결과 미제공.","status":"draft"}
 {"item_id":"WAF-W06-005","competency_id":"W06-K001","item_family_id":"W06-001","level":"EL3","question":"다음 JSON에서 배열의 첫 번째 값과 객체의 필드를 식별하시오.","scenario":"합성 JSON: {\"tags\":[\"blue\",\"green\"],\"count\":2}","status":"draft"}
+{"item_id":"WAF-W07-001","competency_id":"W07-K001","item_family_id":"W07-001","level":"EL3","question":"요소, 속성, 텍스트를 식별하시오.","scenario":"<p class=\"note\">Hello</p>","status":"draft"}
+{"item_id":"WAF-W07-002","competency_id":"W07-K002","item_family_id":"W07-002","level":"EL2","question":"HTML 원본과 DOM의 관계를 설명하시오.","scenario":"","status":"draft"}
+{"item_id":"WAF-W07-003","competency_id":"W07-K003","item_family_id":"W07-003","level":"EL4","question":"같은 문자열이 HTML 텍스트와 속성에 나타날 때 동일한 의미라고 판단할 수 있는가?","scenario":"","status":"draft"}
+{"item_id":"WAF-W08-001","competency_id":"W08-K001","item_family_id":"W08-001","level":"EL4","question":"응답에 script 요소가 기록됐다는 사실만으로 실행을 확정할 수 있는가?","scenario":"합성 응답 로그: script 요소 존재, 브라우저 실행 기록 없음.","status":"draft"}
+{"item_id":"WAF-W08-003","competency_id":"W08-K003","item_family_id":"W08-003","level":"EL3","question":"브라우저 DOM 값 변경 기록으로 서버 코드 실행을 확정할 수 있는가?","scenario":"합성 브라우저 기록: 링크 속성값 변경. 서버 로그 없음.","status":"draft"}
