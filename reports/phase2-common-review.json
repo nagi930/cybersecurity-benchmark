@@ -1,0 +1,29 @@
+{
+  "status": "draft_review",
+  "topic_count": 25,
+  "competency_count": 110,
+  "checks": {
+    "unique_ids": "pass",
+    "all_common_topics_present": "pass",
+    "source_review": "pending",
+    "semantic_review": "preliminary"
+  },
+  "issues": [
+    {
+      "issue": "C06과 W15~W18의 중첩",
+      "resolution": "공통 원리와 웹 적용 분리"
+    },
+    {
+      "issue": "C08과 E16의 중첩",
+      "resolution": "서명 원리와 PE 적용 분리"
+    },
+    {
+      "issue": "C21~C24와 R/X의 중첩",
+      "resolution": "공통 판단 원리와 복합 사례 및 모델 신뢰성 분리"
+    }
+  ],
+  "limitations": [
+    "원자료 직접 대조 미수행",
+    "EL 및 필수 사례 배정 미완료"
+  ]
+}
