@@ -1,0 +1,9 @@
+{
+  "base_url": "http://127.0.0.1:8000/v1",
+  "model": "google/gemma-4-31B-it-qat-w4a16-ct",
+  "timeout": 600,
+  "max_tokens": 4096,
+  "concurrency": 4,
+  "max_retries": 2,
+  "structured_output": true
+}
