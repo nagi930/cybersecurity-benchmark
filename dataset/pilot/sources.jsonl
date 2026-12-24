@@ -8,3 +8,5 @@
 {"source_id":"RFC7578","title":"multipart/form-data","url":"https://www.rfc-editor.org/rfc/rfc7578.html","version":"2015-07","accessed_on":"2026-12-24","rights_status":"pending","status":"verified"}
 {"source_id":"XML10","title":"XML 1.0 Fifth Edition","url":"https://www.w3.org/TR/xml/","version":"2008-11-26","accessed_on":"2026-12-24","rights_status":"pending","status":"verified"}
 {"source_id":"WHATWG-HTML","title":"HTML Living Standard","url":"https://html.spec.whatwg.org/","version":"Living Standard, 2026-12-21","accessed_on":"2026-12-24","rights_status":"pending","status":"verified"}
+{"source_id":"WHATWG-FETCH","title":"Fetch Living Standard","url":"https://fetch.spec.whatwg.org/","version":"pending verification","accessed_on":"2026-12-24","rights_status":"pending","status":"draft"}
+{"source_id":"W3C-CSP3","title":"Content Security Policy Level 3","url":"https://www.w3.org/TR/CSP3/","version":"pending verification","accessed_on":"2026-12-24","rights_status":"pending","status":"draft"}
