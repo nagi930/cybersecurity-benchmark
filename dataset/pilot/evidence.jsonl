@@ -55,3 +55,13 @@
 {"evidence_id":"WAF-W06-005-E","kind":"direct_source","statement":"관련 형식의 표준 정의를 참조한다. 세부 인용 및 적용 범위 검토 필요.","source_id":"RFC8259","locator":"1","quote":"An object is an unordered collection","status":"draft"}
 {"evidence_id":"WAF-W06-005-F","kind":"scenario_fact","item_id":"WAF-W06-005","statement":"합성 JSON: {\"tags\":[\"blue\",\"green\"],\"count\":2}","status":"draft"}
 {"evidence_id":"WAF-W06-005-P","kind":"assessment_policy","statement":"표준 구문과 관측된 사례 및 실제 처리 결과를 구분한다.","status":"draft"}
+{"evidence_id":"HTML-ELEMENTS","kind":"direct_source","source_id":"WHATWG-HTML","locator":"1.10","quote":"a tree of elements and text","statement":"HTML 문서는 요소와 텍스트의 트리 구조를 갖는다.","status":"draft"}
+{"evidence_id":"HTML-DOM","kind":"direct_source","source_id":"WHATWG-HTML","locator":"1.10","quote":"turning it into a DOM","statement":"HTML 파싱은 DOM을 생성하며 DOM 요소는 API로 변경할 수 있다.","status":"draft"}
+{"evidence_id":"WAF-W07-001-F","kind":"scenario_fact","item_id":"WAF-W07-001","statement":"<p class=\"note\">Hello</p>","status":"draft"}
+{"evidence_id":"WAF-W07-001-P","kind":"assessment_policy","statement":"구문, 관측 사실 및 실제 실행 결과를 구분한다.","status":"draft"}
+{"evidence_id":"WAF-W07-002-P","kind":"assessment_policy","statement":"구문, 관측 사실 및 실제 실행 결과를 구분한다.","status":"draft"}
+{"evidence_id":"WAF-W07-003-P","kind":"assessment_policy","statement":"구문, 관측 사실 및 실제 실행 결과를 구분한다.","status":"draft"}
+{"evidence_id":"WAF-W08-001-F","kind":"scenario_fact","item_id":"WAF-W08-001","statement":"합성 응답 로그: script 요소 존재, 브라우저 실행 기록 없음.","status":"draft"}
+{"evidence_id":"WAF-W08-001-P","kind":"assessment_policy","statement":"구문, 관측 사실 및 실제 실행 결과를 구분한다.","status":"draft"}
+{"evidence_id":"WAF-W08-003-F","kind":"scenario_fact","item_id":"WAF-W08-003","statement":"합성 브라우저 기록: 링크 속성값 변경. 서버 로그 없음.","status":"draft"}
+{"evidence_id":"WAF-W08-003-P","kind":"assessment_policy","statement":"구문, 관측 사실 및 실제 실행 결과를 구분한다.","status":"draft"}
