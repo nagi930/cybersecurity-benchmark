@@ -5,3 +5,4 @@
 {"item_id":"WAF-W02-001","competency_id":"W02-K001","item_family_id":"http11-message-001","level":"EL1","question":"HTTP/1.1 요청과 응답 메시지의 기본 구조와 차이를 설명하시오.","scenario":"","status":"draft"}
 {"item_id":"WAF-W02-002","competency_id":"W02-K002","item_family_id":"http11-message-002","level":"EL2","question":"HTTP/1.1에서 헤더와 본문의 경계는 어떻게 구분되는가?","scenario":"","status":"draft"}
 {"item_id":"WAF-W02-003","competency_id":"W02-K003","item_family_id":"http11-message-003","level":"EL4","question":"다음 로그로 전체 요청 본문을 확보했다고 판단할 수 있는가? 추가 확인 항목을 제시하시오.","scenario":"합성 사례: HTTP/1.1, Content-Length=1000, captured_body_bytes=100. 수집 제한 및 연결 종료 여부 미상.","status":"draft"}
+{"item_id":"WAF-W01-005","competency_id":"W01-K003","item_family_id":"http-safe","level":"EL2","question":"HTTP 메서드의 안전성과 멱등성의 차이를 설명하고 PUT과 GET을 비교하시오.","scenario":"","status":"draft"}
