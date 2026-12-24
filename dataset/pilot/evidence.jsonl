@@ -26,3 +26,6 @@
 {"evidence_id":"WAF-W05-001-E","kind":"direct_source","statement":"퍼센트 기호 뒤 두 자리 16진수로 하나의 옥텟을 표현한다. 문자와 옥텟은 동일 개념이 아니며 인코딩 자체는 악성 여부를 증명하지 않는다.","source_id":"RFC3986","locator":"2.1","quote":"A percent-encoded octet is encoded as a character triplet","status":"draft"}
 {"evidence_id":"RFC3986-IDENTIFICATION","kind":"direct_source","source_id":"RFC3986","locator":"1.2.2","quote":"access to the resource is neither guaranteed nor implied","statement":"URI 식별 자체는 리소스 접근을 보장하지 않는다.","status":"verified"}
 {"evidence_id":"RFC3986-CHARSET","kind":"direct_source","source_id":"RFC3986","locator":"1.2.1","quote":"map those characters to octets","statement":"퍼센트 인코딩 전에 문자 인코딩을 통해 문자를 옥텟으로 변환하는 단계가 존재할 수 있다.","status":"verified"}
+{"evidence_id":"WAF-W05-003-F","kind":"scenario_fact","item_id":"WAF-W05-003","statement":"합성 로그: raw_uri=/search?q=%62ook, normalized_uri=/search?q=book. 백엔드 로그 없음.","status":"draft"}
+{"evidence_id":"WAF-W05-003-I","kind":"derived_inference","premise_ids":["WAF-W05-003-F","RFC3986-CHARSET"],"statement":"두 필드의 기록값은 다르며 백엔드 처리 결과는 확인되지 않았다.","status":"draft"}
+{"evidence_id":"WAF-W05-003-P","kind":"assessment_policy","statement":"원본과 변환값을 보존하고 수집 및 변환 설정을 확인한다.","status":"draft"}
