@@ -6,6 +6,7 @@ from urllib.parse import urlsplit
 from .dataset_cli import load_records
 from .runner import run
 from .grade_runner import grade_run
+from .calibration_runner import calibrate
 from .dataset_cli import validate_bundle
 from .client import Client, ClientError
 
@@ -45,6 +46,12 @@ def main():
     for name in ("questions","answers","evidence","sources","responses","output"):
         cmd.add_argument("--"+name,type=Path,required=True)
     cmd.add_argument("--allow-draft",action="store_true")
+    cmd=sub.add_parser("calibrate")
+    cmd.add_argument("--config",type=Path,required=True)
+    cmd.add_argument("--root",type=Path,default=Path.cwd())
+    for name in ("questions","answers","evidence","sources","calibration","output"):
+        cmd.add_argument("--"+name,type=Path,required=True)
+    cmd.add_argument("--split",choices=("development","validation"),default="development")
     args=p.parse_args()
     try:
         cfg=load_config(args.config)
@@ -54,6 +61,13 @@ def main():
             if cfg["model"] not in ids:
                 raise ValueError("configured model not listed by server")
             print("Configured model is available.")
+        elif args.command=="calibrate":
+            errors=validate_bundle(args.root,args.questions,args.answers,args.evidence,args.sources,args.split=="validation")
+            if errors:
+                raise ValueError("dataset validation failed: "+"; ".join(errors))
+            client=Client(cfg["base_url"],cfg.get("api_key_env","VLLM_API_KEY"),cfg.get("timeout",120))
+            report=calibrate(args.root,client,cfg["model"],load_records(args.calibration),load_records(args.questions),load_records(args.answers),load_records(args.evidence),args.output,args.split,cfg.get("max_tokens",4096))
+            print(json.dumps(report,indent=2))
         elif args.command=="grade":
             errors=validate_bundle(args.root,args.questions,args.answers,args.evidence,args.sources,not args.allow_draft)
             if errors:
