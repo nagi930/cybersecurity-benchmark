@@ -46,3 +46,12 @@ Checked against official pages in this pass:
 The other added statements come from the author's general knowledge and still need source checks by a reviewer.
 
 - W32-002: the request body size changed from 380KB to 760KB, because 20,000 aliases do not fit in 380KB.
+
+## 2026-12-24 expert scoring for EL4 and EL5
+
+Owner decision. All 95 EL4 and EL5 WAF items gained a final criterion worth 2 points (22 items) or 3 points (73 items) for practitioner analysis, and the older criteria were compressed to 7 or 8 points. Each question now asks for that analysis. EL1 to EL3 items did not change.
+
+- Expected probe scores were redone for the 40 probed items. The conclusion-only probe fell from a mean of 3.1 to 2.2 points. These are the author's scores, not model or human results.
+- The other 55 items still have no probes.
+- The five development cases on W01-004 were rescored for its seven criteria. The former full-credit case now earns 7, because it lacks the expert analysis.
+- Each expert criterion rests on an inference record (`-X`). AWS, Azure and privacy law claims also cite official or quoted sources. The rest need source checks.

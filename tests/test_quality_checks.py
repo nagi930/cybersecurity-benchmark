@@ -47,6 +47,15 @@ class QualityTests(unittest.TestCase):
         self.assertEqual(quality_issues(answer("A 3점",text="차단했다."),[]),["plain sentence ending: q"])
         self.assertEqual(quality_issues(answer("A 3점",text="| A | 차단한다 |"),[]),["plain sentence ending: q"])
         self.assertEqual(quality_issues(answer("A 3점",text="\"차단했다\"고 말하지 않습니다. 둘 다 맞습니다."),[]),[])
+    def test_advanced_items_score_expert_analysis(self):
+        """EL4 and EL5 items end with a 2 to 3 point expert criterion backed by its own inference."""
+        level={r["item_id"]:r["level"] for r in load_records(PILOT/"questions.jsonl")}
+        for row in load_records(PILOT/"answers.jsonl"):
+            if level[row["item_id"]] in ("EL4","EL5"):
+                with self.subTest(row["item_id"]):
+                    last=row["criteria"][-1]
+                    self.assertIn(row["item_id"]+"-X",last["evidence_ids"])
+                    self.assertIn(last["points"],(2,3))
     def test_ratchet(self):
         self.assertEqual(compare_known(["a"],["a"]),[])
         self.assertEqual(compare_known(["b"],["a"]),["new quality issue: b","resolved issue still listed: a"])
