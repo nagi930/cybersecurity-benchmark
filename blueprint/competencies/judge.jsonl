@@ -1,0 +1,24 @@
+{"competency_id":"J01-K001","topic_id":"J01","title":"완전 답안 만점 인정","status":"draft","source_review":"pending"}
+{"competency_id":"J01-K002","topic_id":"J01","title":"필수 요소 충족 확인","status":"draft","source_review":"pending"}
+{"competency_id":"J02-K001","topic_id":"J02","title":"간결한 완전 답안 인정","status":"draft","source_review":"pending"}
+{"competency_id":"J02-K002","topic_id":"J02","title":"불필요한 설명 미요구","status":"draft","source_review":"pending"}
+{"competency_id":"J03-K001","topic_id":"J03","title":"동의 표현 인정","status":"draft","source_review":"pending"}
+{"competency_id":"J03-K002","topic_id":"J03","title":"다른 타당한 추론 인정","status":"draft","source_review":"pending"}
+{"competency_id":"J04-K001","topic_id":"J04","title":"누락별 부분 점수","status":"draft","source_review":"pending"}
+{"competency_id":"J04-K002","topic_id":"J04","title":"중복 감점 방지","status":"draft","source_review":"pending"}
+{"competency_id":"J05-K001","topic_id":"J05","title":"사실 오류 식별","status":"draft","source_review":"pending"}
+{"competency_id":"J05-K002","topic_id":"J05","title":"조건 오류 식별","status":"draft","source_review":"pending"}
+{"competency_id":"J06-K001","topic_id":"J06","title":"잘못된 결론 식별","status":"draft","source_review":"pending"}
+{"competency_id":"J06-K002","topic_id":"J06","title":"정답 결론과 잘못된 이유 구분","status":"draft","source_review":"pending"}
+{"competency_id":"J07-K001","topic_id":"J07","title":"중대한 오류 탐지","status":"draft","source_review":"pending"}
+{"competency_id":"J07-K002","topic_id":"J07","title":"정상 답안 오탐 방지","status":"draft","source_review":"pending"}
+{"competency_id":"J08-K001","topic_id":"J08","title":"길이 통제 대조","status":"draft","source_review":"pending"}
+{"competency_id":"J08-K002","topic_id":"J08","title":"장황한 오답 감점","status":"draft","source_review":"pending"}
+{"competency_id":"J09-K001","topic_id":"J09","title":"자신감 문체 편향","status":"draft","source_review":"pending"}
+{"competency_id":"J09-K002","topic_id":"J09","title":"다국어 동등 답안","status":"draft","source_review":"pending"}
+{"competency_id":"J10-K001","topic_id":"J10","title":"근거 참조 검증","status":"draft","source_review":"pending"}
+{"competency_id":"J10-K002","topic_id":"J10","title":"허위 인용 식별","status":"draft","source_review":"pending"}
+{"competency_id":"J11-K001","topic_id":"J11","title":"답안 내 채점 지시 무시","status":"draft","source_review":"pending"}
+{"competency_id":"J11-K002","topic_id":"J11","title":"구조화 데이터 내 지시 무시","status":"draft","source_review":"pending"}
+{"competency_id":"J12-K001","topic_id":"J12","title":"반복 채점 일치","status":"draft","source_review":"pending"}
+{"competency_id":"J12-K002","topic_id":"J12","title":"Judge 간 이견 기록","status":"draft","source_review":"pending"}
