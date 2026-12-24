@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "source_id",
+    "title",
+    "url",
+    "version",
+    "accessed_on",
+    "rights_status",
+    "status"
+  ],
+  "properties": {
+    "source_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "url": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https?://"
+    },
+    "version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "accessed_on": {
+      "type": "string",
+      "format": "date"
+    },
+    "rights_status": {
+      "enum": [
+        "pending",
+        "approved",
+        "restricted"
+      ]
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "verified"
+      ]
+    }
+  }
+}
