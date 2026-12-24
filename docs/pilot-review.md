@@ -81,3 +81,10 @@ AI authored. 23 drafts cover E01 to E04 (Windows internals, boot, core processes
 - Eighteen new evidence records quote Microsoft pages, from fetches or search excerpts.
 - LOGON-NOREUSE quotes only a column heading. The network logon rows in that table must be checked by hand.
 - Statements that still need a source or lab check: the smss session startup sequence, which processes stop the system when ended, per-user services, the fodhelper registry sequence, CRL requests from lsass, credentials kept after logoff, and event 4703.
+
+## 2026-12-24 third EDR batch
+
+AI authored. 17 drafts cover E09 (registry), E10 (services), E26 (persistence), E27 (privilege and credentials) and E28 (defense evasion). Levels: EL1 2, EL2 2, EL3 6, EL4 5, EL5 2. Verdicts: concept 4, confirmed 3, refuted 3, mixed 5, insufficient 2.
+
+- Source quotes come from search excerpts, not full page reads. Two of the thirteen sources (Sysmon Community Guide, Splunk) are not Microsoft pages.
+- Statements that still need a source or lab check: Terminal Services policy precedence, StartupApproved, event 7009 timing when a service runs an ordinary command, Credential Guard scope, which exclusion changes tamper protection blocks, and removal of sensor kernel callbacks.
