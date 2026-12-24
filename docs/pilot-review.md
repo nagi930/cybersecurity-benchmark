@@ -155,3 +155,12 @@ An AI pass over all 328 quoted source records. `docs/source-check.csv` lists how
 - COM-C10-004 and EDR-E25-001 now state that ATT&CK v19 renamed TA0005 to Stealth and split part of it into Defense Impairment (TA0112). The scenario, answer, rubric and two probes of C10-004 changed.
 
 A quote match shows that the text exists. It does not show that the source supports the answer. A human reviewer must still judge that.
+
+## 2026-12-25 second source check
+
+An AI pass over the 139 records left by the first check. Totals are now 296 confirmed and 32 pending out of 328.
+
+- 228 are text matches: 134 in official documentation repositories, 65 in RFC text, 17 in the CWE 4.14 XML (read from a copy in the cwe2 Python package), 10 in the ATT&CK STIX data and 2 in a community repository. The other 68 come from a page reader, which is weaker.
+- Replaced community or retired sources with Microsoft documentation for PROC-VMREAD, PROC-QLIMITED, PROC-READMEM, REG-HIVEFILES and REG-USERFIRST. REG-HIVEFILES now says that most hive files are in the Config directory, not all of them.
+- CWE-362, CWE-489 and CWE-532 stay pending. Their quotes differ from the 4.14 text, so the current pages must be opened.
+- Also pending: the two Korean privacy decree quotes, SentinelOne handbook, Trellix HX, Falcon data replicator fields, NIST glossary terms, RFC 9525 and several single pages. The 28 items that cite them can be found through `docs/source-check.csv`.
