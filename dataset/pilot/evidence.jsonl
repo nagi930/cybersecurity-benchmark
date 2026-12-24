@@ -8,3 +8,4 @@
 {"evidence_id":"WAF-W01-001-P","kind":"assessment_policy","statement":"표준 의미와 실제 관측을 구분하고 근거가 부족하면 추가 기록을 확인한다.","status":"draft"}
 {"evidence_id":"RFC9110-SAFE","kind":"direct_source","statement":"안전 메서드의 정의는 읽기 중심 의미이며 실제 구현의 부작용을 배제하지 않는다.","source_id":"RFC9110","locator":"9.2.1","quote":"their defined semantics are essentially read-only","status":"draft"}
 {"evidence_id":"WAF-W01-003-P","kind":"assessment_policy","statement":"표준 의미와 실제 관측을 구분하고 근거가 부족하면 추가 기록을 확인한다.","status":"draft"}
+{"evidence_id":"WAF-W01-002-E1","kind":"direct_source","source_id":"RFC9110","locator":"15.5.2–15.5.5","quote":"or is not willing to disclose that one exists","statement":"401은 유효한 인증 자격 증명 부족, 403은 요청 이해 후 이행 거부, 404는 현재 표현을 찾지 못했거나 존재 공개를 원하지 않는 경우를 포함한다.","status":"draft"}
