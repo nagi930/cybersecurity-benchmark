@@ -31,3 +31,18 @@ Also an AI pass, not a human or independent review. All 162 WAF items remain dra
 - Removed middle dots from answers, rubrics and scenarios. Some rubric labels were reworded; points changed only in W40-004 R03, whose three points are now split 1/1/1.
 
 Still open: human review, probes for the first 78 items, and a check of the rubrics against real model output.
+
+## 2026-12-24 expert depth pass
+
+Also an AI pass. All 162 answers now use the formal 합니다 style and carry practitioner-level detail. Rubrics and points did not change, so the added material is enrichment, not scored content.
+
+Checked against official pages in this pass:
+- AWS WAF log fields (`requestId` as the ALB trace ID, terminating rule types, `ruleMatchDetails`, `overriddenAction`, `oversizeFields`): https://docs.aws.amazon.com/waf/latest/developerguide/logging-fields.html
+- AWS WAF inspection limits: https://docs.aws.amazon.com/waf/latest/developerguide/waf-oversize-request-components.html
+- Azure anomaly scoring, a single Warning rule adds 3 and does not block: https://learn.microsoft.com/en-us/troubleshoot/azure/application-gateway/troubleshoot-waf-anomaly-scoring-rule-949110-blocks
+- CRS 941320 as a paranoia level 2 false positive example: https://coreruleset.org/docs/2-how-crs-works/2-3-false-positives-and-tuning/
+- Personal data breach notice and report within 72 hours: https://law.go.kr/lsLinkCommonInfo.do?lspttninfSeq=67073
+
+The other added statements come from the author's general knowledge and still need source checks by a reviewer.
+
+- W32-002: the request body size changed from 380KB to 760KB, because 20,000 aliases do not fit in 380KB.
