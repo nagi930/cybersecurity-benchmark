@@ -1,0 +1,110 @@
+{"competency_id":"C01-K001","topic_id":"C01","title":"기밀성 무결성 가용성 구분","status":"draft","source_review":"pending"}
+{"competency_id":"C01-K002","topic_id":"C01","title":"위협 취약점 위험 구분","status":"draft","source_review":"pending"}
+{"competency_id":"C01-K003","topic_id":"C01","title":"보안 통제의 예방 탐지 대응 역할","status":"draft","source_review":"pending"}
+{"competency_id":"C01-K004","topic_id":"C01","title":"최소 권한과 심층 방어","status":"draft","source_review":"pending"}
+{"competency_id":"C02-K001","topic_id":"C02","title":"TCP 연결과 UDP 데이터그램 차이","status":"draft","source_review":"pending"}
+{"competency_id":"C02-K002","topic_id":"C02","title":"출발지 목적지 주소 및 포트 해석","status":"draft","source_review":"pending"}
+{"competency_id":"C02-K003","topic_id":"C02","title":"TCP 연결 상태와 애플리케이션 성공 구분","status":"draft","source_review":"pending"}
+{"competency_id":"C02-K004","topic_id":"C02","title":"IPv4 IPv6 주소 범위 해석","status":"draft","source_review":"pending"}
+{"competency_id":"C02-K005","topic_id":"C02","title":"패킷 손실과 재전송 해석","status":"draft","source_review":"pending"}
+{"competency_id":"C03-K001","topic_id":"C03","title":"NAT 전후 주소 관계","status":"draft","source_review":"pending"}
+{"competency_id":"C03-K002","topic_id":"C03","title":"프록시와 실제 클라이언트 구분","status":"draft","source_review":"pending"}
+{"competency_id":"C03-K003","topic_id":"C03","title":"VPN 터널과 내부 주소 관계","status":"draft","source_review":"pending"}
+{"competency_id":"C03-K004","topic_id":"C03","title":"라우팅과 네트워크 도달 가능성","status":"draft","source_review":"pending"}
+{"competency_id":"C04-K001","topic_id":"C04","title":"DNS 레코드 유형별 의미","status":"draft","source_review":"pending"}
+{"competency_id":"C04-K002","topic_id":"C04","title":"재귀 조회와 권한 서버 역할","status":"draft","source_review":"pending"}
+{"competency_id":"C04-K003","topic_id":"C04","title":"TTL 및 캐시 영향","status":"draft","source_review":"pending"}
+{"competency_id":"C04-K004","topic_id":"C04","title":"DNS 조회와 실제 연결 구분","status":"draft","source_review":"pending"}
+{"competency_id":"C04-K005","topic_id":"C04","title":"DNS 응답 오류 해석","status":"draft","source_review":"pending"}
+{"competency_id":"C05-K001","topic_id":"C05","title":"TLS 암호화와 인증 역할","status":"draft","source_review":"pending"}
+{"competency_id":"C05-K002","topic_id":"C05","title":"인증서 체인 검증","status":"draft","source_review":"pending"}
+{"competency_id":"C05-K003","topic_id":"C05","title":"호스트명과 인증서 유효기간","status":"draft","source_review":"pending"}
+{"competency_id":"C05-K004","topic_id":"C05","title":"TLS 종료 지점과 가시성","status":"draft","source_review":"pending"}
+{"competency_id":"C05-K005","topic_id":"C05","title":"암호화 연결과 악성 여부 구분","status":"draft","source_review":"pending"}
+{"competency_id":"C06-K001","topic_id":"C06","title":"인증과 인가 구분","status":"draft","source_review":"pending"}
+{"competency_id":"C06-K002","topic_id":"C06","title":"MFA의 보장 범위","status":"draft","source_review":"pending"}
+{"competency_id":"C06-K003","topic_id":"C06","title":"RBAC와 최소 권한","status":"draft","source_review":"pending"}
+{"competency_id":"C06-K004","topic_id":"C06","title":"계정과 세션 및 토큰 관계","status":"draft","source_review":"pending"}
+{"competency_id":"C06-K005","topic_id":"C06","title":"인증 성공과 정당한 사용자 구분","status":"draft","source_review":"pending"}
+{"competency_id":"C07-K001","topic_id":"C07","title":"대칭 비대칭 암호화 차이","status":"draft","source_review":"pending"}
+{"competency_id":"C07-K002","topic_id":"C07","title":"해시와 암호화 구분","status":"draft","source_review":"pending"}
+{"competency_id":"C07-K003","topic_id":"C07","title":"솔트와 비밀번호 해시","status":"draft","source_review":"pending"}
+{"competency_id":"C07-K004","topic_id":"C07","title":"해시 일치 및 불일치 해석","status":"draft","source_review":"pending"}
+{"competency_id":"C08-K001","topic_id":"C08","title":"서명 검증과 무결성","status":"draft","source_review":"pending"}
+{"competency_id":"C08-K002","topic_id":"C08","title":"인증서 신뢰와 서명자 식별","status":"draft","source_review":"pending"}
+{"competency_id":"C08-K003","topic_id":"C08","title":"유효한 서명과 안전성 구분","status":"draft","source_review":"pending"}
+{"competency_id":"C08-K004","topic_id":"C08","title":"서명 시점과 인증서 상태","status":"draft","source_review":"pending"}
+{"competency_id":"C09-K001","topic_id":"C09","title":"문자셋과 바이트 표현","status":"draft","source_review":"pending"}
+{"competency_id":"C09-K002","topic_id":"C09","title":"Base64와 암호화 구분","status":"draft","source_review":"pending"}
+{"competency_id":"C09-K003","topic_id":"C09","title":"이스케이프와 실제 데이터 구분","status":"draft","source_review":"pending"}
+{"competency_id":"C09-K004","topic_id":"C09","title":"손실 변환과 원본 복원 한계","status":"draft","source_review":"pending"}
+{"competency_id":"C10-K001","topic_id":"C10","title":"전술 기법 하위기법 구분","status":"draft","source_review":"pending"}
+{"competency_id":"C10-K002","topic_id":"C10","title":"기법 매핑과 악성 판정 구분","status":"draft","source_review":"pending"}
+{"competency_id":"C10-K003","topic_id":"C10","title":"관측 증거 기반 기법 매핑","status":"draft","source_review":"pending"}
+{"competency_id":"C10-K004","topic_id":"C10","title":"분류 버전과 변경 이력","status":"draft","source_review":"pending"}
+{"competency_id":"C11-K001","topic_id":"C11","title":"CVE CWE CAPEC 구분","status":"draft","source_review":"pending"}
+{"competency_id":"C11-K002","topic_id":"C11","title":"취약점 존재와 악용 구분","status":"draft","source_review":"pending"}
+{"competency_id":"C11-K003","topic_id":"C11","title":"제품 버전 및 구성 조건","status":"draft","source_review":"pending"}
+{"competency_id":"C11-K004","topic_id":"C11","title":"노출과 도달 가능성","status":"draft","source_review":"pending"}
+{"competency_id":"C11-K005","topic_id":"C11","title":"패치 상태와 실제 취약 여부","status":"draft","source_review":"pending"}
+{"competency_id":"C12-K001","topic_id":"C12","title":"CVSS와 조직 위험 구분","status":"draft","source_review":"pending"}
+{"competency_id":"C12-K002","topic_id":"C12","title":"EPSS의 예측 대상","status":"draft","source_review":"pending"}
+{"competency_id":"C12-K003","topic_id":"C12","title":"KEV 등재 의미","status":"draft","source_review":"pending"}
+{"competency_id":"C12-K004","topic_id":"C12","title":"자산 중요도와 노출 기반 우선순위","status":"draft","source_review":"pending"}
+{"competency_id":"C13-K001","topic_id":"C13","title":"IOC 유형과 한계","status":"draft","source_review":"pending"}
+{"competency_id":"C13-K002","topic_id":"C13","title":"평판 정보의 시점","status":"draft","source_review":"pending"}
+{"competency_id":"C13-K003","topic_id":"C13","title":"공유 IP와 재사용 식별자","status":"draft","source_review":"pending"}
+{"competency_id":"C13-K004","topic_id":"C13","title":"출처 신뢰도 및 독립성","status":"draft","source_review":"pending"}
+{"competency_id":"C13-K005","topic_id":"C13","title":"IOC 일치와 침해 확정 구분","status":"draft","source_review":"pending"}
+{"competency_id":"C14-K001","topic_id":"C14","title":"시그니처 행위 이상 탐지 차이","status":"draft","source_review":"pending"}
+{"competency_id":"C14-K002","topic_id":"C14","title":"탐지 규칙 조건과 실제 이벤트","status":"draft","source_review":"pending"}
+{"competency_id":"C14-K003","topic_id":"C14","title":"탐지와 차단 구분","status":"draft","source_review":"pending"}
+{"competency_id":"C14-K004","topic_id":"C14","title":"탐지 범위와 가시성","status":"draft","source_review":"pending"}
+{"competency_id":"C15-K001","topic_id":"C15","title":"정탐 오탐 미탐 정의","status":"draft","source_review":"pending"}
+{"competency_id":"C15-K002","topic_id":"C15","title":"정밀도 재현율 계산","status":"draft","source_review":"pending"}
+{"competency_id":"C15-K003","topic_id":"C15","title":"기저율과 경보 신뢰도","status":"draft","source_review":"pending"}
+{"competency_id":"C15-K004","topic_id":"C15","title":"관측 표본 편향","status":"draft","source_review":"pending"}
+{"competency_id":"C15-K005","topic_id":"C15","title":"탐지 정확도와 업무 위험 구분","status":"draft","source_review":"pending"}
+{"competency_id":"C16-K001","topic_id":"C16","title":"원본과 정규화 로그 구분","status":"draft","source_review":"pending"}
+{"competency_id":"C16-K002","topic_id":"C16","title":"필드 타입 및 단위 해석","status":"draft","source_review":"pending"}
+{"competency_id":"C16-K003","topic_id":"C16","title":"null 누락 빈 문자열 구분","status":"draft","source_review":"pending"}
+{"competency_id":"C16-K004","topic_id":"C16","title":"스키마 버전과 매핑 손실","status":"draft","source_review":"pending"}
+{"competency_id":"C17-K001","topic_id":"C17","title":"UTC 및 시간대 변환","status":"draft","source_review":"pending"}
+{"competency_id":"C17-K002","topic_id":"C17","title":"이벤트 발생 수집 처리 시간 구분","status":"draft","source_review":"pending"}
+{"competency_id":"C17-K003","topic_id":"C17","title":"시계 오차와 순서 불확실성","status":"draft","source_review":"pending"}
+{"competency_id":"C17-K004","topic_id":"C17","title":"동일 타임스탬프의 순서 한계","status":"draft","source_review":"pending"}
+{"competency_id":"C18-K001","topic_id":"C18","title":"이벤트 식별자와 범위","status":"draft","source_review":"pending"}
+{"competency_id":"C18-K002","topic_id":"C18","title":"중복 기록과 반복 행위 구분","status":"draft","source_review":"pending"}
+{"competency_id":"C18-K003","topic_id":"C18","title":"세션 및 요청 식별자 연결","status":"draft","source_review":"pending"}
+{"competency_id":"C18-K004","topic_id":"C18","title":"공유 IP 기반 상관관계 한계","status":"draft","source_review":"pending"}
+{"competency_id":"C19-K001","topic_id":"C19","title":"수집 정책과 관측 범위","status":"draft","source_review":"pending"}
+{"competency_id":"C19-K002","topic_id":"C19","title":"샘플링 및 필터링 영향","status":"draft","source_review":"pending"}
+{"competency_id":"C19-K003","topic_id":"C19","title":"로그 잘림과 필드 누락","status":"draft","source_review":"pending"}
+{"competency_id":"C19-K004","topic_id":"C19","title":"보존 기간과 검색 범위","status":"draft","source_review":"pending"}
+{"competency_id":"C19-K005","topic_id":"C19","title":"수집 장애와 행위 부재 구분","status":"draft","source_review":"pending"}
+{"competency_id":"C20-K001","topic_id":"C20","title":"자산 역할과 중요도","status":"draft","source_review":"pending"}
+{"competency_id":"C20-K002","topic_id":"C20","title":"사용자 역할과 업무 맥락","status":"draft","source_review":"pending"}
+{"competency_id":"C20-K003","topic_id":"C20","title":"승인된 관리 및 스캔 활동","status":"draft","source_review":"pending"}
+{"competency_id":"C20-K004","topic_id":"C20","title":"정상 기준선과 환경 차이","status":"draft","source_review":"pending"}
+{"competency_id":"C21-K001","topic_id":"C21","title":"직접 증거와 간접 증거 구분","status":"draft","source_review":"pending"}
+{"competency_id":"C21-K002","topic_id":"C21","title":"증거 출처 및 무결성","status":"draft","source_review":"pending"}
+{"competency_id":"C21-K003","topic_id":"C21","title":"파생 증거의 독립성","status":"draft","source_review":"pending"}
+{"competency_id":"C21-K004","topic_id":"C21","title":"상충 증거의 신뢰도 비교","status":"draft","source_review":"pending"}
+{"competency_id":"C21-K005","topic_id":"C21","title":"증거 충분성 판단","status":"draft","source_review":"pending"}
+{"competency_id":"C22-K001","topic_id":"C22","title":"상관관계와 인과관계 구분","status":"draft","source_review":"pending"}
+{"competency_id":"C22-K002","topic_id":"C22","title":"대안 가설 수립","status":"draft","source_review":"pending"}
+{"competency_id":"C22-K003","topic_id":"C22","title":"반증 및 추가 증거 선택","status":"draft","source_review":"pending"}
+{"competency_id":"C22-K004","topic_id":"C22","title":"관측 행위와 의도 구분","status":"draft","source_review":"pending"}
+{"competency_id":"C23-K001","topic_id":"C23","title":"공격 시도 실행 성공 구분","status":"draft","source_review":"pending"}
+{"competency_id":"C23-K002","topic_id":"C23","title":"악성 여부와 영향 범위 분리","status":"draft","source_review":"pending"}
+{"competency_id":"C23-K003","topic_id":"C23","title":"침해 확인과 의심 구분","status":"draft","source_review":"pending"}
+{"competency_id":"C23-K004","topic_id":"C23","title":"부재 증거의 한계","status":"draft","source_review":"pending"}
+{"competency_id":"C23-K005","topic_id":"C23","title":"판단 보류 조건","status":"draft","source_review":"pending"}
+{"competency_id":"C24-K001","topic_id":"C24","title":"차단 격리 종료 상태 구분","status":"draft","source_review":"pending"}
+{"competency_id":"C24-K002","topic_id":"C24","title":"대응 요청과 완료 구분","status":"draft","source_review":"pending"}
+{"competency_id":"C24-K003","topic_id":"C24","title":"잔존 위험 및 후속 확인","status":"draft","source_review":"pending"}
+{"competency_id":"C24-K004","topic_id":"C24","title":"업무 영향과 대응 우선순위","status":"draft","source_review":"pending"}
+{"competency_id":"C25-K001","topic_id":"C25","title":"관측 사실과 추론 분리","status":"draft","source_review":"pending"}
+{"competency_id":"C25-K002","topic_id":"C25","title":"근거 연결된 결론 작성","status":"draft","source_review":"pending"}
+{"competency_id":"C25-K003","topic_id":"C25","title":"불확실성과 추가 조사 명시","status":"draft","source_review":"pending"}
+{"competency_id":"C25-K004","topic_id":"C25","title":"보고 대상별 핵심 정보 선택","status":"draft","source_review":"pending"}
