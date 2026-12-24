@@ -1,0 +1,23 @@
+{
+  "status": "draft_review",
+  "topic_count": 40,
+  "competency_count": 155,
+  "checks": {
+    "unique_ids": "pass",
+    "all_edr_topics_present": "pass",
+    "source_review": "pending",
+    "semantic_review": "preliminary"
+  },
+  "boundary_decisions": [
+    "E04 process lifecycle vs E05 relationships",
+    "E13 OS authorization vs E27 observed privilege/credential behavior",
+    "E23 dual-use binaries vs E18 command semantics",
+    "E32/E33 telemetry-specific interpretation vs E35 collection policy",
+    "E37–E39 product claims require version-specific documentation"
+  ],
+  "limitations": [
+    "No direct source verification",
+    "No EL allocation",
+    "Product versions unknown"
+  ]
+}
