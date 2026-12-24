@@ -103,3 +103,11 @@ AI authored. 32 drafts cover E06 (memory), E07 (handles and IPC), E08 (file syst
 
 - Quotes come from fetched Microsoft pages read through a page summarizer. A reviewer should compare them with the live pages.
 - Statements that still need a source or lab check: module stomping and sleep masking behaviour, $FILE_NAME timestamp propagation on rename, default Prefetch state on Windows Server, BAM and SRUM retention, Authenticode hash exclusions, Known DLL membership of version.dll, APC alertable wait, and vulnerable driver effects on sensors.
+
+## 2026-12-24 seventh and eighth EDR batches
+
+AI authored. 29 drafts cover E22 (normal software), E31 (Sigma and Elastic), E32 (Sysmon), E34 (forensic artifacts), E35 (sensor visibility), E36 (response state) and E40 (synthesis). Levels: EL1 1, EL2 4, EL3 12, EL4 8, EL5 4. Verdicts: concept 5, confirmed 4, refuted 6, mixed 10, insufficient 4.
+
+- The Microsoft incident response guidebook confirms that Prefetch is off by default on Windows Server. EDR-E08-005 now cites it.
+- Guidebook, Velociraptor and Mandiant quotes come from search excerpts. The other new quotes come from fetched pages read through a summarizer.
+- Statements that still need a source or lab check: Shimcache time meaning on Windows 10, the Prefetch write delay, the Sysmon event 11 behaviour of common editors, CallTrace UNKNOWN for JIT programs, and Fast Startup effects on hiberfil.sys.
