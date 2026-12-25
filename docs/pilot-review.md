@@ -262,3 +262,12 @@ AI authored. The user found many items too simple and unlike real work. 359 of 5
 - Running the real engine corrected the draft of WAF-W36-004: normal Korean HTML also triggered 941310, 942130, 942260 and 942430. The Sigma draft used `\s`, which the specification does not list as supported, and now uses plain spaces.
 - WAF-W12-005-P and WAF-W13-004-P were removed because they described the old scenarios. The three probe answers of each item were rewritten.
 - Limit: no person or model has attempted the new items yet.
+
+## 2026-12-25 practical scenarios, second batch
+
+AI authored. Ten early WAF items were rebuilt: W11-001 to 005 (proxies and caches) and W15-001 to 005 (sign-in and MFA). Details are in `docs/item-upgrade-plan.md`.
+
+- NGINX 1.24 confirmed the address chain, cached private pages, replayed `Set-Cookie` and the POST retry with `non_idempotent`.
+- NGINX did not apply `stale-if-error` to a 503 from the origin, only to a refused connection. W11-003 therefore states how its CDN treats errors.
+- `tests/test_practical_02.py` runs the code and policy printed in the answers of W11-001, W11-004, W15-002 and W15-005.
+- No new source was needed. No person or model has attempted the items yet.
