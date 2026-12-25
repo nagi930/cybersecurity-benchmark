@@ -9,7 +9,8 @@ from .grade_runner import grade_run
 from .calibration_runner import calibrate
 from .dataset_cli import validate_bundle
 from .client import ClientError, client_from_config
-from .control import CONTROLS, write_control
+from .control import ANSWER_CONTROLS, CONTROLS, write_control
+from .compare import compare, load_run
 from .report import build_report, markdown
 from .storage import read_log, write_json
 
@@ -77,14 +78,33 @@ def main():
         cmd.add_argument("--"+name,type=Path,required=True)
     cmd.add_argument("--items",type=Path,help="JSON array of item IDs")
     cmd=sub.add_parser("control",help="write fixed non-answers for grading")
-    cmd.add_argument("--kind",choices=sorted(CONTROLS),required=True)
+    cmd.add_argument("--kind",choices=sorted(CONTROLS)+sorted(ANSWER_CONTROLS),required=True)
+    cmd.add_argument("--answers",type=Path,help="needed for reference and swapped")
     cmd.add_argument("--questions",type=Path,required=True)
     cmd.add_argument("--items",type=Path,help="JSON array of item IDs")
     cmd.add_argument("--output",type=Path,required=True)
+    cmd=sub.add_parser("compare",help="compare runs and list criteria to review")
+    cmd.add_argument("--run",dest="runs",action="append",required=True,metavar="NAME=DIR",help="directory with responses.jsonl and judge/grades.jsonl")
+    for name in ("questions","answers","design","output"):
+        cmd.add_argument("--"+name,type=Path,required=True)
+    cmd.add_argument("--items",type=Path,help="JSON array of item IDs")
+    cmd.add_argument("--calibration",type=Path,action="append",default=[],help="calibration output directory")
     args=p.parse_args()
     try:
         if args.command=="control":
-            print(write_control(select(load_records(args.questions),args.items),args.kind,args.output))
+            print(write_control(select(load_records(args.questions),args.items),args.kind,args.output,
+                                load_records(args.answers) if args.answers else None))
+            return 0
+        if args.command=="compare":
+            runs={}
+            for value in args.runs:
+                name,_,path=value.partition("=")
+                if not name or not path or name in runs:
+                    raise ValueError(f"invalid run: {value}")
+                runs[name]=load_run(Path(path))
+            calibration={p.name:json.loads((p/"calibration_report.json").read_text(encoding="utf-8")) for p in args.calibration}
+            compare(select(load_records(args.questions),args.items),load_records(args.answers),load_records(args.design),runs,args.output,calibration)
+            print(args.output/"summary.md")
             return 0
         if args.command=="report":
             for path in (args.responses,args.grades):

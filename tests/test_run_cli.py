@@ -10,11 +10,14 @@ class SelectionTests(unittest.TestCase):
         pilot=Path(__file__).resolve().parents[1]/"dataset/pilot"
         questions=[json.loads(l) for l in (pilot/"questions.jsonl").read_text(encoding="utf-8").splitlines()]
         chosen=select(questions,pilot/"discrimination_items.json")
-        self.assertEqual(len(chosen),15)
+        self.assertEqual(len(chosen),30)
+        self.assertEqual(len({q["competency_id"].split("-")[0] for q in chosen}),30)
+        design={json.loads(l)["item_id"]:json.loads(l)["verdict"] for l in (pilot/"item_design.jsonl").read_text(encoding="utf-8").splitlines()}
+        self.assertEqual({design[q["item_id"]] for q in chosen},{"concept","confirmed","refuted","mixed","insufficient"})
         self.assertEqual({q["level"] for q in chosen},{"EL1","EL2","EL3","EL4","EL5"})
         with tempfile.TemporaryDirectory() as tmp:
             path=write_control(chosen,"hedge",tmp)
-            self.assertEqual(len(path.read_text(encoding="utf-8").splitlines()),15)
+            self.assertEqual(len(path.read_text(encoding="utf-8").splitlines()),30)
             with self.assertRaises(FileExistsError):
                 write_control(chosen,"hedge",tmp)
     def test_unknown_item(self):

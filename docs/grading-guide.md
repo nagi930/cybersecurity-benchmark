@@ -23,4 +23,8 @@ cyberbench report --questions dataset/questions.jsonl \
   --grades runs/baseline/judge/grades.jsonl --output runs/baseline/report
 ```
 
-Writes `report.json` and `report.md`: item and competency means, scores by level and topic, completion and grading rates, critical error rate, repeat consistency, latency and tokens. Means cover graded responses only; the floor counts every missing grade as zero. Pass the same questions that were run, because questions without a response count as `not_run`. Comparison between runs is not implemented.
+Writes `report.json` and `report.md`: item and competency means, scores by level and topic, completion and grading rates, critical error rate, repeat consistency, latency and tokens. Means cover graded responses only; the floor counts every missing grade as zero. Pass the same questions that were run, because questions without a response count as `not_run`.
+
+## Compare
+
+`cyberbench compare --run NAME=DIR ...` reads several graded runs and writes `summary.md`, `summary.json` and `review.md`. The review file lists criteria that behaved unexpectedly, such as a reference answer that lost points, with the Judge's reasons. Runs named `hedge`, `assert`, `reference` and `swapped` are treated as controls made by `cyberbench control`; the first two other names are compared as strong and weak. See [the pilot test](discrimination-test.md).
