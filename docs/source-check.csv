@@ -157,6 +157,8 @@ CS-DETDEPR,CS-DETECTS,official repository,Detects,https://developer.crowdstrike.
 CS-DTDOFF,OWASP-CS-XML-EXTERNAL-ENTITY-PREVENTION,official repository,General Guidance,https://cheatsheetseries.owasp.org/cheatsheets/XML_External_Entity_Prevention_Cheat_Sheet.html
 CS-ERRGEN,OWASP-CS-ERROR-HANDLING,official repository,Objective,https://cheatsheetseries.owasp.org/cheatsheets/Error_Handling_Cheat_Sheet.html
 CS-GENERICMSG,OWASP-CS-AUTHENTICATION,official repository,Authentication Responses,https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html
+CS-GQLCOST,OWASP-CS-GRAPHQL,official repository,DoS Prevention,https://cheatsheetseries.owasp.org/cheatsheets/GraphQL_Cheat_Sheet.html
+CS-JAVASER,OWASP-CS-DESERIALIZATION,official repository,WhiteBox/BlackBox 점검 설명,https://cheatsheetseries.owasp.org/cheatsheets/Deserialization_Cheat_Sheet.html
 CS-JWTNONE,OWASP-CS-JSON-WEB-TOKEN,official repository,None algorithm 대책,https://cheatsheetseries.owasp.org/cheatsheets/JSON_Web_Token_Cheat_Sheet.html
 CS-JWTREVOKE,OWASP-CS-JSON-WEB-TOKEN,official repository,세션으로 JWT를 쓰는 경우의 설명,https://cheatsheetseries.owasp.org/cheatsheets/JSON_Web_Token_Cheat_Sheet.html
 CS-LAX,OWASP-CS-CROSS-SITE-REQUEST-FORGERY-PREVENTION,official repository,SameSite (Cookie Attribute),https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html
@@ -169,6 +171,7 @@ CS-MFARESET,OWASP-CS-MULTIFACTOR-AUTHENTICATION,official repository,Disadvantage
 CS-MSEXCH,OWASP-CS-MICROSERVICES-SECURITY,official repository,Identity propagation,https://cheatsheetseries.owasp.org/cheatsheets/Microservices_Security_Cheat_Sheet.html
 CS-OUTENC,OWASP-CS-CROSS-SITE-SCRIPTING-PREVENTION,official repository,Output Encoding Rules Summary,https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html
 CS-PAYMATCH,OWASP-CS-THIRD-PARTY-PAYMENT-GATEWAY-INTEGRATION,official repository,결제 확인의 대책 목록,https://cheatsheetseries.owasp.org/cheatsheets/Third_Party_Payment_Gateway_Integration_Cheat_Sheet.html
+CS-PICKLE,OWASP-CS-DESERIALIZATION,official repository,Python,https://cheatsheetseries.owasp.org/cheatsheets/Deserialization_Cheat_Sheet.html
 CS-PWHASH,OWASP-CS-PASSWORD-STORAGE,official repository,Introduction,https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html
 CS-PWSALT,OWASP-CS-PASSWORD-STORAGE,official repository,Introduction,https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html
 CS-RANGE,OWASP-CS-INPUT-VALIDATION,official repository,Input Validation Strategies,https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html
@@ -184,6 +187,7 @@ CS-SQLID,OWASP-CS-SQL-INJECTION-PREVENTION,official repository,Introduction,http
 CS-SQLPROC,OWASP-CS-SQL-INJECTION-PREVENTION,official repository,SQL Injection inside stored Procedures and Functions,https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html
 CS-SQLSTORED,OWASP-CS-SQL-INJECTION-PREVENTION,official repository,Introduction,https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html
 CS-SSRFREDIR,OWASP-CS-SERVER-SIDE-REQUEST-FORGERY-PREVENTION,official repository,Application layer,https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html
+CS-STUFFIP,OWASP-CS-CREDENTIAL-STUFFING-PREVENTION,official repository,IP Mitigation and Intelligence,https://cheatsheetseries.owasp.org/cheatsheets/Credential_Stuffing_Prevention_Cheat_Sheet.html
 CS-TARGETPID,PANTHER-FDR,page reader,TargetProcessId,https://docs.panther.com/data-onboarding/supported-logs/crowdstrike/falcon-data-replicator
 CS-TEXTCONTENT,OWASP-CS-CROSS-SITE-SCRIPTING-PREVENTION,official repository,Output Encoding for “HTML Contexts”,https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html
 CS-TEXTPLAIN,OWASP-CS-CROSS-SITE-REQUEST-FORGERY-PREVENTION,official repository,Disallowing simple content types,https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html
@@ -191,6 +195,7 @@ CS-UPCTYPE,OWASP-CS-FILE-UPLOAD,official repository,File Upload Protection 요�
 CS-UPSIG,OWASP-CS-FILE-UPLOAD,official repository,File Signature Validation,https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html
 CS-UPSTORE,OWASP-CS-FILE-UPLOAD,official repository,File Storage Location,https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html
 CS-VPATCH,OWASP-CS-VIRTUAL-PATCHING,official repository,Definition: Virtual Patching,https://cheatsheetseries.owasp.org/cheatsheets/Virtual_Patching_Cheat_Sheet.html
+CS-WSLOG,OWASP-CS-WEBSOCKET-SECURITY,official repository,"도입부, Monitoring gaps",https://cheatsheetseries.owasp.org/cheatsheets/WebSocket_Security_Cheat_Sheet.html
 CS-XINCLUDE,OWASP-CS-XML-EXTERNAL-ENTITY-PREVENTION,official repository,General Guidance,https://cheatsheetseries.owasp.org/cheatsheets/XML_External_Entity_Prevention_Cheat_Sheet.html
 CS-XSSCTX,OWASP-CS-CROSS-SITE-SCRIPTING-PREVENTION,official repository,Reliance on HTTP Interceptors,https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html
 CSF-ASSETPRI,NIST-CSF2,official repository,"ID.AM-05, 하위 범주 문장",https://www.nist.gov/cyberframework
@@ -237,7 +242,9 @@ CWE209-ERROR,CWE209,CWE XML 4.14,Description,https://cwe.mitre.org/data/definiti
 CWE22-PATH,CWE-TOP25-2024,CWE XML 4.14,CWE-22 Description,https://cwe.mitre.org/data/definitions/1430.html
 CWE307-LIMIT,CWE307,official repository,Description,https://cwe.mitre.org/data/definitions/307.html
 CWE352-INTENT,CWE-TOP25-2024,page reader,CWE-352 Description,https://cwe.mitre.org/data/definitions/1430.html
+CWE359-PII,CWE359,official repository,Description,https://cwe.mitre.org/data/definitions/359.html
 CWE362-WINDOW,CWE362,page reader,"Description, 첫 문장",https://cwe.mitre.org/data/definitions/362.html
+CWE409-ZIP,CWE409,official repository,Description,https://cwe.mitre.org/data/definitions/409.html
 CWE434-UPLOAD,CWE-TOP25-2024,page reader,CWE-434 Description,https://cwe.mitre.org/data/definitions/1430.html
 CWE441-DEPUTY,CWE441,official repository,Description,https://cwe.mitre.org/data/definitions/441.html
 CWE489-DEBUG,CWE489,page reader,Description,https://cwe.mitre.org/data/definitions/489
@@ -337,6 +344,8 @@ H1-CHUNKLAST,RFC9112,RFC text,"6.3 Message Body Length, 4번 규칙",https://www
 H1-HEADONLY,RFC9112,RFC text,"6.3 Message Body Length, 1번 규칙",https://www.rfc-editor.org/rfc/rfc9112.html#section-6.3
 H1-LF,RFC9112,RFC text,2.2 Message Parsing,https://www.rfc-editor.org/rfc/rfc9112.html#section-2.2
 H1-NOBODY,RFC9112,RFC text,"6.3 Message Body Length, 7번 규칙",https://www.rfc-editor.org/rfc/rfc9112.html#section-6.3
+H1-SMUGGLE,RFC9112,RFC text,3 Request Line,https://www.rfc-editor.org/rfc/rfc9112.html#section-3
+H1-SWITCH,RFC9110,RFC text,7.8 Upgrade,https://www.rfc-editor.org/rfc/rfc9110.html#section-7.8
 H2-CLSUM,RFC9113,RFC text,8.1.1 Malformed Messages,https://www.rfc-editor.org/rfc/rfc9113.html#section-8.1.1
 H2-CONNHDR,RFC9113,RFC text,8.2.2 Connection-Specific Header Fields,https://www.rfc-editor.org/rfc/rfc9113.html#section-8.2.2
 H2-ODD,RFC9113,RFC text,5.1.1 Stream Identifiers,https://www.rfc-editor.org/rfc/rfc9113.html#section-5.1.1
