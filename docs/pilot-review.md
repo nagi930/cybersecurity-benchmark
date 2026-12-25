@@ -417,3 +417,7 @@ AI authored. Turn basic EDR items E01 to E19 and E33 into applied tasks (13 item
 ## 2026-12-25 practical scenarios, batch 25
 
 AI authored. Turn basic EDR items E06 to E30 into applied tasks (13 items). Bit masks and addresses are computed; Windows behaviour rests on vendor documents.
+
+## 2026-12-25 practical scenarios, batch 26
+
+AI authored. Turn basic EDR items E15 to E37 into applied tasks (12 items). Windows and product behaviour rest on vendor documents.
