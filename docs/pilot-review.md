@@ -288,3 +288,10 @@ AI authored. Nine early WAF items were rebuilt: W10-001 to 004 (access logs) and
 - NGINX confirmed the upstream error texts, the server block selection, and the corrected configuration in W10-003. The worker in W14-005 was run with six concurrent threads on PostgreSQL 16.
 - The first draft of W14-005 had a delivery that its own code would have skipped; the timing was corrected.
 - These runs were done by hand. CI checks the generated text and the computed facts.
+
+## 2026-12-25 practical scenarios, fifth batch
+
+AI authored. The five W09 items (same-origin policy, CORS, CSP, violation reports) were rebuilt from runs in Chromium against local hosts. Host names were changed to example.invalid afterwards.
+
+- The enforced policy in W09-003 blocked only three of the listed events; a JSONP endpoint and an injected `base` element still ran attacker code.
+- `tests/test_practical_05.py` runs the CORS fixes; the Flask parts are skipped in CI, where Flask is not installed. The browser runs were done by hand.
