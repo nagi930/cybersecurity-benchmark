@@ -421,3 +421,7 @@ AI authored. Turn basic EDR items E06 to E30 into applied tasks (13 items). Bit 
 ## 2026-12-25 practical scenarios, batch 26
 
 AI authored. Turn basic EDR items E15 to E37 into applied tasks (12 items). Windows and product behaviour rest on vendor documents.
+
+## 2026-12-25 practical scenarios, batch 27
+
+AI authored. Turn basic WAF items W16 to W27 into applied tasks (10 items). Token, path and SQL code runs in CI; cookie behaviour rests on specifications.
