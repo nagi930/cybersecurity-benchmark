@@ -41,6 +41,7 @@ ATT-COOKIE,ATTACK-T1539,ATT&CK STIX data,"Description, 1번째 문단",https://a
 ATT-COOKIEMFA,ATTACK-T1550-004,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1550/004/
 ATT-CREDFILE,ATTACK-T1552-001,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1552/001/
 ATT-CRON,ATTACK-T1053-003,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1053/003/
+ATT-DCSYNC,ATTACK-T1003-006,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1003/006/
 ATT-DEPLOYTOOL,ATTACK-T1072,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1072/
 ATT-DGA,ATTACK-T1568-002,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1568/002/
 ATT-DISABLE,ATTACK-T1685,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1685/
@@ -53,6 +54,7 @@ ATT-FILEDEL,ATTACK-T1070-004,ATT&CK STIX data,"Description, 1번째 문단",http
 ATT-FINTHEFT,ATTACK-T1657,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1657/
 ATT-FWDRULE,ATTACK-T1114-003,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1114/003/
 ATT-FWDRULE2,ATTACK-T1114-003,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1114/003/
+ATT-GOLDEN,ATTACK-T1558-001,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1558/001/
 ATT-HIJACK,ATTACK-T1496,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1496/
 ATT-HOLLOW,ATTACK-T1055-012,ATT&CK STIX data,Description,https://attack.mitre.org/techniques/T1055/012/
 ATT-IMDS,ATTACK-T1552-005,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1552/005/
@@ -67,6 +69,7 @@ ATT-MFAFATIGUE,ATTACK-T1621,ATT&CK STIX data,"Description, 1번째 문단",https
 ATT-MFAFATIGUE2,ATTACK-T1621,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1621/
 ATT-MSHTA,ATTACK-T1218-005,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1218/005/
 ATT-NETSCAN,ATTACK-T1046,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1046/
+ATT-NTDS,ATTACK-T1003-003,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1003/003/
 ATT-PHISH,ATTACK-T1566,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1566/
 ATT-PPID,ATTACK-T1134-004,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1134/004/
 ATT-PRIVEXPL,ATTACK-T1068,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1068/
@@ -74,6 +77,7 @@ ATT-PRIVKEY,ATTACK-T1552-004,ATT&CK STIX data,"Description, 1번째 문단",http
 ATT-PROCEDURE,ATTACK-FAQ,page reader,Procedures,https://attack.mitre.org/resources/faq/
 ATT-PSH,ATTACK-T1059-001,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1059/001/
 ATT-PTH,ATTACK-T1550-002,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1550/002/
+ATT-PYTHON,ATTACK-T1059-006,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1059/006/
 ATT-RAT,ATTACK-T1219,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1219/
 ATT-RECOVERY,ATTACK-T1490,ATT&CK STIX data,Description,https://attack.mitre.org/techniques/T1490/
 ATT-REPO,ATTACK-T1213-003,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1213/003/
@@ -88,6 +92,7 @@ ATT-SETUID,ATTACK-T1548-001,ATT&CK STIX data,"Description, 1번째 문단",https
 ATT-SIDELOAD,ATTACK-T1574-001,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1574/001/
 ATT-SMB,ATTACK-T1021-002,ATT&CK STIX data,Description,https://attack.mitre.org/techniques/T1021/002/
 ATT-SNIFF,ATTACK-T1040,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1040/
+ATT-SPEARATT,ATTACK-T1566-001,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1566/001/
 ATT-SPLIT,ATTACK-STIX20,ATT&CK STIX data,x-mitre-tactic TA0112,https://github.com/mitre-attack/attack-stix-data/blob/master/enterprise-attack/enterprise-attack-20.2.json
 ATT-SPRAY,ATTACK-T1110-003,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1110/003/
 ATT-SSHKEY,ATTACK-T1098-004,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1098/004/
