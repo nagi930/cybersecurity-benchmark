@@ -7,6 +7,7 @@ AMCACHE-PRESENCE,MS-IRGUIDE,page reader,"AmCache Guide, Common Pitfalls 항목(�
 APACHE-FINAL,APACHE-LOG-CONFIG,official repository,"Custom Log Formats, %s",https://httpd.apache.org/docs/2.4/mod/mod_log_config.html
 APACHE-LOG,APACHE-LOG-CONFIG,official repository,Custom Log Formats,https://httpd.apache.org/docs/2.4/mod/mod_log_config.html
 APACHE-PEER,APACHE-LOG-CONFIG,official repository,"Custom Log Formats, %{c}a",https://httpd.apache.org/docs/2.4/mod/mod_log_config.html
+APC-ALERT,MS-APC,official repository,Remarks,https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-queueuserapc
 API-ALLOCEX,MS-VIRTUALALLOCEX,official repository,Description,https://learn.microsoft.com/en-us/windows/win32/api/memoryapi/nf-memoryapi-virtualallocex
 API-CPRETURN,MS-CREATEPROCESS,official repository,Return value,https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-createprocessw
 API-LASTERROR,MS-GETLASTERROR,official repository,Remarks,https://learn.microsoft.com/en-us/windows/win32/api/errhandlingapi/nf-errhandlingapi-getlasterror
@@ -23,6 +24,7 @@ ATT-ACCT,ATTACK-T1136,ATT&CK STIX data,"Description, 1번째 문단",https://att
 ATT-ACCTMOD,ATTACK-T1098,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1098/
 ATT-ADS,ATTACK-T1564-004,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1564/004/
 ATT-ALTPROTO,ATTACK-T1048,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1048/
+ATT-APC,ATTACK-T1055-004,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1055/004/
 ATT-ARCHIVE,ATTACK-T1560-001,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1560/001/
 ATT-ARCHIVE2,ATTACK-T1560-001,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1560/001/
 ATT-AVEXCL,ATTACK-T1564-012,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1564/012/
@@ -39,8 +41,10 @@ ATT-COOKIE,ATTACK-T1539,ATT&CK STIX data,"Description, 1번째 문단",https://a
 ATT-COOKIEMFA,ATTACK-T1550-004,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1550/004/
 ATT-CREDFILE,ATTACK-T1552-001,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1552/001/
 ATT-CRON,ATTACK-T1053-003,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1053/003/
+ATT-DEPLOYTOOL,ATTACK-T1072,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1072/
 ATT-DGA,ATTACK-T1568-002,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1568/002/
 ATT-DISABLE,ATTACK-T1685,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1685/
+ATT-DOMGROUP,ATTACK-T1069-002,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1069/002/
 ATT-DRVEXPL,ATTACK-T1068,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1068/
 ATT-ENCCH,ATTACK-T1573,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1573/
 ATT-ENCRYPT,ATTACK-T1486,ATT&CK STIX data,Description,https://attack.mitre.org/techniques/T1486/
@@ -72,6 +76,7 @@ ATT-PSH,ATTACK-T1059-001,ATT&CK STIX data,"Description, 1번째 문단",https://
 ATT-PTH,ATTACK-T1550-002,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1550/002/
 ATT-RAT,ATTACK-T1219,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1219/
 ATT-RECOVERY,ATTACK-T1490,ATT&CK STIX data,Description,https://attack.mitre.org/techniques/T1490/
+ATT-REPO,ATTACK-T1213-003,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1213/003/
 ATT-RMMTOOL,ATTACK-T1219,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1219/
 ATT-RUNDLL,ATTACK-T1218-011,ATT&CK STIX data,Description,https://attack.mitre.org/techniques/T1218/011/
 ATT-RUNKEY,ATTACK-T1547-001,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1547/001/
@@ -97,9 +102,11 @@ ATT-TACTIC,ATTACK-FAQ,page reader,Tactics,https://attack.mitre.org/resources/faq
 ATT-TECHNIQUE,ATTACK-FAQ,page reader,Techniques,https://attack.mitre.org/resources/faq/
 ATT-TIMER,ATTACK-T1053-006,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1053/006/
 ATT-TIMESTOMP,ATTACK-T1070-006,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1070/006/
+ATT-TRUSTDISC,ATTACK-T1482,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1482/
 ATT-UACBYP,ATTACK-T1548-002,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1548/002/
 ATT-UNQUOTED,ATTACK-T1574-009,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1574/009/
 ATT-USB,ATTACK-T1052-001,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1052/001/
+ATT-USBIN,ATTACK-T1091,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1091/
 ATT-USEREX,ATTACK-T1204,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1204/
 ATT-USEREXEC,ATTACK-T1204-002,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1204/002/
 ATT-USEREXEC2,ATTACK-T1204-002,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1204/002/
@@ -144,11 +151,13 @@ CERT-PATH,RFC5280,RFC text,3.2 Certification Paths and Trust,https://www.rfc-edi
 CERT-REVOKE,RFC5280,RFC text,3.3 Revocation,https://www.rfc-editor.org/rfc/rfc5280.html#section-3.3
 CERT-VALIDITY,RFC5280,RFC text,4.1.2.5,https://www.rfc-editor.org/rfc/rfc5280.html
 CERT-WILDCARD,RFC9525,page reader,6.3,https://www.rfc-editor.org/rfc/rfc9525.html
+CF-INVALID,MS-CREATEFILE,official repository,Return value,https://learn.microsoft.com/en-us/windows/win32/api/fileapi/nf-fileapi-createfilew
 CG-LIMIT,MS-CREDGUARD,page reader,Credential Guard protection limits,https://learn.microsoft.com/en-us/windows/security/identity-protection/credential-guard/how-it-works
 CG-VBS,MS-CREDGUARD,page reader,도입부,https://learn.microsoft.com/en-us/windows/security/identity-protection/credential-guard/how-it-works
 CMD-AND,MS-CMD,official repository,&&,https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/cmd
 CMD-BACKSLASH,MS-CMDPARSE,page reader,Rules,https://learn.microsoft.com/en-us/cpp/c-language/parsing-c-command-line-arguments
 CMD-C,MS-CMD,official repository,/c,https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/cmd
+CMD-MSIQ,MS-MSIOPT,official repository,/q,https://learn.microsoft.com/en-us/windows/win32/msi/command-line-options
 CMD-OR,MS-CMD,official repository,||,https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/cmd
 CMD-QUOTE,MS-CMDPARSE,page reader,Rules,https://learn.microsoft.com/en-us/cpp/c-language/parsing-c-command-line-arguments
 COM-CLSID,MS-CLSID,official repository,CLSIDs,https://learn.microsoft.com/en-us/windows/win32/com/com-class-objects-and-clsids
@@ -262,6 +271,8 @@ CSP-INLINEREP,W3C-CSP3,official repository,1.3 Changes from Level 2,https://www.
 CSP-MODE,W3C-CSP3,official repository,3.2,https://www.w3.org/TR/CSP3/
 CSP-MULTI,W3C-CSP3,official repository,8.1 The effect of multiple policies,https://www.w3.org/TR/CSP3/#multiple-policies
 CSP-NONCE,W3C-CSP3,official repository,7.1 Nonce Reuse,https://www.w3.org/TR/CSP3/#security-nonces
+CTX-SET,MS-SETCTX,official repository,Description,https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-setthreadcontext
+CURL-7,CURL-EXIT,official repository,EXIT CODES 7,https://curl.se/docs/manpage.html
 CVE-ID,CVE-GLOSSARY,official repository,CVE Identifier (CVE ID),https://www.cve.org/ResourcesSupport/Glossary?activeTerm=glossaryCVEID
 CVSS-SEVERITY,CVSS4-GUIDE,page reader,Changes in CVSS Version 4.0,https://www.first.org/cvss/v4-0/user-guide
 CWE-DEF,CWE-FAQ,page reader,What is CWE,https://cwe.mitre.org/about/faq.html
@@ -593,6 +604,7 @@ REG-HIVEFILES,MS-REGHIVES,official repository,Registry Hives,https://learn.micro
 REG-RUN,MS-RUNKEY,official repository,Overview,https://learn.microsoft.com/windows/win32/setupapi/run-and-runonce-registry-keys
 REG-USERFIRST,MS-HKCR,official repository,HKEY_CLASSES_ROOT Key,https://learn.microsoft.com/en-us/windows/win32/sysinfo/hkey-classes-root-key
 REG-USERHIVE,MS-REGHIVES,official repository,본문,https://learn.microsoft.com/en-us/windows/win32/sysinfo/registry-hives
+RESUME-COUNT,MS-RESUME,official repository,Return value,https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-resumethread
 RFC-ORDER,RFC3227,RFC text,2.1 Order of Volatility,https://www.rfc-editor.org/rfc/rfc3227.html
 RFC-SHUTDOWN,RFC3227,RFC text,2.2 Things to avoid,https://www.rfc-editor.org/rfc/rfc3227.html
 RFC3986-CHARSET,RFC3986,RFC text,1.2.1,https://www.rfc-editor.org/rfc/rfc3986.html
@@ -631,6 +643,8 @@ SEMVER-NUM,SEMVER,official repository,명세 2번 항목,https://semver.org/#spe
 SETFILETIME,MS-SETFILETIME,official repository,Description,https://learn.microsoft.com/en-us/windows/win32/api/fileapi/nf-fileapi-setfiletime
 SHIM-INTERACT,MANDIANT-EXEC,page reader,ShimCache,https://cloud.google.com/blog/topics/threat-intelligence/execute
 SHIM-WIN10,MS-IRGUIDE,page reader,"Shimcache Guide, Guide 항목(쪽 번호 표시 없음)",https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/microsoft-brand/documents/IR-Guidebook-Final.pdf
+SIGMA-ALL,SIGMA-MODS,official repository,"Generic Modifiers, all",https://github.com/SigmaHQ/sigma-specification/blob/main/specification/sigma-appendix-modifiers.md
+SIGMA-CASE,SIGMA-MODS,official repository,"Generic Modifiers, cased",https://github.com/SigmaHQ/sigma-specification/blob/main/specification/sigma-appendix-modifiers.md
 SIGMA-FP,SIGMA-RULES,official repository,falsepositives,https://sigmahq.io/docs/basics/rules.html
 SIGMA-LEVEL,SIGMA-RULES,official repository,level,https://sigmahq.io/docs/basics/rules.html
 SIGMA-LOGSOURCE,SIGMA-RULES,official repository,logsource,https://sigmahq.io/docs/basics/rules.html
@@ -748,6 +762,7 @@ WAF-W06-002-E,XML10,page reader,3,https://www.w3.org/TR/xml/
 WAF-W06-003-E,RFC7578,RFC text,4.1,https://www.rfc-editor.org/rfc/rfc7578.html
 WAF-W06-004-E,RFC8259,RFC text,11,https://www.rfc-editor.org/rfc/rfc8259.html
 WAF-W06-005-E,RFC8259,RFC text,1,https://www.rfc-editor.org/rfc/rfc8259.html
+WF-NONZERO,MS-WRITEFILE,official repository,Return value,https://learn.microsoft.com/en-us/windows/win32/api/fileapi/nf-fileapi-writefile
 WIN-ACEORDER,MS-ACEORDER,official repository,Preferred order,https://learn.microsoft.com/en-us/windows/win32/secauthz/order-of-aces-in-a-dacl
 WIN-ACESEQ,MS-DACLHOW,official repository,본문,https://learn.microsoft.com/en-us/windows/win32/secauthz/how-dacls-control-access-to-an-object
 WIN-ADJUST,MS-ADJUSTPRIV,official repository,Remarks,https://learn.microsoft.com/windows/win32/api/securitybaseapi/nf-securitybaseapi-adjusttokenprivileges
