@@ -433,3 +433,7 @@ AI authored. Turn basic WAF items W29 to W38 and X03, X07 into applied tasks (10
 ## 2026-12-25 practical scenarios, batch 29
 
 AI authored. Turn basic reliability, Linux and macOS items into applied tasks (10 items). Linux behaviour was run locally; macOS rests on vendor documents. All 120 EL1 and EL2 items are now applied tasks.
+
+## 2026-12-25 practical scenarios, batch 30
+
+AI authored. Rebuild eight single-step EL3 items (8 items). About 100 of the 205 remaining items were read; these eight gave the answer away. Counts and output escaping are checked by code.

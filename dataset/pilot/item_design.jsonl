@@ -39,7 +39,7 @@
 {"item_id": "WAF-W17-002", "verdict": "refuted"}
 {"item_id":"WAF-W17-003","verdict":"confirmed"}
 {"item_id":"WAF-W17-004","verdict":"mixed"}
-{"item_id":"WAF-W19-001","verdict":"refuted"}
+{"item_id": "WAF-W19-001", "verdict": "mixed"}
 {"item_id":"WAF-W19-002","verdict":"confirmed"}
 {"item_id":"WAF-W19-003","verdict":"confirmed"}
 {"item_id": "WAF-W19-004", "verdict": "mixed"}
