@@ -437,3 +437,7 @@ AI authored. Turn basic reliability, Linux and macOS items into applied tasks (1
 ## 2026-12-25 practical scenarios, batch 30
 
 AI authored. Rebuild eight single-step EL3 items (8 items). About 100 of the 205 remaining items were read; these eight gave the answer away. Counts and output escaping are checked by code.
+
+## 2026-12-25 discrimination set rebalanced
+
+Rebuilding items had left one item whose answer is insufficient evidence. Three mixed items were swapped for such items of the same area and level.
