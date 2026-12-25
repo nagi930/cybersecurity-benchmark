@@ -318,3 +318,10 @@ AI authored. The eleven W08 items (script execution, client state, client and se
 - Chromium confirmed W08-001, 003, 006, 008, 009 and 011: which insertions run, that a fragment is not sent, enforce and report-only policies side by side, storage copying on `window.open`, the six transfer paths before and after the policy change, and rejection of the altered script.
 - W08-002, 005, 007 and 010 are record-matching items. The corrected code in W08-004 and 010 runs in CI.
 - No person or model has attempted these items.
+
+## 2026-12-25 practical scenarios, ninth batch
+
+AI authored. Thirteen short common-foundation items (C01 to C08) were rebuilt with logs, settings and figures that have to be combined.
+
+- PostgreSQL 16 confirmed the reduced grants in C01-004, NGINX the addresses in C03-002 before and after the change, and OpenSSL 3 the four chain results in C05-002. The hash migration code in C07-003 runs in CI.
+- The remaining items are record-matching or arithmetic tasks. No person or model has attempted them.
