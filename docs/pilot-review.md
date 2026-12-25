@@ -279,3 +279,12 @@ AI authored. Eight early WAF items were rebuilt: W12-001 to 004 (request handlin
 - Records and answers come from real runs of Flask 3.1, Pydantic 2, Go `encoding/json` and PostgreSQL 16. The code in the answers was executed: middleware, order model, gateway, route test, reward batch, search function and `find_posts`.
 - `tests/test_practical_03.py` checks the facts in CI. The Flask and Pydantic replays run only where those packages are installed; Go and PostgreSQL runs were done by hand.
 - No new source was needed. No person or model has attempted the items yet.
+
+## 2026-12-25 practical scenarios, fourth batch
+
+AI authored. Nine early WAF items were rebuilt: W10-001 to 004 (access logs) and W14-001 to 005 (services, jobs, gateways, pods, queues).
+
+- Apache logged the full file size in `%B` for transfers that were cut off, so W10-001 separates `%B`, `%O` and `%X`.
+- NGINX confirmed the upstream error texts, the server block selection, and the corrected configuration in W10-003. The worker in W14-005 was run with six concurrent threads on PostgreSQL 16.
+- The first draft of W14-005 had a delivery that its own code would have skipped; the timing was corrected.
+- These runs were done by hand. CI checks the generated text and the computed facts.
