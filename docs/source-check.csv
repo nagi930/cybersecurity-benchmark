@@ -10,7 +10,6 @@ APACHE-LOG,APACHE-LOG-CONFIG,official repository,Custom Log Formats,https://http
 APACHE-PEER,APACHE-LOG-CONFIG,official repository,"Custom Log Formats, %{c}a",https://httpd.apache.org/docs/2.4/mod/mod_log_config.html
 APC-ALERT,MS-APC,official repository,Remarks,https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-queueuserapc
 API-ALLOCEX,MS-VIRTUALALLOCEX,official repository,Description,https://learn.microsoft.com/en-us/windows/win32/api/memoryapi/nf-memoryapi-virtualallocex
-API-CPRETURN,MS-CREATEPROCESS,official repository,Return value,https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-createprocessw
 API-LASTERROR,MS-GETLASTERROR,official repository,Remarks,https://learn.microsoft.com/en-us/windows/win32/api/errhandlingapi/nf-errhandlingapi-getlasterror
 API1-FUNC,OWASP-APISEC,official repository,"API1:2023, How To Prevent",https://owasp.org/API-Security/editions/2023/en/0xa1-broken-object-level-authorization/
 API10-CONSUME,OWASP-API-2023,official repository,API10:2023,https://api-security.owasp.org/editions/2023/en/0x11-t10/
@@ -27,7 +26,6 @@ APPLE-RESP,APPLE-678819,page reader,Mandatory Access Control,https://developer.a
 APPLE-ROOTMAC,APPLE-678819,page reader,Mandatory Access Control,https://developer.apple.com/forums/thread/678819
 ASYM-SLOW,RFC8915,RFC text,8,https://www.rfc-editor.org/rfc/rfc8915.html#section-8
 ATT-ACCT,ATTACK-T1136,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1136/
-ATT-ACCTMOD,ATTACK-T1098,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1098/
 ATT-ADS,ATTACK-T1564-004,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1564/004/
 ATT-ALTPROTO,ATTACK-T1048,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1048/
 ATT-APC,ATTACK-T1055-004,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1055/004/
@@ -79,10 +77,12 @@ ATT-NETSCAN,ATTACK-T1046,ATT&CK STIX data,"Description, 1번째 문단",https://
 ATT-NTDS,ATTACK-T1003-003,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1003/003/
 ATT-PHISH,ATTACK-T1566,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1566/
 ATT-PPID,ATTACK-T1134-004,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1134/004/
+ATT-PPIDUAC,ATTACK-T1134-004,ATT&CK STIX data,Description,https://attack.mitre.org/techniques/T1134/004/
 ATT-PRIVEXPL,ATTACK-T1068,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1068/
 ATT-PRIVKEY,ATTACK-T1552-004,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1552/004/
 ATT-PROCEDURE,ATTACK-FAQ,page reader,Procedures,https://attack.mitre.org/resources/faq/
 ATT-PSH,ATTACK-T1059-001,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1059/001/
+ATT-PSHNOEXE,ATTACK-T1059-001,ATT&CK STIX data,Description,https://attack.mitre.org/techniques/T1059/001/
 ATT-PTH,ATTACK-T1550-002,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1550/002/
 ATT-PYTHON,ATTACK-T1059-006,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1059/006/
 ATT-RAT,ATTACK-T1219,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1219/
@@ -104,18 +104,21 @@ ATT-SPLIT,ATTACK-STIX20,ATT&CK STIX data,x-mitre-tactic TA0112,https://github.co
 ATT-SPRAY,ATTACK-T1110-003,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1110/003/
 ATT-SSHKEY,ATTACK-T1098-004,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1098/004/
 ATT-STAGED,ATTACK-T1074,ATT&CK STIX data,Description,https://attack.mitre.org/techniques/T1074/
+ATT-STOMP,ATTACK-T1055-001,page reader,Description,https://attack.mitre.org/techniques/T1055/001/
 ATT-STUFFING,ATTACK-T1110-004,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1110/004/
 ATT-STUFFING2,ATTACK-T1110-004,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1110/004/
 ATT-SUPPLY,ATTACK-T1195-002,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1195/002/
 ATT-SUPPLY2,ATTACK-T1195-002,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1195/002/
 ATT-SVCEXEC,ATTACK-T1569-002,ATT&CK STIX data,Description,https://attack.mitre.org/techniques/T1569/002/
 ATT-SVCPERM,ATTACK-T1574-010,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1574/010/
+ATT-SYSCALLHOOK,ATTACK-T1106,ATT&CK STIX data,Description,https://attack.mitre.org/techniques/T1106/
 ATT-TACTIC,ATTACK-FAQ,page reader,Tactics,https://attack.mitre.org/resources/faq/
 ATT-TECHNIQUE,ATTACK-FAQ,page reader,Techniques,https://attack.mitre.org/resources/faq/
 ATT-TIMER,ATTACK-T1053-006,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1053/006/
 ATT-TIMESTOMP,ATTACK-T1070-006,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1070/006/
 ATT-TRUSTDISC,ATTACK-T1482,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1482/
 ATT-UACBYP,ATTACK-T1548-002,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1548/002/
+ATT-UACNOPROMPT,ATTACK-T1548-002,ATT&CK STIX data,Description,https://attack.mitre.org/techniques/T1548/002/
 ATT-UNQUOTED,ATTACK-T1574-009,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1574/009/
 ATT-USB,ATTACK-T1052-001,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1052/001/
 ATT-USBIN,ATTACK-T1091,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1091/
@@ -123,6 +126,7 @@ ATT-USEREX,ATTACK-T1204,ATT&CK STIX data,"Description, 1번째 문단",https://a
 ATT-USEREXEC,ATTACK-T1204-002,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1204/002/
 ATT-USEREXEC2,ATTACK-T1204-002,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1204/002/
 ATT-VALID,ATTACK-T1078,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1078/
+ATT-VALIDMULTI,ATTACK-T1078,ATT&CK STIX data,Description,https://attack.mitre.org/techniques/T1078/
 ATT-VERSION,ATTACK-VERSIONS,page reader,Current version,https://attack.mitre.org/resources/versions/
 ATT-VISHING,ATTACK-T1566-004,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1566/004/
 ATT-WEBPROTO,ATTACK-T1071-001,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1071/001/
@@ -170,6 +174,7 @@ CERT-WILDCARD,RFC9525,page reader,6.3,https://www.rfc-editor.org/rfc/rfc9525.htm
 CF-INVALID,MS-CREATEFILE,official repository,Return value,https://learn.microsoft.com/en-us/windows/win32/api/fileapi/nf-fileapi-createfilew
 CG-LIMIT,MS-CREDGUARD,page reader,Credential Guard protection limits,https://learn.microsoft.com/en-us/windows/security/identity-protection/credential-guard/how-it-works
 CG-VBS,MS-CREDGUARD,page reader,도입부,https://learn.microsoft.com/en-us/windows/security/identity-protection/credential-guard/how-it-works
+CMD-AMP,MS-CMD,official repository,Remarks,https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/cmd
 CMD-AND,MS-CMD,official repository,&&,https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/cmd
 CMD-BACKSLASH,MS-CMDPARSE,page reader,Rules,https://learn.microsoft.com/en-us/cpp/c-language/parsing-c-command-line-arguments
 CMD-BUILTIN,MS-CECMD,page reader,DIR,https://learn.microsoft.com/en-us/previous-versions/windows/embedded/ms907227(v=msdn.10)
@@ -186,6 +191,7 @@ COOKIE-HOSTPFX,MDN-SETCOOKIE,official repository,"Cookie prefixes, __Host-",http
 COOKIE-HTTPONLY,RFC6265,RFC text,4.1.2.6,https://www.rfc-editor.org/rfc/rfc6265.txt
 COOKIE-SECURE,RFC6265,RFC text,4.1.2.5,https://www.rfc-editor.org/rfc/rfc6265.txt
 CRON-CMD,MAN-CRONTAB5,packaged manual page,"DESCRIPTION, 명령 필드를 설명하는 문단",https://manpages.debian.org/bookworm/cron/crontab.5.en.html
+CRON-NOTCONT,DEB-ANACRON,page reader,DESCRIPTION,https://manpages.debian.org/unstable/anacron/anacron.8.en.html
 CRON-SYSUSER,CRON-MAN,packaged manual page,EXAMPLE SYSTEM CRON FILE 앞의 설명,https://manpages.debian.org/bookworm/cron/crontab.5.en.html
 CRS-920350,CRS-920,official repository,규칙 920350,https://github.com/coreruleset/coreruleset/blob/main/rules/REQUEST-920-PROTOCOL-ENFORCEMENT.conf
 CRS-941320,CRS-941,official repository,규칙 941320,https://github.com/coreruleset/coreruleset/blob/main/rules/REQUEST-941-APPLICATION-ATTACK-XSS.conf
@@ -356,7 +362,6 @@ DRV-DEVPORTAL,MS-DRVSIGN,official repository,"Windows 10, version 1607",https://
 DRV-FILTER,MS-FSFILTER,official repository,도입부,https://learn.microsoft.com/en-us/windows-hardware/drivers/ifs/about-file-system-filter-drivers
 ECH-SNI,RFC9849,page reader,1,https://www.rfc-editor.org/rfc/rfc9849.html
 ECS-ORIGINAL,ECS-EVENT18,official repository,event.original,https://www.elastic.co/guide/en/ecs/1.8/ecs-event.html
-ELASTIC-FP,ELASTIC-LSASS,official repository,False positive analysis,https://www.elastic.co/docs/reference/security/prebuilt-rules/rules/windows/credential_access_suspicious_lsass_access_generic
 ELASTIC-GUIDE,ELASTIC-LSASS,official repository,Investigation guide,https://www.elastic.co/docs/reference/security/prebuilt-rules/rules/windows/credential_access_suspicious_lsass_access_generic
 ELASTIC-REQ,ELASTIC-LSASS,official repository,Setup,https://www.elastic.co/docs/reference/security/prebuilt-rules/rules/windows/credential_access_suspicious_lsass_access_generic
 ENC-REPLACE,WHATWG-ENC,official repository,"4.1 Encoders and decoders, 오류 처리 방식",https://encoding.spec.whatwg.org/#encoders-and-decoders
@@ -452,6 +457,7 @@ HTTP-SAFEIMPL,RFC9110,RFC text,9.2.1 Safe Methods,https://www.rfc-editor.org/rfc
 HTTP-SNIFF,RFC9110,RFC text,8.3 Content-Type,https://www.rfc-editor.org/rfc/rfc9110.html#section-8.3
 HTTP-UA,RFC9110,RFC text,"10.1.5 User-Agent, 1번째 문단",https://www.rfc-editor.org/rfc/rfc9110.html#section-10.1.5
 HTTP-WWWAUTH,RFC9110,RFC text,11.6.1 WWW-Authenticate,https://www.rfc-editor.org/rfc/rfc9110.html#section-11.6.1
+HTTPS-TOP,GOOGLE-HTTPS2017,page reader,2017년 10월 수치,https://www.blog.google/topics/safety-security/say-yes-https-chrome-secures-web-one-site-time/
 HX-IOCALERT,HX-APPLIANCE,page reader,Overview,https://docs.trellix.com/docs/how-trellix-appliance-alerts-become-endpoint-security-hx-alerts
 HX-NOTONE,HX-APPLIANCE,page reader,Alert disparity,https://docs.trellix.com/docs/how-trellix-appliance-alerts-become-endpoint-security-hx-alerts
 HX-PRSEXC,HX-FILTERS,page reader,Alert Type,https://docs.trellix.com/docs/using-filters-in-the-alerts-table-1
@@ -470,7 +476,6 @@ IOC-EXPIRE,RFC9424,page reader,3.2.7,https://www.rfc-editor.org/rfc/rfc9424.html
 IOC-HOSTING,RFC9424,page reader,5.2.2,https://www.rfc-editor.org/rfc/rfc9424.html
 IOC-PAIN,RFC9424,page reader,3.1,https://www.rfc-editor.org/rfc/rfc9424.html
 IP-PRIVATE,RFC1918,RFC text,3,https://www.rfc-editor.org/rfc/rfc1918.html
-IP-PRIVNOROUTE,RFC1918,RFC text,3,https://www.rfc-editor.org/rfc/rfc1918.html
 IP6-LINKLOCAL,RFC4291,RFC text,2.4,https://www.rfc-editor.org/rfc/rfc4291.html
 IP6-ZEROS,RFC4291,RFC text,2.2,https://www.rfc-editor.org/rfc/rfc4291.html
 IPSEC-TUNNEL,RFC4301,RFC text,3.2 How IPsec Works,https://www.rfc-editor.org/rfc/rfc4301.html#section-3.2
@@ -484,6 +489,7 @@ JWS-INTEG,RFC7515,RFC text,1 Introduction,https://www.rfc-editor.org/rfc/rfc7515
 JWT-ALG,RFC8725,RFC text,3.1,https://www.rfc-editor.org/rfc/rfc8725.html
 JWT-AUD,RFC8725,RFC text,3.9,https://www.rfc-editor.org/rfc/rfc8725.html
 JWT-EXP,RFC7519,RFC text,4.1.4,https://www.rfc-editor.org/info/rfc7519/
+JWT-PRIV,RFC7519,RFC text,12,https://www.rfc-editor.org/rfc/rfc7519.html#section-12
 K8S-AUDIT,K8S-AUDIT,official repository,도입부,https://kubernetes.io/docs/tasks/debug/debug-cluster/audit/
 K8S-EVENTTTL,K8S-APISERVER,official repository,"Options, --event-ttl",https://kubernetes.io/docs/reference/command-line-tools-reference/kube-apiserver/
 K8S-EVICTLOG,K8S-LOGGING,official repository,How Pods handle container logs,https://kubernetes.io/docs/concepts/cluster-administration/logging/
@@ -492,10 +498,13 @@ K8S-UID,K8S-POD,official repository,Pods and fault recovery,https://kubernetes.i
 KEV-EXPLOITED,CISA-KEV,page reader,Criteria,https://cisa.gov/known-exploited-vulnerabilities
 KR-PIPA39,KR-PIPA-DECREE,page reader,제39조제1항,https://law.go.kr/lsLinkCommonInfo.do?lspttninfSeq=67073
 KR-PIPA40,KR-PIPA-DECREE,page reader,제40조제1항제3호,https://law.go.kr/lsLinkCommonInfo.do?lspttninfSeq=67073
+KRB-FWDTGT,MS-SFU,page reader,"1.3.3, 7단계",https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-sfu/1fb9caca-449f-4183-8f7a-1a5fc7e7290a
 KRB-IPFALLBACK,MS-KRBIP,official repository,도입부,https://learn.microsoft.com/en-us/windows-server/security/kerberos/configuring-kerberos-over-ip
+KRB-STLIFE,MS-SVCTICKET,page reader,Reference,https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/security-policy-settings/maximum-lifetime-for-service-ticket
 KRN-PROCNOTIFY,MS-PSNOTIFY,official repository,Description,https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/ntddk/nf-ntddk-pssetcreateprocessnotifyroutineex
 LAUNCH-AGENT,APL-LAUNCHD,page reader,"Creating a launchd Property List File, 에이전트를 설명하는 부분",https://developer.apple.com/library/archive/documentation/MacOSX/Conceptual/BPSystemStartup/Chapters/CreatinglaunchdJobs.html
 LAUNCHCTL-REMOVE,LAUNCHD-DEV,page reader,Damien Sorresso의 답변,https://lists.macosforge.org/archives/list/launchd-dev@lists.macosforge.org/thread/DRS5AVLHHZLX7YCPMIIJNP4FA4XIVOTU
+LAUNCHD-PID1,LAUNCHD-MAN,page reader,DESCRIPTION,https://opensource.apple.com/source/launchd/launchd-106.3/launchd/src/launchd.8.auto.html
 LLM-HUMAN,OWASP-LLM01,official repository,"Prevention and Mitigation Strategies, 5번",https://genai.owasp.org/llmrisk/llm01-prompt-injection/
 LLM-INDIRECT,OWASP-LLM01,official repository,"Types of Prompt Injection Vulnerabilities, Indirect Prompt Injections",https://genai.owasp.org/llmrisk/llm01-prompt-injection/
 LLM-PRIV,OWASP-LLM01,official repository,"Prevention and Mitigation Strategies, 4번",https://genai.owasp.org/llmrisk/llm01-prompt-injection/
@@ -519,6 +528,7 @@ LX-HIDEPID,LX-MAN-PROC,packaged manual page,"Mount options, hidepid=n",https://m
 LX-PIDNS,LX-MAN-PIDNS,packaged manual page,"Nesting PID namespaces, 프로세스의 가시성을 설명하는 문단",https://man7.org/linux/man-pages/man7/pid_namespaces.7.html
 LX-PROCRUN,LX-MAN-PROCPID,packaged manual page,"DESCRIPTION, /proc/pid 항목",https://man7.org/linux/man-pages/man5/proc_pid.5.html
 MD5-NOCOLL,RFC6151,RFC text,1 Introduction,https://www.rfc-editor.org/rfc/rfc6151.html#section-1
+MDE-EXCLMIN,MDE-EXCLOV,page reader,Exclusions overview,https://learn.microsoft.com/en-us/defender-endpoint/defender-endpoint-antivirus-exclusions
 MDE-INACTIVE,MDE-SENSOR,page reader,Inactive devices,https://learn.microsoft.com/en-us/defender-endpoint/fix-unhealthy-sensors
 MDE-ISOLATE,MDE-DEVICE,page reader,Isolate devices,https://learn.microsoft.com/en-us/defender-endpoint/respond-machine-alerts
 MDE-ISORETRY,MDE-DEVICE,page reader,Isolate devices,https://learn.microsoft.com/en-us/defender-endpoint/respond-machine-alerts
@@ -668,6 +678,7 @@ RAPIDRESET,RH-44487,page reader,Description,https://access.redhat.com/security/c
 RDP-GPO,MS-RDPGP,official repository,More information,https://learn.microsoft.com/en-us/troubleshoot/windows-server/remote/client-disconnected-group-policy-updates
 REFPOL-DEFAULT,MDN-REFPOL,official repository,strict-origin-when-cross-origin,https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Referrer-Policy
 REG-HIVEFILES,MS-REGHIVES,official repository,Registry Hives,https://learn.microsoft.com/en-us/windows/win32/sysinfo/registry-hives
+REG-HKLMADMIN,MS-REGFUNC,page reader,Security best practices,https://learn.microsoft.com/en-us/windows/win32/sysinfo/registry-functions
 REG-RUN,MS-RUNKEY,official repository,Overview,https://learn.microsoft.com/windows/win32/setupapi/run-and-runonce-registry-keys
 REG-USERFIRST,MS-HKCR,official repository,HKEY_CLASSES_ROOT Key,https://learn.microsoft.com/en-us/windows/win32/sysinfo/hkey-classes-root-key
 REG-USERHIVE,MS-REGHIVES,official repository,본문,https://learn.microsoft.com/en-us/windows/win32/sysinfo/registry-hives
@@ -752,6 +763,7 @@ SUNSET,RFC8594,RFC text,Abstract,https://www.rfc-editor.org/rfc/rfc8594.html#sec
 SVC-7009,MS-SCMEVT,page reader,7009,https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/dd349427(v=ws.10)
 SVC-AUTO,MS-AUTOSTART,official repository,Overview,https://learn.microsoft.com/en-us/windows/win32/services/automatically-starting-services
 SVC-DB,MS-SCMDB,official repository,Overview,https://learn.microsoft.com/en-us/windows/win32/services/database-of-installed-services
+SVC-DEMAND,MS-CREATESVC,official repository,"dwStartType, SERVICE_DEMAND_START",https://learn.microsoft.com/en-us/windows/win32/api/winsvc/nf-winsvc-createservicea
 SVC-LOCALSYSTEM,MS-LOCALSYSTEM,official repository,Overview,https://learn.microsoft.com/en-us/windows/win32/services/localsystem-account
 SVC-PERUSER,MS-PERUSER,page reader,도입부,https://learn.microsoft.com/en-us/windows/application-management/per-user-services-in-windows
 SVC-QUOTE,MS-CREATESVC,official repository,lpBinaryPathName,https://learn.microsoft.com/en-us/windows/win32/api/winsvc/nf-winsvc-createservicea
@@ -784,6 +796,7 @@ TIME-Z,RFC3339,RFC text,2,https://www.rfc-editor.org/rfc/rfc3339.html
 TLS-AUTH,RFC8446,RFC text,1,https://www.rfc-editor.org/rfc/rfc8446.html
 TLS-CHAIN,RFC8446,RFC text,4.4.2 Certificate,https://www.rfc-editor.org/rfc/rfc8446.html#section-4.4.2
 TLS-CONF,RFC8446,RFC text,1,https://www.rfc-editor.org/rfc/rfc8446.html
+TLS-INTEG,RFC8446,RFC text,1,https://www.rfc-editor.org/rfc/rfc8446.html#section-1
 TLS-LENGTH,RFC8446,RFC text,1,https://www.rfc-editor.org/rfc/rfc8446.html
 TLS10-NOT,RFC8996-T,RFC text,"4 Do Not Use TLS 1.0, 1번째 문장",https://www.rfc-editor.org/rfc/rfc8996.html#section-4
 TOKEN-EXCH,RFC8693,RFC text,"2.1 Request, audience",https://www.rfc-editor.org/rfc/rfc8693.html#section-2.1
@@ -813,10 +826,12 @@ W32-INDEP,MS-CREATEPROC2,official repository,도입부,https://learn.microsoft.c
 W32-PROCRES,MS-PROCTHREAD,official repository,본문,https://learn.microsoft.com/en-us/windows/win32/procthread/about-processes-and-threads
 W32-THREAD,MS-PROCTHREAD,official repository,본문,https://learn.microsoft.com/en-us/windows/win32/procthread/about-processes-and-threads
 W4624-CACHED,MS-4624,page reader,Logon Type 11,https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4624
+W4624-INTER,MS-4624,page reader,"Logon types and descriptions, 유형 2",https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4624
 W4624-NET,MS-4624,page reader,"Logon Type 표, 유형 3",https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4624
 W4624-NETACCOUNT,MS-4624,page reader,Network Account Name,https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4624
 W4624-RDP,MS-4624,page reader,Logon Type 10,https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4624
 W4624-SERVICE,MS-4624,page reader,Logon Type 5,https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4624
+W4624-UNLOCK,MS-4624,page reader,"Logon types and descriptions, 유형 7",https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4624
 W4624-WHERE,MS-4624,page reader,Event Description,https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4624
 W4625-BADPWD,MS-4625,page reader,Status codes,https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4625
 W4625-NOUSER,MS-4625,page reader,Status codes,https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4625
@@ -879,5 +894,7 @@ WS-FRAMES,RFC6455,RFC text,5.1,https://www.rfc-editor.org/info/rfc6455/
 WSH-ENV,MS-WSH,official repository,Description,https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/wscript
 WSTG-BLIND,WSTG-SQLI,official repository,"Summary, Inferential or Blind",https://github.com/OWASP/wstg/blob/master/document/11-Injection/01-SQL_Injection.md
 WSTG-DELAY,WSTG-SQLI,official repository,"Summary, Time delay",https://github.com/OWASP/wstg/blob/master/document/11-Injection/01-SQL_Injection.md
+ZIP-BITS,PKWARE-ZIP,page reader,4.4.4,https://pkware.cachefly.net/webdocs/casestudies/APPNOTE.TXT
 ZIP-END,PKWARE-ZIP,page reader,4.3.1,https://pkware.cachefly.net/webdocs/casestudies/APPNOTE.TXT
 ZIP-LOCAL,PKWARE-ZIP,page reader,4.3.7,https://pkware.cachefly.net/webdocs/casestudies/APPNOTE.TXT
+ZIP-VERSION,PKWARE-ZIP,page reader,4.4.3.2,https://pkware.cachefly.net/webdocs/casestudies/APPNOTE.TXT

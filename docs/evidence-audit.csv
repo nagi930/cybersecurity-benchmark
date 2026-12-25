@@ -1,0 +1,58 @@
+item_id,claim_id,change,removed,added,reason
+EDR-E09-002,C02,added,,REG-HKLMADMIN,인용이 일부만 뒷받침함
+EDR-E09-002,C03,added,,REG-HKLMADMIN,인용이 일부만 뒷받침함
+EDR-E12-002,C03,added,,REG-HKLMADMIN,인용이 일부만 뒷받침함
+EDR-E14-004,C08,replaced,LOGON-NOREUSE,KRB-FWDTGT,인용이 문장과 관계없음
+EDR-E15-004,C07,added,,KRB-STLIFE,인용이 일부만 뒷받침함
+EDR-E12-004,C08,replaced,CRS-EXCLUDE,MDE-EXCLMIN,WAF 규칙 문서를 EDR 예외의 근거로 씀
+EDR-E11-004,C07,replaced,CRS-EXCLUDE,MDE-EXCLMIN,WAF 규칙 문서를 EDR 예외의 근거로 씀
+EDR-E29-004,C07,replaced,CRS-EXCLUDE,MDE-EXCLMIN,WAF 규칙 문서를 EDR 예외의 근거로 씀
+EDR-E35-002,C03,replaced,CRS-EXCLUDE,MDE-EXCLMIN,WAF 규칙 문서를 EDR 예외의 근거로 씀
+EDR-E35-002,C05,replaced,CRS-EXCLUDE,MDE-EXCLMIN,WAF 규칙 문서를 EDR 예외의 근거로 씀
+EDR-E07-003,C05,replaced,CRS-EXCLUDE,MDE-EXCLMIN,WAF 규칙 문서를 EDR 예외의 근거로 씀
+EDR-E26-003,C05,replaced,CRS-EXCLUDE,MDE-EXCLMIN,WAF 규칙 문서를 EDR 예외의 근거로 씀
+REL-R10-002,C05,replaced,ATT-ALTPROTO,MDE-EXCLMIN,인용이 문장과 관계없음
+EDR-E06-003,C06,added,,ATT-STOMP,인용이 일부만 뒷받침함
+EDR-E01-002,C04,added,,ATT-SYSCALLHOOK,인용이 일부만 뒷받침함
+EDR-E19-001,C01,added,,ATT-PSHNOEXE,인용이 일부만 뒷받침함
+EDR-E05-005,C08,added,,ATT-PPIDUAC,인용이 일부만 뒷받침함
+COM-C10-001,C04,replaced,ATT-VALID,ATT-VALIDMULTI,인용이 일부만 뒷받침함
+EDR-E13-004,C04,added,,ATT-UACNOPROMPT,인용이 일부만 뒷받침함
+XPL-EX07-002,C01,added,,LAUNCHD-PID1,인용이 일부만 뒷받침함
+XPL-EX04-002,C02,added,,CRON-NOTCONT,인용이 일부만 뒷받침함
+COM-C05-005,C02,replaced,TLS-CONF,HTTPS-TOP,인용이 문장과 관계없음
+EDR-E10-001,C04,replaced,SCM-REMOTE,SVC-DEMAND,인용이 문장과 관계없음
+EDR-E14-001,C01,replaced,WIN-WINLOGON,W4624-INTER,인용이 일부만 뒷받침함
+EDR-E14-001,C03,replaced,WIN-WINLOGON,W4624-UNLOCK,인용이 문장과 관계없음
+EDR-E18-003,C07,added,,CMD-AMP,인용이 일부만 뒷받침함
+WAF-W28-002,C08,added,,ZIP-VERSION ZIP-BITS,인용이 일부만 뒷받침함
+COM-C05-001,C03,replaced,TLS-AUTH,TLS-INTEG,인용이 문장과 관계없음
+WAF-W17-001,C02,added,,JWT-PRIV,인용이 일부만 뒷받침함
+EDR-E03-001,C02,added,,SYSTEM-PID4,인용이 일부만 뒷받침함
+EDR-E40-002,C03,replaced,ATT-VALID,ICD-SEPARATE,인용이 문장과 관계없음
+EDR-E17-004,C08,removed,JRN-TRUST,,Linux 저널 문서를 Windows PC에 적용함
+EDR-E02-002,C01,replaced,FP-DEF,SMSS-COPY,인용이 문장과 관계없음
+EDR-E20-002,C01,replaced,FP-DEF,PY-REDIRECT,인용이 문장과 관계없음
+EDR-E33-005,C06,added,,W4688-VERSION,인용이 일부만 뒷받침함
+WAF-W12-001,C02,replaced,CS-AUTHZREQ,AWS-ACTION,인용이 문장과 관계없음
+WAF-W05-003,C03,replaced,URI-UNRES,WAF-W05-001-E,인용이 문장과 관계없음
+XDM-X05-001,C06,replaced,N53-SI2,N53-BOUND,인용이 문장과 관계없음
+WAF-W20-002,C04,added,,N53-BOUND,인용이 일부만 뒷받침함
+WAF-W35-002,C06,added,,AWS-OVERSIZE,인용이 일부만 뒷받침함
+XDM-X08-001,C06,replaced,HASH-COLLISION,GL-HASH,인용이 일부만 뒷받침함
+XPL-EX10-001,C05,replaced,HASH-COLLISION,GL-HASH,인용이 일부만 뒷받침함
+EDR-E27-002,C06,replaced,N53-SHARED,N53-IA5,인용이 일부만 뒷받침함
+EDR-E14-004,C06,replaced,N53-SHARED,ATT-VALID,인용이 일부만 뒷받침함
+EDR-E35-002,C02,added,,ATT-AVEXCL,인용이 일부만 뒷받침함
+REL-R02-002,C06,replaced,ATT-SVCEXEC,ATT-VALID,인용이 일부만 뒷받침함
+EDR-E18-001,C05,added,,CMD-QUOTE,인용이 일부만 뒷받침함
+EDR-E38-001,C06,added,,S1-STORYID,인용이 일부만 뒷받침함
+COM-C10-002,C01,replaced,ATT-SCHTASK,ATT-TECHNIQUE,인용이 일부만 뒷받침함
+COM-C20-001,C02,replaced,ATT-VALID,CSF-ASSETPRI,인용이 일부만 뒷받침함
+XPL-EX10-001,C03,removed,ATT-VALID,,시나리오만으로 정해지는 문장
+EDR-E27-001,C04,removed,ATT-ACCTMOD,,시나리오만으로 정해지는 문장
+EDR-E22-004,C02,removed,W32-INDEP,,시나리오만으로 정해지는 문장
+EDR-E38-004,C07,removed,ATT-DGA,,시나리오만으로 정해지는 문장
+COM-C16-004,C06,removed,N53-CM3,,시나리오만으로 정해지는 문장
+EDR-E39-003,C01,removed,HX-SNAPSHOT,,시나리오만으로 정해지는 문장
+EDR-E39-003,C02,removed,HX-SNAPSHOT,,시나리오만으로 정해지는 문장
