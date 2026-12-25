@@ -3,6 +3,8 @@ AD-BACKUPOPS,MS-ADPRIV,official repository,Backup Operators,https://learn.micros
 AD-DOMAINADMINS,MS-ADPRIV,official repository,Domain Admins,https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/security-best-practices/appendix-b--privileged-accounts-and-groups-in-active-directory
 AD-TRANSITIVE,MS-ADTRUST,official repository,Transitive trusts,https://learn.microsoft.com/en-us/entra/identity/domain-services/concepts-forest-trust
 AD-TRUSTDIR,MS-ADTRUST,official repository,Trust types,https://learn.microsoft.com/en-us/entra/identity/domain-services/concepts-forest-trust
+ADS-FATLOST,MS-W2KFS,page reader,Caution,https://technet.microsoft.com/en-us/library/cc961812.aspx
+ADS-MAILLOST,MS-ONT-ADS,page reader,본문,https://devblogs.microsoft.com/oldnewthing/20110527-00/?p=10553
 AIA-ISSUERS,RFC5280,RFC text,4.2.2.1,https://www.rfc-editor.org/rfc/rfc5280.html#section-4.2.2.1
 AMCACHE-PRESENCE,MS-IRGUIDE,page reader,"AmCache Guide, Common Pitfalls 항목(쪽 번호 표시 없음)",https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/microsoft-brand/documents/IR-Guidebook-Final.pdf
 APACHE-FINAL,APACHE-LOG-CONFIG,official repository,"Custom Log Formats, %s",https://httpd.apache.org/docs/2.4/mod/mod_log_config.html
@@ -437,6 +439,7 @@ HASH-ONEWAY,NIST-HASH,page reader,FIPS 186-5,https://csrc.nist.gov/glossary/term
 HTML-BROADCAST,WHATWG-HTML,official repository,9.5 Broadcasting to other browsing contexts,https://html.spec.whatwg.org/multipage/web-messaging.html#broadcasting-to-other-browsing-contexts
 HTML-CLASS,WHATWG-HTML,official repository,"3.2.6 Global attributes, class",https://html.spec.whatwg.org/multipage/dom.html#classes
 HTML-DATABLOCK,WHATWG-HTML,official repository,4.12.1 The script element,https://html.spec.whatwg.org/multipage/scripting.html#attr-script-type
+HTML-DNSPRE,WHATWG-HTML,official repository,"4.6.7 Link types, dns-prefetch",https://html.spec.whatwg.org/multipage/links.html#link-type-dns-prefetch
 HTML-DOM,WHATWG-HTML,official repository,1.10,https://html.spec.whatwg.org/
 HTML-ELEMENTS,WHATWG-HTML,official repository,1.10,https://html.spec.whatwg.org/
 HTML-INNERSCRIPT,WHATWG-HTML,official repository,4.12.1 The script element,https://html.spec.whatwg.org/multipage/scripting.html#the-script-element
