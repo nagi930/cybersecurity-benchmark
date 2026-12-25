@@ -240,3 +240,13 @@ AI authored. `docs/expert-review.csv` lists 34 questions on 33 items for a perso
 - High priority (8): Korean notification law (3), macOS TCC (2), ending winlogon.exe, SentinelOne Rollback, and revoking a signing certificate without proof of theft.
 - Two claims cited evidence that did not match the sentence. COM-C12-001 C05 now cites the CVSS metric groups and EDR-E33-002 C06 the Prefetch file list. COM-C12-002 also cites FIRST, and four Prefetch claims cite the run count field.
 - These were found while reading only the claims with weaker sources, so other claims may have the same problem. 406 of 2,644 sourced claims rest only on general guidance (ICD 203 or NIST CSF 2.0); in 352 of them the conclusion itself comes from the scenario.
+
+## 2026-12-25 does the evidence support the sentence
+
+AI authored. Every claim with an outside source was read next to the statements of its evidence: 2,238 claims with specific sources and the 54 source-only claims that cite general guidance. The other 352 combine general guidance with scenario records and were only counted.
+
+- 57 claims in 50 items changed (`docs/evidence-audit.csv`): 28 replaced, 21 given an extra source, 8 with evidence removed. Seven of the eight now rest on the scenario alone.
+- Typical faults: a definition of "false positive" cited for "this process is normal", a WAF rule-exclusion document cited for EDR exceptions, a Linux journal page cited for a Windows PC, and a certificate-authentication sentence cited for TLS integrity.
+- 21 quotes were added and 4 unused ones removed, 899 in total. Seven evidence statements that were still in English were translated.
+- No answer or rubric text changed. The sentences were judged correct; the link to the source was wrong or thin.
+- Limit: the reviewer is the same AI that wrote the links and read the paraphrased statements, not each full source page. A person should sample the result.
