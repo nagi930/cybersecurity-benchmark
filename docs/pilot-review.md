@@ -425,3 +425,7 @@ AI authored. Turn basic EDR items E15 to E37 into applied tasks (12 items). Wind
 ## 2026-12-25 practical scenarios, batch 27
 
 AI authored. Turn basic WAF items W16 to W27 into applied tasks (10 items). Token, path and SQL code runs in CI; cookie behaviour rests on specifications.
+
+## 2026-12-25 practical scenarios, batch 28
+
+AI authored. Turn basic WAF items W29 to W38 and X03, X07 into applied tasks (10 items). XXE parsing, pickle and the CRS exclusion were run locally; AWS WAF and smuggling rest on documents.
