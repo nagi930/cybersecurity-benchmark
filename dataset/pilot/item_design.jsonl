@@ -113,7 +113,7 @@
 {"item_id":"EDR-E03-005","verdict":"confirmed"}
 {"item_id":"EDR-E04-001","verdict":"concept"}
 {"item_id":"EDR-E04-002","verdict":"insufficient"}
-{"item_id":"EDR-E04-003","verdict":"confirmed"}
+{"item_id": "EDR-E04-003", "verdict": "mixed"}
 {"item_id":"EDR-E13-001","verdict":"mixed"}
 {"item_id":"EDR-E13-002","verdict":"concept"}
 {"item_id":"EDR-E13-003","verdict":"mixed"}
@@ -176,10 +176,10 @@
 {"item_id":"EDR-E16-003","verdict":"mixed"}
 {"item_id":"EDR-E16-004","verdict":"refuted"}
 {"item_id":"EDR-E17-001","verdict":"concept"}
-{"item_id":"EDR-E17-002","verdict":"refuted"}
+{"item_id": "EDR-E17-002", "verdict": "mixed"}
 {"item_id":"EDR-E17-003","verdict":"mixed"}
 {"item_id":"EDR-E17-004","verdict":"mixed"}
-{"item_id":"EDR-E18-001","verdict":"confirmed"}
+{"item_id": "EDR-E18-001", "verdict": "refuted"}
 {"item_id":"EDR-E18-002","verdict":"concept"}
 {"item_id":"EDR-E18-003","verdict":"insufficient"}
 {"item_id":"EDR-E18-004","verdict":"mixed"}
@@ -217,8 +217,8 @@
 {"item_id":"EDR-E40-004","verdict":"mixed"}
 {"item_id":"EDR-E15-001","verdict":"concept"}
 {"item_id":"EDR-E15-002","verdict":"mixed"}
-{"item_id":"EDR-E15-003","verdict":"refuted"}
-{"item_id":"EDR-E15-004","verdict":"insufficient"}
+{"item_id": "EDR-E15-003", "verdict": "mixed"}
+{"item_id": "EDR-E15-004", "verdict": "refuted"}
 {"item_id":"EDR-E20-001","verdict":"concept"}
 {"item_id":"EDR-E20-002","verdict":"mixed"}
 {"item_id":"EDR-E20-003","verdict":"refuted"}

@@ -361,3 +361,9 @@ AI authored. The last ten short WAF items (W32 to W38) were rebuilt.
 
 - ModSecurity 2.9.7 confirmed that DetectionOnly answers normally while logging the match, and that a gzip body hides the test pattern. AWS WAF was not run; W35-002 follows its documentation.
 - Scores, sampling figures and the bounded inflate code are checked in CI.
+
+## 2026-12-25 practical scenarios, fifteenth batch
+
+AI authored. Eight short EDR items (E03 to E22) were rebuilt.
+
+- No Windows machine was available. The argument splitting in E18-001 and the rule in E04-003 were implemented and checked in CI; the remaining facts follow vendor documentation and record matching.
