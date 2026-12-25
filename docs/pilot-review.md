@@ -187,3 +187,11 @@ An AI pass over the last 33 pending records. All 356 quoted records are now chec
 - CVE-ID now cites the current CVE glossary. CWE-362 and CWE-532 now cite their own pages. The CWE362-WINDOW and LP-DEF quotes were shortened to the part that was seen.
 
 A quote match shows that the text exists. It does not show that the source supports the answer.
+
+## 2026-12-25 evidence trace sample
+
+AI authored. Five items (WAF-W19-003, EDR-E08-005, COM-C15-002, REL-R08-001, XDM-X01-001) now record how the question and each scored answer sentence follow from scenario lines and located sources. The records were written after the items.
+
+- Before this work 508 of 2,237 criteria cited a quoted source directly, and 210 of 514 items cited none. The other items still have that gap.
+- 23 quotes were added, 379 in total. BAM-LIMITS rests on personal analyst notes, not on Microsoft documentation.
+- EDR-E08-005: the trace exposed two weak sentences. The answer now says that BAM drops entries after 7 days and may miss console programs, and that SRUM exists on Windows Server 2019 and later.
