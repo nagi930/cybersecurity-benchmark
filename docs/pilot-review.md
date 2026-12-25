@@ -367,3 +367,7 @@ AI authored. The last ten short WAF items (W32 to W38) were rebuilt.
 AI authored. Eight short EDR items (E03 to E22) were rebuilt.
 
 - No Windows machine was available. The argument splitting in E18-001 and the rule in E04-003 were implemented and checked in CI; the remaining facts follow vendor documentation and record matching.
+
+## 2026-12-25 practical scenarios, sixteenth batch
+
+AI authored. The last seven short EDR items (E32 to E37) were rebuilt. They match records; nothing was executed on Windows.
