@@ -333,3 +333,10 @@ AI authored. Thirteen short common items (C09 to C15) were rebuilt.
 - Running the C09-004 conversion showed that the previous scenario was wrong: two of the six bytes form a valid UTF-8 character and survive. The new scenario uses the executed result.
 - The answer code in C09-004 and C11-003 and the detection rule in C14-002 run in CI.
 - Judge cases that use C11-003 and C15-002 were rewritten for the new criteria. The labels are AI authored and still need human review.
+
+## 2026-12-25 practical scenarios, eleventh batch
+
+AI authored. Thirteen short common items (C15 to C20) were rebuilt.
+
+- SQLite confirmed the wrong and corrected queries in C16-002 and C16-003; both run in CI. The sampling error and the chance of an empty sample in C19-002 are computed.
+- Eight judge cases that use C16-002 were rewritten for the new criteria. The labels still need human review.
