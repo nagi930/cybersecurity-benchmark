@@ -377,13 +377,13 @@
 {"item_id":"XDM-X10-001","verdict":"mixed"}
 {"item_id":"XDM-X10-002","verdict":"mixed"}
 {"item_id":"XDM-X10-003","verdict":"mixed"}
-{"item_id":"XPL-EX01-001","verdict":"concept"}
+{"item_id": "XPL-EX01-001", "verdict": "refuted"}
 {"item_id":"XPL-EX01-002","verdict":"refuted"}
 {"item_id":"XPL-EX01-003","verdict":"mixed"}
-{"item_id":"XPL-EX02-001","verdict":"concept"}
+{"item_id": "XPL-EX02-001", "verdict": "refuted"}
 {"item_id":"XPL-EX02-002","verdict":"mixed"}
 {"item_id":"XPL-EX02-003","verdict":"mixed"}
-{"item_id":"XPL-EX03-001","verdict":"concept"}
+{"item_id": "XPL-EX03-001", "verdict": "refuted"}
 {"item_id":"XPL-EX03-002","verdict":"mixed"}
 {"item_id":"XPL-EX03-003","verdict":"mixed"}
 {"item_id":"XPL-EX04-001","verdict":"concept"}
@@ -392,16 +392,16 @@
 {"item_id":"XPL-EX05-001","verdict":"confirmed"}
 {"item_id":"XPL-EX05-002","verdict":"mixed"}
 {"item_id":"XPL-EX05-003","verdict":"insufficient"}
-{"item_id":"XPL-EX06-001","verdict":"concept"}
+{"item_id": "XPL-EX06-001", "verdict": "mixed"}
 {"item_id":"XPL-EX06-002","verdict":"refuted"}
 {"item_id":"XPL-EX06-003","verdict":"mixed"}
 {"item_id":"XPL-EX07-001","verdict":"mixed"}
-{"item_id":"XPL-EX07-002","verdict":"concept"}
+{"item_id": "XPL-EX07-002", "verdict": "refuted"}
 {"item_id":"XPL-EX07-003","verdict":"insufficient"}
 {"item_id":"XPL-EX08-001","verdict":"mixed"}
 {"item_id":"XPL-EX08-002","verdict":"mixed"}
 {"item_id":"XPL-EX08-003","verdict":"mixed"}
-{"item_id":"XPL-EX09-001","verdict":"concept"}
+{"item_id": "XPL-EX09-001", "verdict": "refuted"}
 {"item_id":"XPL-EX09-002","verdict":"mixed"}
 {"item_id":"XPL-EX09-003","verdict":"mixed"}
 {"item_id":"XPL-EX10-001","verdict":"mixed"}
@@ -423,7 +423,7 @@
 {"item_id":"REL-R07-002","verdict":"mixed"}
 {"item_id":"REL-R08-001","verdict":"confirmed"}
 {"item_id":"REL-R08-002","verdict":"mixed"}
-{"item_id":"REL-R09-001","verdict":"concept"}
+{"item_id": "REL-R09-001", "verdict": "insufficient"}
 {"item_id":"REL-R09-002","verdict":"mixed"}
 {"item_id":"REL-R10-001","verdict":"confirmed"}
 {"item_id":"REL-R10-003","verdict":"confirmed"}

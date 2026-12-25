@@ -429,3 +429,7 @@ AI authored. Turn basic WAF items W16 to W27 into applied tasks (10 items). Toke
 ## 2026-12-25 practical scenarios, batch 28
 
 AI authored. Turn basic WAF items W29 to W38 and X03, X07 into applied tasks (10 items). XXE parsing, pickle and the CRS exclusion were run locally; AWS WAF and smuggling rest on documents.
+
+## 2026-12-25 practical scenarios, batch 29
+
+AI authored. Turn basic reliability, Linux and macOS items into applied tasks (10 items). Linux behaviour was run locally; macOS rests on vendor documents. All 120 EL1 and EL2 items are now applied tasks.
