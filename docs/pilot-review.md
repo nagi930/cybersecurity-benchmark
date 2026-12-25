@@ -175,3 +175,15 @@ AI authored. 87 draft questions and 41 judge cases. Every one of the 514 target 
 - J (judge) 24 competencies, 41 cases built on existing items. Labels are provisional.
 - 28 new quotes: Linux, sudo, systemd, cron and audit quotes match the manual pages from distribution packages, whose version can differ from the linked page. Apple and GTFOBins quotes come from a page reader. GK-QUARANTINE was seen only in a search excerpt and stays pending. Totals are 323 confirmed and 33 pending out of 356.
 - Reviewers should check the behaviour of macOS items first. No item was reproduced on a real host.
+
+## 2026-12-25 third source check
+
+An AI pass over the last 33 pending records. All 356 quoted records are now checked.
+
+- Three match official repositories: CVE-ID, WIN-EVENT41 and GK-QUARANTINE (ATT&CK STIX). The other 30 come from a page reader, sometimes from a stored copy, which is weaker than a text match.
+- The SentinelOne handbook could not be opened. S1-KILL, S1-REMEDIATE and S1-ROLLBACK now cite the help center of a reseller (Guardz). It is not a SentinelOne document, so a reviewer with console access should confirm EDR-E38-003.
+- HX-PRSEXC now cites the alert filter page, because the old support article did not load.
+- KR-PIPA40 now cites the decree itself (Presidential Decree 36804, in force 2026-11-10) instead of a magazine column. The answer of WAF-W40-003 still agrees with it. Legal review is still needed.
+- CVE-ID now cites the current CVE glossary. CWE-362 and CWE-532 now cite their own pages. The CWE362-WINDOW and LP-DEF quotes were shortened to the part that was seen.
+
+A quote match shows that the text exists. It does not show that the source supports the answer.
