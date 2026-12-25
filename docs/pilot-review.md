@@ -371,3 +371,7 @@ AI authored. Eight short EDR items (E03 to E22) were rebuilt.
 ## 2026-12-25 practical scenarios, sixteenth batch
 
 AI authored. The last seven short EDR items (E32 to E37) were rebuilt. They match records; nothing was executed on Windows.
+
+## 2026-12-25 practical scenarios, seventeenth batch
+
+AI authored. Nine short reliability items (R01 to R06) were rebuilt. R03-001 and R03-002 remain a contrast pair with the same login events. Nothing was executed in a lab.
