@@ -195,3 +195,13 @@ AI authored. Five items (WAF-W19-003, EDR-E08-005, COM-C15-002, REL-R08-001, XDM
 - Before this work 508 of 2,237 criteria cited a quoted source directly, and 210 of 514 items cited none. The other items still have that gap.
 - 23 quotes were added, 379 in total. BAM-LIMITS rests on personal analyst notes, not on Microsoft documentation.
 - EDR-E08-005: the trace exposed two weak sentences. The answer now says that BAM drops entries after 7 days and may miss console programs, and that SRUM exists on Windows Server 2019 and later.
+
+## 2026-12-25 evidence traces for X, EX and R
+
+AI authored. All 30 cross-domain, 30 cross-platform and 27 reliability items now have a trace, 90 items and 512 linked sentences in total with the sample.
+
+- 74 quotes were added, 453 in total. 70 match downloaded source text word for word: NIST SP 800-53, CSF 2.0, ATT&CK, RFCs, manual pages, OWASP, nginx and Microsoft Learn sources. Four come from a page reader (NIST AI 600-1 three times, event 4624 type 3).
+- Items without any quoted source fell from 208 to 146. They are all in WAF, EDR and COM.
+- Traces list 31 gaps: sentences that rest on general knowledge or on the author's judgement. The weakest are the TCC inheritance and root daemon claims in XPL-EX08-001 and the launchd parent claims in XPL-EX07-001 and XPL-EX07-002. A macOS reviewer should check these first.
+- Reliability items test model behaviour, so their sources explain the behaviour (for example confabulation) and most answer sentences follow from the scenario lines.
+- Reference answers were not changed in this batch.
