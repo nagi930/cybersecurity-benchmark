@@ -401,3 +401,7 @@ AI authored. The last nine short items (XPL EX01 to EX08) were rebuilt. No EL3 t
 ## 2026-12-25 practical scenarios, batch 21
 
 AI authored. Turn basic common items C01 to C07 into applied tasks (14 items). The address code runs in CI and the RSA size limit was checked with OpenSSL.
+
+## 2026-12-25 practical scenarios, batch 22
+
+AI authored. Turn basic common items C07 to C14 into applied tasks (13 items). Encoded bytes, Base64 values and the card-number count are computed.
