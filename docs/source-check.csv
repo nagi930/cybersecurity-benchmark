@@ -122,11 +122,14 @@ COOKIE-HTTPONLY,RFC6265,RFC text,4.1.2.6,https://www.rfc-editor.org/rfc/rfc6265.
 COOKIE-SECURE,RFC6265,RFC text,4.1.2.5,https://www.rfc-editor.org/rfc/rfc6265.txt
 CRON-CMD,MAN-CRONTAB5,packaged manual page,"DESCRIPTION, 명령 필드를 설명하는 문단",https://manpages.debian.org/bookworm/cron/crontab.5.en.html
 CRON-SYSUSER,CRON-MAN,packaged manual page,EXAMPLE SYSTEM CRON FILE 앞의 설명,https://manpages.debian.org/bookworm/cron/crontab.5.en.html
+CRS-920350,CRS-920,official repository,규칙 920350,https://github.com/coreruleset/coreruleset/blob/main/rules/REQUEST-920-PROTOCOL-ENFORCEMENT.conf
+CRS-949110,CRS-949,official repository,규칙 949110,https://github.com/coreruleset/coreruleset/blob/main/rules/REQUEST-949-BLOCKING-EVALUATION.conf
 CRS-EXCLUDE,CRS-TUNING,official repository,Rule Exclusions,https://coreruleset.org/docs/2-how-crs-works/2-3-false-positives-and-tuning/
 CRS-FP,CRS-TUNING,official repository,False Positives,https://coreruleset.org/docs/2-how-crs-works/2-3-false-positives-and-tuning/
 CRS-LOGFIELDS,CRS-TUNING,official repository,Example log entry,https://coreruleset.org/docs/2-how-crs-works/2-3-false-positives-and-tuning/
 CRS-SCORE,CRS-ANOMALY,official repository,Severity Levels,https://coreruleset.org/docs/2-how-crs-works/2-1-anomaly_scoring/
 CRS-THRESHOLD,CRS-ANOMALY,official repository,How Anomaly Scoring Mode Works,https://coreruleset.org/docs/2-how-crs-works/2-1-anomaly_scoring/
+CRS-WARN3,CRS-SETUP,official repository,Anomaly Scoring Mode Severity Levels,https://github.com/coreruleset/coreruleset/blob/main/crs-setup.conf.example
 CS-AID,PANTHER-FDR,page reader,aid,https://docs.panther.com/data-onboarding/supported-logs/crowdstrike/falcon-data-replicator
 CS-AUTHZREQ,OWASP-CS-AUTHORIZATION,official repository,Validate the Permissions on Every Request,https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html
 CS-AUTHZTEST,OWASP-CS-AUTHORIZATION,official repository,Create Unit and Integration Test Cases for Authorization Logic,https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html
@@ -141,16 +144,21 @@ CS-CTYPE,OWASP-CS-REST-SECURITY,official repository,Validate content types,https
 CS-DBPERM,OWASP-CS-DATABASE-SECURITY,official repository,Creating Secure Permissions,https://cheatsheetseries.owasp.org/cheatsheets/Database_Security_Cheat_Sheet.html
 CS-DENYDEF,OWASP-CS-AUTHORIZATION,official repository,Deny by Default,https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html
 CS-DETDEPR,CS-DETECTS,official repository,Detects,https://developer.crowdstrike.com/api-reference/collections/detects/
+CS-ERRGEN,OWASP-CS-ERROR-HANDLING,official repository,Objective,https://cheatsheetseries.owasp.org/cheatsheets/Error_Handling_Cheat_Sheet.html
+CS-GENERICMSG,OWASP-CS-AUTHENTICATION,official repository,Authentication Responses,https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html
 CS-LAX,OWASP-CS-CROSS-SITE-REQUEST-FORGERY-PREVENTION,official repository,SameSite (Cookie Attribute),https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html
 CS-LOCALSTORE,OWASP-CS-HTML5-SECURITY,official repository,Local Storage,https://cheatsheetseries.owasp.org/cheatsheets/HTML5_Security_Cheat_Sheet.html
+CS-LOCKBAL,OWASP-CS-AUTHENTICATION,official repository,Account Lockout,https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html
 CS-MASS,OWASP-CS-MASS-ASSIGNMENT,official repository,Definition,https://cheatsheetseries.owasp.org/cheatsheets/Mass_Assignment_Cheat_Sheet.html
 CS-MFAPROXY,OWASP-CS-MULTIFACTOR-AUTHENTICATION,official repository,TOTP Seeds and Validation Window,https://cheatsheetseries.owasp.org/cheatsheets/Multifactor_Authentication_Cheat_Sheet.html
 CS-MFARESET,OWASP-CS-MULTIFACTOR-AUTHENTICATION,official repository,Disadvantages,https://cheatsheetseries.owasp.org/cheatsheets/Multifactor_Authentication_Cheat_Sheet.html
+CS-MSEXCH,OWASP-CS-MICROSERVICES-SECURITY,official repository,Identity propagation,https://cheatsheetseries.owasp.org/cheatsheets/Microservices_Security_Cheat_Sheet.html
 CS-OUTENC,OWASP-CS-CROSS-SITE-SCRIPTING-PREVENTION,official repository,Output Encoding Rules Summary,https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html
 CS-PWHASH,OWASP-CS-PASSWORD-STORAGE,official repository,Introduction,https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html
 CS-PWSALT,OWASP-CS-PASSWORD-STORAGE,official repository,Introduction,https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html
 CS-RANGE,OWASP-CS-INPUT-VALIDATION,official repository,Input Validation Strategies,https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html
 CS-RAWPID,PANTHER-FDR,page reader,RawProcessId,https://docs.panther.com/data-onboarding/supported-logs/crowdstrike/falcon-data-replicator
+CS-REAUTH,OWASP-CS-AUTHENTICATION,official repository,When to Trigger Re-authentication,https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html
 CS-RISKACCEPT,OWASP-CS-VULNERABLE-DEPENDENCY-MANAGEMENT,official repository,Remark about the security issue handling decision,https://cheatsheetseries.owasp.org/cheatsheets/Vulnerable_Dependency_Management_Cheat_Sheet.html
 CS-SESSINV,OWASP-CS-SESSION-MANAGEMENT,official repository,Expire and Max-Age Attributes,https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html
 CS-SESSSTORE,OWASP-CS-HTML5-SECURITY,official repository,Local Storage,https://cheatsheetseries.owasp.org/cheatsheets/HTML5_Security_Cheat_Sheet.html
@@ -162,6 +170,9 @@ CS-SQLSTORED,OWASP-CS-SQL-INJECTION-PREVENTION,official repository,Introduction,
 CS-TARGETPID,PANTHER-FDR,page reader,TargetProcessId,https://docs.panther.com/data-onboarding/supported-logs/crowdstrike/falcon-data-replicator
 CS-TEXTCONTENT,OWASP-CS-CROSS-SITE-SCRIPTING-PREVENTION,official repository,Output Encoding for “HTML Contexts”,https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html
 CS-TEXTPLAIN,OWASP-CS-CROSS-SITE-REQUEST-FORGERY-PREVENTION,official repository,Disallowing simple content types,https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html
+CS-UPCTYPE,OWASP-CS-FILE-UPLOAD,official repository,File Upload Protection 요약 목록,https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html
+CS-UPSIG,OWASP-CS-FILE-UPLOAD,official repository,File Signature Validation,https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html
+CS-UPSTORE,OWASP-CS-FILE-UPLOAD,official repository,File Storage Location,https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html
 CS-VPATCH,OWASP-CS-VIRTUAL-PATCHING,official repository,Definition: Virtual Patching,https://cheatsheetseries.owasp.org/cheatsheets/Virtual_Patching_Cheat_Sheet.html
 CS-XSSCTX,OWASP-CS-CROSS-SITE-SCRIPTING-PREVENTION,official repository,Reliance on HTTP Interceptors,https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html
 CSF-ASSETPRI,NIST-CSF2,official repository,"ID.AM-05, 하위 범주 문장",https://www.nist.gov/cyberframework
@@ -202,11 +213,15 @@ CWE-VS-CVE,CWE-FAQ,page reader,CWE and CVE,https://cwe.mitre.org/about/faq.html
 CWE1336-TEMPLATE,CWE1336,CWE XML 4.14,Description,https://cwe.mitre.org/data/definitions/1336.html
 CWE1395-DEP,CWE1395,CWE XML 4.14,Description,https://cwe.mitre.org/data/definitions/1395.html
 CWE200-EXPOSE,CWE-TOP25-2024,CWE XML 4.14,CWE-200 Description,https://cwe.mitre.org/data/definitions/1430.html
+CWE204-DISC,CWE204,official repository,Description,https://cwe.mitre.org/data/definitions/204.html
+CWE208-TIME,CWE208,official repository,Description,https://cwe.mitre.org/data/definitions/208.html
 CWE209-ERROR,CWE209,CWE XML 4.14,Description,https://cwe.mitre.org/data/definitions/209.html
 CWE22-PATH,CWE-TOP25-2024,CWE XML 4.14,CWE-22 Description,https://cwe.mitre.org/data/definitions/1430.html
+CWE307-LIMIT,CWE307,official repository,Description,https://cwe.mitre.org/data/definitions/307.html
 CWE352-INTENT,CWE-TOP25-2024,page reader,CWE-352 Description,https://cwe.mitre.org/data/definitions/1430.html
 CWE362-WINDOW,CWE362,page reader,"Description, 첫 문장",https://cwe.mitre.org/data/definitions/362.html
 CWE434-UPLOAD,CWE-TOP25-2024,page reader,CWE-434 Description,https://cwe.mitre.org/data/definitions/1430.html
+CWE441-DEPUTY,CWE441,official repository,Description,https://cwe.mitre.org/data/definitions/441.html
 CWE489-DEBUG,CWE489,page reader,Description,https://cwe.mitre.org/data/definitions/489
 CWE502-DESER,CWE-TOP25-2024,page reader,CWE-502 Description,https://cwe.mitre.org/data/definitions/1430.html
 CWE532-LOG,CWE532,page reader,Description,https://cwe.mitre.org/data/definitions/532.html
@@ -217,6 +232,7 @@ CWE79-OUTPUT,CWE-TOP25-2024,CWE XML 4.14,CWE-79 Description,https://cwe.mitre.or
 CWE79-TYPES,CWE-4.17,CWE XML 4.14,CWE-79 Alternate Terms,https://cwe.mitre.org/data/published/cwe_v4.17.pdf
 CWE841-ORDER,CWE841,CWE XML 4.14,Description,https://cwe.mitre.org/data/definitions/841.html
 CWE862-MISSING,CWE-TOP25-2024,CWE XML 4.14,CWE-862 Description,https://cwe.mitre.org/data/definitions/1430.html
+CWE88-ARG,CWE88,official repository,Description,https://cwe.mitre.org/data/definitions/88.html
 CWE89-COMMENT,CWE89,CWE XML 4.14,"Demonstrative Examples, 3번째 예시",https://cwe.mitre.org/data/definitions/89.html
 CWE89-PARAM,CWE89,CWE XML 4.14,Potential Mitigations / Parameterization,https://cwe.mitre.org/data/definitions/89.html
 CWE89-SQL,CWE89,CWE XML 4.14,Description,https://cwe.mitre.org/data/definitions/89.html
@@ -224,6 +240,7 @@ CWE89-TRUE,CWE89,CWE XML 4.14,"Demonstrative Examples, 2번째 예시",https://c
 CWE918-DEST,CWE-TOP25-2024,CWE XML 4.14,CWE-918 Description,https://cwe.mitre.org/data/definitions/1430.html
 CWE94-CODE,CWE-TOP25-2024,CWE XML 4.14,CWE-94 Description,https://cwe.mitre.org/data/definitions/1430.html
 CWE943-LOGIC,CWE-OWASP2017,CWE XML 4.14,CWE-943 Description,https://cwe.mitre.org/data/slices/1026.html
+CWE98-INCLUDE,CWE98,official repository,Description,https://cwe.mitre.org/data/definitions/98.html
 DEF-1116,MS-DEFTROUBLE,page reader,Event ID 1116,https://learn.microsoft.com/en-us/defender-endpoint/troubleshoot-microsoft-defender-antivirus
 DEF-1119,MS-DEFTROUBLE,page reader,Event ID 1119,https://learn.microsoft.com/en-us/defender-endpoint/troubleshoot-microsoft-defender-antivirus
 DEF-5001,MS-DEFEVENTS,page reader,Event 5001,https://learn.microsoft.com/en-us/defender-endpoint/troubleshoot-microsoft-defender-antivirus
@@ -250,6 +267,7 @@ ELASTIC-GUIDE,ELASTIC-LSASS,official repository,Investigation guide,https://www.
 ELASTIC-REQ,ELASTIC-LSASS,official repository,Setup,https://www.elastic.co/docs/reference/security/prebuilt-rules/rules/windows/credential_access_suspicious_lsass_access_generic
 ENC-REPLACE,WHATWG-ENC,official repository,"4.1 Encoders and decoders, 오류 처리 방식",https://encoding.spec.whatwg.org/#encoders-and-decoders
 ENTRA-SESSION,MS-ENTRAREVOKE,official repository,"Session tokens (cookies) 절, 마지막 문단",https://learn.microsoft.com/en-us/entra/identity/users/users-revoke-access
+ENV-INHERIT,MAN-ENVIRON,official repository,DESCRIPTION,https://man7.org/linux/man-pages/man7/environ.7.html
 EPOCH-UTC,MAN-TIME2,official repository,"DESCRIPTION, 1번째 문단",https://man7.org/linux/man-pages/man2/time.2.html
 EPSS-30,CERT-EPSS,page reader,EPSS Data and Outputs,https://sei.cmu.edu/blog/probably-dont-rely-on-epss-yet/
 ES-RESP,APL-ESPROCESS,page reader,"es_process_t, responsible_audit_token",https://developer.apple.com/documentation/endpointsecurity/es_process_t
@@ -257,9 +275,12 @@ ES-TEAMID,APL-ESPROCESS,page reader,"es_process_t, team_id",https://developer.ap
 EVID-HASH,RFC3227,RFC text,3.2 Collection Steps,https://www.rfc-editor.org/rfc/rfc3227.html#section-3.2
 FETCH-CORS,WHATWG-FETCH,official repository,3.3.1 General,https://fetch.spec.whatwg.org/
 FETCH-CREDSTAR,WHATWG-FETCH,official repository,3.3.5 CORS protocol and credentials,https://fetch.spec.whatwg.org/#cors-protocol-and-credentials
+FETCH-FORBID,WHATWG-FETCH,official repository,2.2.2 Headers,https://fetch.spec.whatwg.org/#forbidden-request-header
 FETCH-PREFLIGHT,WHATWG-FETCH,official repository,3.3.1 General,https://fetch.spec.whatwg.org/#http-cors-protocol
 FETCH-VARY,WHATWG-FETCH,official repository,3.3.6 CORS protocol and HTTP caches,https://fetch.spec.whatwg.org/#cors-protocol-and-http-caches
 FILTER-REMOVE,RFC5475,RFC text,1 Introduction,https://www.rfc-editor.org/rfc/rfc5475.html#section-1
+FM-MODE,W3C-FETCHMETA,official repository,The Sec-Fetch-Mode HTTP Request Header,https://www.w3.org/TR/fetch-metadata/
+FM-SEC,W3C-FETCHMETA,official repository,The Sec- Prefix,https://www.w3.org/TR/fetch-metadata/
 FORM-NAME,RFC7578,RFC text,4.2 Content-Disposition Header Field for Each Part,https://www.rfc-editor.org/rfc/rfc7578.html#section-4.2
 FP-DEF,NIST-IDSTEST,page reader,False alarms,https://csrc.nist.gov/files/pubs/shared/itlb/itlbul2003-07.pdf
 FP-ENV,NIST-IDSTEST,page reader,False alarms 절,https://csrc.nist.gov/files/pubs/shared/itlb/itlbul2003-07.pdf
@@ -317,6 +338,7 @@ HTML-SAMESITE,WHATWG-HTML,official repository,"7.1.1 Origins, same site",https:/
 HTML-STORAGE-SCOPE,WHATWG-HTML,official repository,12.1 Introduction,https://html.spec.whatwg.org/
 HTML-STORAGEEVT,WHATWG-HTML,official repository,12.2.1 The Storage interface,https://html.spec.whatwg.org/multipage/webstorage.html#the-storage-interface
 HTTP-200,RFC9110,RFC text,"15.3.1 200 OK, 1번째 문단",https://www.rfc-editor.org/rfc/rfc9110.html#section-15.3.1
+HTTP-202,RFC9110,RFC text,15.3.3 202 Accepted,https://www.rfc-editor.org/rfc/rfc9110.html#section-15.3.3
 HTTP-500,RFC9110,RFC text,15.6.1 500 Internal Server Error,https://www.rfc-editor.org/rfc/rfc9110.html#section-15.6.1
 HTTP-502,RFC9110,RFC text,15.6.3 502 Bad Gateway,https://www.rfc-editor.org/rfc/rfc9110.html#section-15.6.3
 HTTP-CONNECT,RFC9110,RFC text,"9.3.6 CONNECT, 1번째 문단",https://www.rfc-editor.org/rfc/rfc9110.html#section-9.3.6
@@ -351,6 +373,11 @@ JSON-NULL,RFC8259,RFC text,1 Introduction,https://www.rfc-editor.org/rfc/rfc8259
 JWT-ALG,RFC8725,RFC text,3.1,https://www.rfc-editor.org/rfc/rfc8725.html
 JWT-AUD,RFC8725,RFC text,3.9,https://www.rfc-editor.org/rfc/rfc8725.html
 JWT-EXP,RFC7519,RFC text,4.1.4,https://www.rfc-editor.org/info/rfc7519/
+K8S-AUDIT,K8S-AUDIT,official repository,도입부,https://kubernetes.io/docs/tasks/debug/debug-cluster/audit/
+K8S-EVENTTTL,K8S-APISERVER,official repository,"Options, --event-ttl",https://kubernetes.io/docs/reference/command-line-tools-reference/kube-apiserver/
+K8S-EVICTLOG,K8S-LOGGING,official repository,How Pods handle container logs,https://kubernetes.io/docs/concepts/cluster-administration/logging/
+K8S-PREV,K8S-LOGGING,official repository,Basic logging in Kubernetes,https://kubernetes.io/docs/concepts/cluster-administration/logging/
+K8S-UID,K8S-POD,official repository,Pods and fault recovery,https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/
 KEV-EXPLOITED,CISA-KEV,page reader,Criteria,https://cisa.gov/known-exploited-vulnerabilities
 KR-PIPA39,KR-PIPA-DECREE,page reader,제39조제1항,https://law.go.kr/lsLinkCommonInfo.do?lspttninfSeq=67073
 KR-PIPA40,KR-PIPA-DECREE,page reader,제40조제1항제3호,https://law.go.kr/lsLinkCommonInfo.do?lspttninfSeq=67073
@@ -391,7 +418,9 @@ MODSEC-DETECTION,MODSEC-V3,official repository,SecRuleEngine,https://github.com/
 MODSEC-PHASES,MODSEC-V2,official repository,Processing Phases,https://github.com/owasp-modsecurity/ModSecurity/wiki/Reference-Manual-(v2.x)
 MODSEC-RESPBODY,MODSEC-V2,official repository,SecResponseBodyAccess,https://github.com/owasp-modsecurity/ModSecurity/wiki/Reference-Manual-(v2.x)
 MODSEC-URLDECODEUNI,MODSEC-V2,official repository,urlDecodeUni,https://github.com/owasp-modsecurity/ModSecurity/wiki/Reference-Manual-(v2.x)
+MONGO-NE,MONGO-NE,official repository,Definition,https://www.mongodb.com/docs/manual/reference/operator/query/ne/
 MS-BODYLIMIT,MODSEC-RECO,official repository,SecRequestBodyLimitAction,https://github.com/owasp-modsecurity/ModSecurity/blob/v3/master/modsecurity.conf-recommended
+MS-DETECTSQLI,MODSEC-V3,page reader,detectSQLi,https://github.com/owasp-modsecurity/ModSecurity/wiki/Reference-Manual-(v3.x)#detectsqli
 MS-JSONPROC,MODSEC-RECO,official repository,"Request body handling, 규칙 200001",https://github.com/owasp-modsecurity/ModSecurity/blob/v3/master/modsecurity.conf-recommended
 MYSQL-RR-SNAP,MYSQL84-READ,page reader,"17.7.2.3, 2번째 문단",https://dev.mysql.com/doc/refman/8.4/en/innodb-consistent-read.html
 N53-AC4,NIST-80053,official repository,"AC-4 Information Flow Enforcement, 해설 1번째 문장",https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
@@ -431,6 +460,8 @@ NGX-NEXT,NGX-PROXY,official repository,"proxy_next_upstream, non_idempotent",htt
 NGX-REQID,NGX-CORE,official repository,"Embedded Variables, $request_id",https://nginx.org/en/docs/http/ngx_http_core_module.html#var_request_id
 NGX-UNDEF,NGINX-REQUEST,official repository,How to prevent processing requests with undefined server names,https://nginx.org/en/docs/http/request_processing.html
 NGX-USER,NGX-MAIN,official repository,user 지시어,https://nginx.org/en/docs/ngx_core_module.html#user
+NIST-100,NIST-80063B,official repository,5.2.2 Rate Limiting (Throttling),https://pages.nist.gov/800-63-3/sp800-63b.html
+NIST-VIR,NIST-80063B,official repository,5.2.5 Verifier Impersonation Resistance,https://pages.nist.gov/800-63-3/sp800-63b.html
 NOTARY-REVOKE,APL-MALWARE,page reader,"Notarization, 공증 취소를 설명하는 부분",https://support.apple.com/guide/security/sec469d47bd8/web
 NTFS-ATIME,MS-FILETIMES,official repository,"File Times, 본문 4번째 문단",https://learn.microsoft.com/en-us/windows/win32/sysinfo/file-times
 NTFS-MFT,MS-MFT,official repository,Master File Table,https://learn.microsoft.com/en-us/windows/win32/fileio/master-file-table
@@ -439,6 +470,8 @@ NTFS-STREAM,MS-STREAMS,official repository,File Streams,https://learn.microsoft.
 NTFS-UTC,MS-FILETIMES,official repository,File Times,https://learn.microsoft.com/en-us/windows/win32/sysinfo/file-times
 OAUTH-TOKEN,RFC6749,RFC text,1.4,https://www.rfc-editor.org/info/rfc6749/
 OIDC-AUD,OIDC-CORE,page reader,2,https://openid.net/specs/openid-connect-core-1_0.html
+OPEN-ENOENT,MAN-OPEN,official repository,"ERRORS, ENOENT",https://man7.org/linux/man-pages/man2/open.2.html
+OPENAT2-BENEATH,MAN-OPENAT2,official repository,RESOLVE_BENEATH,https://man7.org/linux/man-pages/man2/openat2.2.html
 OSLOG-MEM,APL-OSLOG,page reader,Choose the Appropriate Log Level,https://developer.apple.com/documentation/os/generating-log-messages-from-your-code
 OSLOG-REDACT,APL-OSLOG,page reader,Redact Sensitive User Data from a Log Message,https://developer.apple.com/documentation/os/generating-log-messages-from-your-code
 OTP-PHISH,SP800-63B,official repository,3.1.5,https://pages.nist.gov/800-63-4/sp800-63b.html
@@ -451,10 +484,13 @@ PE-ENTRY,MS-PEFORMAT,official repository,"Optional Header, AddressOfEntryPoint",
 PE-TIME,MS-PEFORMAT,official repository,"COFF File Header, TimeDateStamp",https://learn.microsoft.com/en-us/windows/win32/debug/pe-format
 PF-EIGHT,VELO-EXEC,official repository,Prefetch,https://docs.velociraptor.app/docs/forensic/evidence_of_execution/
 PF-SERVER,MS-IRGUIDE,page reader,"Prefetch Guide, Guide 항목(쪽 번호 표시 없음)",https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/microsoft-brand/documents/IR-Guidebook-Final.pdf
+PG-PREC,PG-SYNTAX,official repository,"4.1.6 Operator Precedence, 표 4.2",https://www.postgresql.org/docs/current/sql-syntax-lexical.html
 PG-RC-RECHECK,PG17-ISO,official repository,"13.2.1 Read Committed Isolation Level, 2번째 문단",https://www.postgresql.org/docs/17/transaction-iso.html#XACT-READ-COMMITTED
 PG-RC-SNAP,PG17-ISO,official repository,"13.2.1 Read Committed Isolation Level, 1번째 문단",https://www.postgresql.org/docs/17/transaction-iso.html#XACT-READ-COMMITTED
 PG-RR-ERROR,PG17-ISO,official repository,"13.2.2 Repeatable Read Isolation Level, 4번째 문단과 오류 예시",https://www.postgresql.org/docs/17/transaction-iso.html#XACT-REPEATABLE-READ
+PG-UNIQUE,PG-DDL,official repository,5.5.3 Unique Constraints,https://www.postgresql.org/docs/current/ddl-constraints.html
 PGSS-NORM,PG-PGSS,official repository,"pg_stat_statements Columns, queryid",https://www.postgresql.org/docs/current/pgstatstatements.html
+PHP-INC,PHP-INCLUDE,official repository,예제 뒤의 설명,https://www.php.net/manual/en/function.include.php
 PIPE-DEF,MS-NAMEDPIPE,official repository,Definition,https://learn.microsoft.com/en-us/windows/win32/ipc/named-pipes
 PIPE-REMOTE,MS-NAMEDPIPE,official repository,Network use,https://learn.microsoft.com/en-us/windows/win32/ipc/named-pipes
 PROC-DUP,MS-PROCRIGHTS,official repository,PROCESS_DUP_HANDLE (0x0040),https://learn.microsoft.com/en-us/windows/win32/procthread/process-security-and-access-rights
@@ -526,6 +562,7 @@ SK-LEAK,SK-CV,official repository,"도입부, 검증 자료를 설명하는 문�
 SK-PRDEF,SK-PR,official repository,"설명 부분, 2번째 문단과 첫 수식",https://scikit-learn.org/stable/auto_examples/model_selection/plot_precision_recall.html
 SK-TRADEOFF,SK-PR,official repository,"설명 부분, 수식 다음 문단",https://scikit-learn.org/stable/auto_examples/model_selection/plot_precision_recall.html
 SQL-NULL,PG17-FUNC,official repository,NULL과의 비교를 설명하는 문단,https://www.postgresql.org/docs/17/functions-comparison.html
+SQS-VT,AWS-SQSVT,official repository,도입부,https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-visibility-timeout.html
 SRUM-AVAIL,MS-IRGUIDE,page reader,"SRUM Guide, Guide 항목(쪽 번호 표시 없음)",https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/microsoft-brand/documents/IR-Guidebook-Final.pdf
 SSH-AUTHLIMIT,RFC4252,RFC text,4 The Authentication Protocol Framework,https://www.rfc-editor.org/rfc/rfc4252.html#section-4
 STALE-ERR,RFC5861,RFC text,4 The stale-if-error Cache-Control Extension,https://www.rfc-editor.org/rfc/rfc5861.html#section-4
@@ -559,6 +596,7 @@ TLS-CHAIN,RFC8446,RFC text,4.4.2 Certificate,https://www.rfc-editor.org/rfc/rfc8
 TLS-CONF,RFC8446,RFC text,1,https://www.rfc-editor.org/rfc/rfc8446.html
 TLS-LENGTH,RFC8446,RFC text,1,https://www.rfc-editor.org/rfc/rfc8446.html
 TLS10-NOT,RFC8996-T,RFC text,"4 Do Not Use TLS 1.0, 1번째 문장",https://www.rfc-editor.org/rfc/rfc8996.html#section-4
+TOKEN-EXCH,RFC8693,RFC text,"2.1 Request, audience",https://www.rfc-editor.org/rfc/rfc8693.html#section-2.1
 UDP-NOGUAR,RFC768,RFC text,Introduction,https://www.rfc-editor.org/rfc/rfc768.html
 UPLOAD-SPOOF,OWASP-UPLOAD,official repository,"Introduction, 원칙 목록",https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html
 URI-BASE,RFC3986,RFC text,5.1 Establishing a Base URI,https://www.rfc-editor.org/rfc/rfc3986.html#section-5.1
