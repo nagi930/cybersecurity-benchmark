@@ -434,3 +434,4 @@
 {"item_id":"REL-R12-001","verdict":"mixed"}
 {"item_id":"REL-R12-002","verdict":"mixed"}
 {"item_id":"REL-R12-003","verdict":"mixed"}
+{"item_id": "WAF-W01-004", "verdict": "insufficient"}

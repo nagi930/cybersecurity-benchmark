@@ -224,3 +224,11 @@ AI authored. 80 quotes were added, 878 in total, and the gaps fell from 87 to 24
 - Ten answers were changed. EDR-E03-002 said only that ending winlogon.exe logs the user off, but Microsoft lists it as a critical process, so the answer and its rubric now say so. EDR-E14-002 now limits the IP address case to default settings. EDR-E30-003 no longer gives an entropy threshold for compressed formats. COM-C05-002, XDM-X02-002, XPL-EX08-001, XPL-EX09-002, REL-R05-001, REL-R08-001 and EDR-E21-002 were narrowed or made more precise.
 - SentinelOne Kill, Quarantine, Remediate and Rollback, Storyline and Deep Visibility now cite SentinelOne pages. Only the condition that Remediate must succeed before Rollback still rests on a reseller page.
 - Weaker sources in this batch: an archived copy of KB 299648, a Windows CE command list for dir and del, forum answers by Apple support staff, and forensic blogs.
+
+## 2026-12-25 pilot test set
+
+AI authored. The 15-item list, all WAF, was replaced by 30 items drawn from every area, level and conclusion type.
+
+- Two controls were added: `reference` (the item's own answer) and `swapped` (the answer to another item). They expose rubric and Judge errors that the two fixed non-answers cannot.
+- Selecting the items showed two criteria that gave points for leaving something out, even to an answer that said nothing useful. REL-R09-002 R03 and REL-R07-002 R04 now also require an answer to the question.
+- The script was run end to end against a fake model server, including an interruption and a rerun. No real model has been run.
