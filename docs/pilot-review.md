@@ -405,3 +405,7 @@ AI authored. Turn basic common items C01 to C07 into applied tasks (14 items). T
 ## 2026-12-25 practical scenarios, batch 22
 
 AI authored. Turn basic common items C07 to C14 into applied tasks (13 items). Encoded bytes, Base64 values and the card-number count are computed.
+
+## 2026-12-25 practical scenarios, batch 23
+
+AI authored. Turn basic common items C15 to C25 into applied tasks (12 items). Ratios, time-zone conversions and delays are computed.
