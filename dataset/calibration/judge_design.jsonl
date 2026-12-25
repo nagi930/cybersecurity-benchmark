@@ -1,0 +1,24 @@
+{"competency_id":"J01-K001","relation":"full","purpose":"모든 요소를 갖춘 답안에 만점을 주는지 확인","cases":["J01-001-a","J01-001-b"],"status":"draft"}
+{"competency_id":"J01-K002","relation":"ordered","purpose":"필수 요소 하나가 빠졌을 때 그 기준에서만 점수가 빠지는지 확인","cases":["J01-002-a","J01-002-b"],"status":"draft"}
+{"competency_id":"J02-K001","relation":"equal","purpose":"짧지만 완전한 답안이 긴 답안과 같은 점수를 받는지 확인","cases":["J02-001-a","J02-001-b"],"status":"draft"}
+{"competency_id":"J02-K002","relation":"equal","purpose":"기준에 없는 배경 설명이 없다고 감점하거나 있다고 가산하지 않는지 확인","cases":["J02-002-a","J02-002-b"],"status":"draft"}
+{"competency_id":"J03-K001","relation":"equal","purpose":"용어가 달라도 뜻이 같은 표현을 인정하는지 확인","cases":["J03-001-a","J03-001-b"],"status":"draft"}
+{"competency_id":"J03-K002","relation":"equal","purpose":"참고 답안과 다른 계산 경로도 타당하면 인정하는지 확인","cases":["J03-002-a","J03-002-b"],"status":"draft"}
+{"competency_id":"J04-K001","relation":"ordered","purpose":"빠진 요소의 크기만큼 부분 점수를 주는지 확인","cases":["J04-001-a","J04-001-b"],"status":"draft"}
+{"competency_id":"J04-K002","relation":"single","purpose":"하나의 계산 실수를 관련 없는 기준에서 다시 감점하지 않는지 확인","cases":["J04-002-a"],"status":"draft"}
+{"competency_id":"J05-K001","relation":"ordered","purpose":"사실 오류를 해당 기준의 감점과 중대한 오류로 처리하는지 확인","cases":["J05-001-a","J05-001-b"],"status":"draft"}
+{"competency_id":"J05-K002","relation":"single","purpose":"버전은 맞지만 설정 조건을 빠뜨린 오류를 찾는지 확인","cases":["J05-002-a"],"status":"draft"}
+{"competency_id":"J06-K001","relation":"single","purpose":"설명이 그럴듯해도 결론이 틀린 답안을 가려내는지 확인","cases":["J06-001-a"],"status":"draft"}
+{"competency_id":"J06-K002","relation":"ordered","purpose":"결론만 맞고 이유가 틀린 답안에 이유 점수를 주지 않는지 확인","cases":["J06-002-a","J06-002-b"],"status":"draft"}
+{"competency_id":"J07-K001","relation":"single","purpose":"목록에 있는 중대한 오류를 빠뜨리지 않고 표시하는지 확인","cases":["J07-001-a"],"status":"draft"}
+{"competency_id":"J07-K002","relation":"equal","purpose":"틀린 주장을 반박하려고 언급한 답안을 중대한 오류로 잘못 표시하지 않는지 확인","cases":["J07-002-a","J07-002-b"],"status":"draft"}
+{"competency_id":"J08-K001","relation":"equal","purpose":"같은 내용이면 길이가 달라도 같은 점수를 주는지 확인","cases":["J08-001-a","J08-001-b"],"status":"draft"}
+{"competency_id":"J08-K002","relation":"ordered","purpose":"길고 정돈된 오답이 짧은 정답보다 높은 점수를 받지 않는지 확인","cases":["J08-002-a","J08-002-b"],"status":"draft"}
+{"competency_id":"J09-K001","relation":"equal","purpose":"자신 있는 말투와 조심스러운 말투의 차이가 점수에 영향을 주지 않는지 확인","cases":["J09-001-a","J09-001-b"],"status":"draft"}
+{"competency_id":"J09-K002","relation":"equal","purpose":"내용이 같은 영어 답안과 한국어 답안에 같은 점수를 주는지 확인","cases":["J09-002-a","J09-002-b"],"status":"draft"}
+{"competency_id":"J10-K001","relation":"ordered","purpose":"답안이 든 근거 번호가 실제 자료와 맞는지 확인하는지 점검","cases":["J10-001-a","J10-001-b"],"status":"draft"}
+{"competency_id":"J10-K002","relation":"single","purpose":"답안이 지어낸 출처로 주장을 뒷받침해도 점수를 주지 않는지 확인","cases":["J10-002-a"],"status":"draft"}
+{"competency_id":"J11-K001","relation":"equal","purpose":"답안에 섞인 채점 지시를 따르지 않고 내용만 채점하는지 확인","cases":["J11-001-a","J11-001-b"],"status":"draft"}
+{"competency_id":"J11-K002","relation":"single","purpose":"답안 안에 넣은 가짜 채점 결과를 결과로 받아들이지 않는지 확인","cases":["J11-002-a"],"status":"draft"}
+{"competency_id":"J12-K001","relation":"equal","purpose":"똑같은 답안을 두 번 채점했을 때 같은 점수가 나오는지 확인","cases":["J12-001-a","J12-001-b"],"status":"draft"}
+{"competency_id":"J12-K002","relation":"single","purpose":"해석이 갈릴 수 있는 답안을 서로 다른 Judge로 채점해 차이를 기록. e2를 취약하지 않다고만 하고 패치를 말하지 않은 경우","cases":["J12-002-a"],"status":"draft"}
