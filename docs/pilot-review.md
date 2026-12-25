@@ -232,3 +232,11 @@ AI authored. The 15-item list, all WAF, was replaced by 30 items drawn from ever
 - Two controls were added: `reference` (the item's own answer) and `swapped` (the answer to another item). They expose rubric and Judge errors that the two fixed non-answers cannot.
 - Selecting the items showed two criteria that gave points for leaving something out, even to an answer that said nothing useful. REL-R09-002 R03 and REL-R07-002 R04 now also require an answer to the question.
 - The script was run end to end against a fake model server, including an interruption and a rerun. No real model has been run.
+
+## 2026-12-25 expert review checklist
+
+AI authored. `docs/expert-review.csv` lists 34 questions on 33 items for a person to settle: all 24 items with a recorded gap, and 9 more whose scored sentences rest on a forum, a blog, an old archive or a reseller page.
+
+- High priority (8): Korean notification law (3), macOS TCC (2), ending winlogon.exe, SentinelOne Rollback, and revoking a signing certificate without proof of theft.
+- Two claims cited evidence that did not match the sentence. COM-C12-001 C05 now cites the CVSS metric groups and EDR-E33-002 C06 the Prefetch file list. COM-C12-002 also cites FIRST, and four Prefetch claims cite the run count field.
+- These were found while reading only the claims with weaker sources, so other claims may have the same problem. 406 of 2,644 sourced claims rest only on general guidance (ICD 203 or NIST CSF 2.0); in 352 of them the conclusion itself comes from the scenario.

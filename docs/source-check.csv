@@ -292,6 +292,7 @@ CSP-NONCE,W3C-CSP3,official repository,7.1 Nonce Reuse,https://www.w3.org/TR/CSP
 CTX-SET,MS-SETCTX,official repository,Description,https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-setthreadcontext
 CURL-7,CURL-EXIT,official repository,EXIT CODES 7,https://curl.se/docs/manpage.html
 CVE-ID,CVE-GLOSSARY,official repository,CVE Identifier (CVE ID),https://www.cve.org/ResourcesSupport/Glossary?activeTerm=glossaryCVEID
+CVSS-BTE,CVSS4-GUIDE,page reader,"CVSS Nomenclature, Additional Notes",https://www.first.org/cvss/v4-0/user-guide
 CVSS-SEVERITY,CVSS4-GUIDE,page reader,Changes in CVSS Version 4.0,https://www.first.org/cvss/v4-0/user-guide
 CWE-DEF,CWE-FAQ,page reader,What is CWE,https://cwe.mitre.org/about/faq.html
 CWE-VS-CVE,CWE-FAQ,page reader,CWE and CVE,https://cwe.mitre.org/about/faq.html
@@ -364,6 +365,7 @@ ENTROPY-TYPE,ARXIV-2510,page reader,본문,https://arxiv.org/pdf/2510.15133
 ENV-INHERIT,MAN-ENVIRON,official repository,DESCRIPTION,https://man7.org/linux/man-pages/man7/environ.7.html
 EPOCH-UTC,MAN-TIME2,official repository,"DESCRIPTION, 1번째 문단",https://man7.org/linux/man-pages/man2/time.2.html
 EPSS-30,CERT-EPSS,page reader,EPSS Data and Outputs,https://sei.cmu.edu/blog/probably-dont-rely-on-epss-yet/
+EPSS-DEF,EPSS-HOME,page reader,첫 화면 설명,https://www.first.org/epss/
 ES-RESP,APL-ESPROCESS,page reader,"es_process_t, responsible_audit_token",https://developer.apple.com/documentation/endpointsecurity/es_process_t
 ES-TEAMID,APL-ESPROCESS,page reader,"es_process_t, team_id",https://developer.apple.com/documentation/endpointsecurity/es_process_t
 EVID-HASH,RFC3227,RFC text,3.2 Collection Steps,https://www.rfc-editor.org/rfc/rfc3227.html#section-3.2
@@ -621,7 +623,9 @@ PE-ENTRY,MS-PEFORMAT,official repository,"Optional Header, AddressOfEntryPoint",
 PE-HASHSCOPE,MS-PEFMT,official repository,What is Covered in an Authenticode PE Image Hash?,https://learn.microsoft.com/en-us/windows/win32/debug/pe-format
 PE-TIME,MS-PEFORMAT,official repository,"COFF File Header, TimeDateStamp",https://learn.microsoft.com/en-us/windows/win32/debug/pe-format
 PF-10SEC,ISC-PF,page reader,Analysis,https://isc.sans.edu/diary/29168
+PF-COUNT,LIBSCCA,official repository,"File information, version 30",https://github.com/libyal/libscca/blob/main/documentation/Windows%20Prefetch%20File%20(PF)%20format.asciidoc
 PF-EIGHT,VELO-EXEC,official repository,Prefetch,https://docs.velociraptor.app/docs/forensic/evidence_of_execution/
+PF-FILES,ISC-PF,page reader,Directories and Files referenced,https://isc.sans.edu/diary/29168
 PF-SERVER,MS-IRGUIDE,page reader,"Prefetch Guide, Guide 항목(쪽 번호 표시 없음)",https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/microsoft-brand/documents/IR-Guidebook-Final.pdf
 PG-PREC,PG-SYNTAX,official repository,"4.1.6 Operator Precedence, 표 4.2",https://www.postgresql.org/docs/current/sql-syntax-lexical.html
 PG-RC-RECHECK,PG17-ISO,official repository,"13.2.1 Read Committed Isolation Level, 2번째 문단",https://www.postgresql.org/docs/17/transaction-iso.html#XACT-READ-COMMITTED
