@@ -441,3 +441,7 @@ AI authored. Rebuild eight single-step EL3 items (8 items). About 100 of the 205
 ## 2026-12-25 discrimination set rebalanced
 
 Rebuilding items had left one item whose answer is insufficient evidence. Three mixed items were swapped for such items of the same area and level.
+
+## 2026-12-25 practical scenarios, batch 31
+
+AI authored. Rebuild the last four single-step items (4 items). All EL3 to EL5 items that were not rebuilt have now been read. The regex and both queries were executed.
