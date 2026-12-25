@@ -252,3 +252,13 @@ AI authored. Every claim with an outside source was read next to the statements 
 - Limit: the reviewer is the same AI that wrote the links and read the paraphrased statements, not each full source page. A person should sample the result.
 
 Second pass the same day: the remaining claims that combine general guidance with scenario records were read too, so all 2,644 have now been read. Ten more changed, mostly technical statements that cited only general guidance. The log now holds 67 changes in 59 items, and 902 quotes are recorded. In most of these claims the scenario decides the answer and the guidance only states the principle of judgement.
+
+## 2026-12-25 practical scenarios, first batch
+
+AI authored. The user found many items too simple and unlike real work. 359 of 514 scenarios had six lines or fewer. The plan is in `docs/item-upgrade-plan.md`.
+
+- Six items were rebuilt with mixed logs, code and a work product: WAF-W10-005, W12-005, W13-004, W33-002, W36-004 and EDR-E31-001. Scenarios come from `scenarios/practical_01.py`, and tests compare them and the computed facts with the published files.
+- Answers were executed where possible: the ModSecurity exclusion on Apache with CRS 3.3.5, the Flask fix with seven requests, the sort oracle in SQLite, and the Sigma conditions in Python. The Sigma rule was not converted for a SIEM.
+- Running the real engine corrected the draft of WAF-W36-004: normal Korean HTML also triggered 941310, 942130, 942260 and 942430. The Sigma draft used `\s`, which the specification does not list as supported, and now uses plain spaces.
+- WAF-W12-005-P and WAF-W13-004-P were removed because they described the old scenarios. The three probe answers of each item were rewritten.
+- Limit: no person or model has attempted the new items yet.
