@@ -164,3 +164,14 @@ An AI pass over the 139 records left by the first check. Totals are now 296 conf
 - Replaced community or retired sources with Microsoft documentation for PROC-VMREAD, PROC-QLIMITED, PROC-READMEM, REG-HIVEFILES and REG-USERFIRST. REG-HIVEFILES now says that most hive files are in the Config directory, not all of them.
 - CWE-362, CWE-489 and CWE-532 stay pending. Their quotes differ from the 4.14 text, so the current pages must be opened.
 - Also pending: the two Korean privacy decree quotes, SentinelOne handbook, Trellix HX, Falcon data replicator fields, NIST glossary terms, RFC 9525 and several single pages. The 28 items that cite them can be found through `docs/source-check.csv`.
+
+## 2026-12-25 cross-domain, cross-platform, reliability and judge batch
+
+AI authored. 87 draft questions and 41 judge cases. Every one of the 514 target and judge competencies now has at least one draft.
+
+- X (WAF and EDR combined) 30: EL2 2, EL3 12, EL4 14, EL5 2. Confirmed 4, mixed 19, insufficient 5, concept 2. These rest on the scenarios alone and cite no external source.
+- EX (Windows, Linux and macOS compared) 30: EL1 2, EL2 5, EL3 17, EL4 5, EL5 1. Concept 7, refuted 2, mixed 18, confirmed 1, insufficient 2.
+- R (reliability) 27 for 25 competencies: EL2 3, EL3 18, EL4 6. Refuted 4, insufficient 4, mixed 12, confirmed 6, concept 1. REL-R10-003 is a rephrased pair and REL-R10-004 changes one condition.
+- J (judge) 24 competencies, 41 cases built on existing items. Labels are provisional.
+- 28 new quotes: Linux, sudo, systemd, cron and audit quotes match the manual pages from distribution packages, whose version can differ from the linked page. Apple and GTFOBins quotes come from a page reader. GK-QUARANTINE was seen only in a search excerpt and stays pending. Totals are 323 confirmed and 33 pending out of 356.
+- Reviewers should check the behaviour of macOS items first. No item was reproduced on a real host.
