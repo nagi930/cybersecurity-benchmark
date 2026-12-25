@@ -3,7 +3,7 @@ AD-BACKUPOPS,MS-ADPRIV,official repository,Backup Operators,https://learn.micros
 AD-DOMAINADMINS,MS-ADPRIV,official repository,Domain Admins,https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/security-best-practices/appendix-b--privileged-accounts-and-groups-in-active-directory
 AD-TRANSITIVE,MS-ADTRUST,official repository,Transitive trusts,https://learn.microsoft.com/en-us/entra/identity/domain-services/concepts-forest-trust
 AD-TRUSTDIR,MS-ADTRUST,official repository,Trust types,https://learn.microsoft.com/en-us/entra/identity/domain-services/concepts-forest-trust
-AMCACHE-PRESENCE,MS-IRGUIDE,pending,AmCache,https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/microsoft-brand/documents/IR-Guidebook-Final.pdf
+AMCACHE-PRESENCE,MS-IRGUIDE,page reader,AmCache,https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/microsoft-brand/documents/IR-Guidebook-Final.pdf
 APACHE-LOG,APACHE-LOG-CONFIG,official repository,Custom Log Formats,https://httpd.apache.org/docs/2.4/mod/mod_log_config.html
 API-ALLOCEX,MS-VIRTUALALLOCEX,official repository,Description,https://learn.microsoft.com/en-us/windows/win32/api/memoryapi/nf-memoryapi-virtualallocex
 API-CPRETURN,MS-CREATEPROCESS,official repository,Return value,https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-createprocessw
@@ -45,7 +45,7 @@ B64-DEF,RFC4648,RFC text,4,https://www.rfc-editor.org/rfc/rfc4648.html
 BACKPORT,RH-BACKPORT,page reader,Backporting,https://access.redhat.com/security/updates/backporting/
 CAPEC-DEF,CWE-FAQ,page reader,CWE and CAPEC,https://cwe.mitre.org/about/faq.html
 CERT-VALIDITY,RFC5280,RFC text,4.1.2.5,https://www.rfc-editor.org/rfc/rfc5280.html
-CERT-WILDCARD,RFC9525,pending,6.3,https://www.rfc-editor.org/rfc/rfc9525.html
+CERT-WILDCARD,RFC9525,page reader,6.3,https://www.rfc-editor.org/rfc/rfc9525.html
 CMD-AND,MS-CMD,official repository,&&,https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/cmd
 CMD-BACKSLASH,MS-CMDPARSE,page reader,Rules,https://learn.microsoft.com/en-us/cpp/c-language/parsing-c-command-line-arguments
 CMD-C,MS-CMD,official repository,/c,https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/cmd
@@ -61,18 +61,18 @@ CRS-FP,CRS-TUNING,official repository,False Positives,https://coreruleset.org/do
 CRS-LOGFIELDS,CRS-TUNING,official repository,Example log entry,https://coreruleset.org/docs/2-how-crs-works/2-3-false-positives-and-tuning/
 CRS-SCORE,CRS-ANOMALY,official repository,Severity Levels,https://coreruleset.org/docs/2-how-crs-works/2-1-anomaly_scoring/
 CRS-THRESHOLD,CRS-ANOMALY,official repository,How Anomaly Scoring Mode Works,https://coreruleset.org/docs/2-how-crs-works/2-1-anomaly_scoring/
-CS-AID,PANTHER-FDR,pending,aid,https://docs.panther.com/data-onboarding/supported-logs/crowdstrike/falcon-data-replicator
+CS-AID,PANTHER-FDR,page reader,aid,https://docs.panther.com/data-onboarding/supported-logs/crowdstrike/falcon-data-replicator
 CS-COMPOSITE,CS-ALERTS,official repository,PatchEntitiesAlertsV3,https://developer.crowdstrike.com/api-reference/collections/alerts/
 CS-CONFIDENCE,CS-DETECTS,official repository,max_confidence,https://developer.crowdstrike.com/api-reference/collections/detects/
 CS-CONTAIN,CS-HOSTS,official repository,PerformActionV2,https://developer.crowdstrike.com/api-reference/collections/hosts/
-CS-CONTAINSTATE,CS-HOSTS,pending,status,https://developer.crowdstrike.com/api-reference/collections/hosts/
+CS-CONTAINSTATE,CS-HOSTS,page reader,status,https://developer.crowdstrike.com/api-reference/collections/hosts/
 CS-DETDEPR,CS-DETECTS,official repository,Detects,https://developer.crowdstrike.com/api-reference/collections/detects/
-CS-RAWPID,PANTHER-FDR,pending,RawProcessId,https://docs.panther.com/data-onboarding/supported-logs/crowdstrike/falcon-data-replicator
+CS-RAWPID,PANTHER-FDR,page reader,RawProcessId,https://docs.panther.com/data-onboarding/supported-logs/crowdstrike/falcon-data-replicator
 CS-SEVERITY,CS-DETECTS,official repository,max_severity,https://developer.crowdstrike.com/api-reference/collections/detects/
 CS-SHOWUI,CS-ALERTS,official repository,show_in_ui,https://developer.crowdstrike.com/api-reference/collections/alerts/
-CS-TARGETPID,PANTHER-FDR,pending,TargetProcessId,https://docs.panther.com/data-onboarding/supported-logs/crowdstrike/falcon-data-replicator
+CS-TARGETPID,PANTHER-FDR,page reader,TargetProcessId,https://docs.panther.com/data-onboarding/supported-logs/crowdstrike/falcon-data-replicator
 CSP-MODE,W3C-CSP3,official repository,3.2,https://www.w3.org/TR/CSP3/
-CVE-ID,CVE-TERMS,pending,CVE ID,https://www.cve.org/Resources/Media/Archives/OldWebsite/about/terminology.html
+CVE-ID,CVE-GLOSSARY,official repository,CVE Identifier (CVE ID),https://www.cve.org/ResourcesSupport/Glossary?activeTerm=glossaryCVEID
 CVSS-SEVERITY,CVSS4-GUIDE,page reader,Changes in CVSS Version 4.0,https://www.first.org/cvss/v4-0/user-guide
 CWE-DEF,CWE-FAQ,page reader,What is CWE,https://cwe.mitre.org/about/faq.html
 CWE-VS-CVE,CWE-FAQ,page reader,CWE and CVE,https://cwe.mitre.org/about/faq.html
@@ -82,11 +82,11 @@ CWE200-EXPOSE,CWE-TOP25-2024,CWE XML 4.14,CWE-200 Description,https://cwe.mitre.
 CWE209-ERROR,CWE209,CWE XML 4.14,Description,https://cwe.mitre.org/data/definitions/209.html
 CWE22-PATH,CWE-TOP25-2024,CWE XML 4.14,CWE-22 Description,https://cwe.mitre.org/data/definitions/1430.html
 CWE352-INTENT,CWE-TOP25-2024,page reader,CWE-352 Description,https://cwe.mitre.org/data/definitions/1430.html
-CWE362-WINDOW,CWE-VIEW1003,pending,CWE-362 Description,https://cwe.mitre.org/data/slices/1003.html
+CWE362-WINDOW,CWE362,page reader,Description,https://cwe.mitre.org/data/definitions/362.html
 CWE434-UPLOAD,CWE-TOP25-2024,page reader,CWE-434 Description,https://cwe.mitre.org/data/definitions/1430.html
-CWE489-DEBUG,CWE489,pending,Description,https://cwe.mitre.org/data/definitions/489
+CWE489-DEBUG,CWE489,page reader,Description,https://cwe.mitre.org/data/definitions/489
 CWE502-DESER,CWE-TOP25-2024,page reader,CWE-502 Description,https://cwe.mitre.org/data/definitions/1430.html
-CWE532-LOG,CWE-VIEW1003,pending,CWE-532 Description,https://cwe.mitre.org/data/slices/1003.html
+CWE532-LOG,CWE532,page reader,Description,https://cwe.mitre.org/data/definitions/532.html
 CWE611-XXE,CWE-VIEW1003,CWE XML 4.14,CWE-611 Description,https://cwe.mitre.org/data/slices/1003.html
 CWE639-IDOR,CWE-OWASP2017,CWE XML 4.14,CWE-639 Description,https://cwe.mitre.org/data/slices/1026.html
 CWE78-OS,CWE-TOP25-2024,CWE XML 4.14,CWE-78 Description,https://cwe.mitre.org/data/definitions/1430.html
@@ -112,7 +112,7 @@ DNS-CNAME,RFC1034,RFC text,3.6.2,https://www.rfc-editor.org/rfc/rfc1034.html
 DNS-NXDOMAIN,RFC1034,RFC text,4.3.1,https://www.rfc-editor.org/rfc/rfc1034.html
 DNS-RECURSIVE,RFC1034,RFC text,4.3.1,https://www.rfc-editor.org/rfc/rfc1034.html
 DNS-TTL,RFC1034,RFC text,3.6,https://www.rfc-editor.org/rfc/rfc1034.html
-DRV-BLOCKLIMIT,MS-DRVBLOCK,pending,Vulnerable driver blocklist,https://learn.microsoft.com/en-us/windows/security/application-security/application-control/app-control-for-business/design/microsoft-recommended-driver-block-rules
+DRV-BLOCKLIMIT,MS-DRVBLOCK,page reader,Vulnerable driver blocklist,https://learn.microsoft.com/en-us/windows/security/application-security/application-control/app-control-for-business/design/microsoft-recommended-driver-block-rules
 DRV-CROSS,MS-DRVSIGN,official repository,Exceptions,https://learn.microsoft.com/en-us/windows-hardware/drivers/install/kernel-mode-code-signing-policy--windows-vista-and-later-
 DRV-DEVPORTAL,MS-DRVSIGN,official repository,"Windows 10, version 1607",https://learn.microsoft.com/en-us/windows-hardware/drivers/install/kernel-mode-code-signing-policy--windows-vista-and-later-
 ECS-ORIGINAL,ECS-EVENT18,official repository,event.original,https://www.elastic.co/guide/en/ecs/1.8/ecs-event.html
@@ -126,8 +126,8 @@ FETCH-CORS,WHATWG-FETCH,official repository,3.3.1 General,https://fetch.spec.wha
 FP-DEF,NIST-IDSTEST,page reader,False alarms,https://csrc.nist.gov/files/pubs/shared/itlb/itlbul2003-07.pdf
 FP-ENV,NIST-IDSTEST,page reader,False alarms,https://csrc.nist.gov/files/pubs/shared/itlb/itlbul2003-07.pdf
 GK-OVERRIDE,APL-GATEKEEPER,page reader,Gatekeeper,https://support.apple.com/guide/security/sec5599b66df/web
-GK-QUARANTINE,ATTACK-T1553-001,pending,Description,https://attack.mitre.org/techniques/T1553/001/
-GOOGLEBOT-VERIFY,GOOGLE-CRAWLER,pending,Use command line tools,https://developers.google.com/crawling/docs/crawlers-fetchers/verify-google-requests
+GK-QUARANTINE,ATTACK-T1553-001,ATT&CK STIX data,Description,https://attack.mitre.org/techniques/T1553/001/
+GOOGLEBOT-VERIFY,GOOGLE-CRAWLER,page reader,Use command line tools,https://developers.google.com/crawling/docs/crawlers-fetchers/verify-google-requests
 GP-ORDER,MS-GPPROC,official repository,Processing order,https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-processing
 GP-REFRESH,MS-GPPROC,official repository,Refresh interval,https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-processing
 GRAPHQL-ALIAS,GRAPHQL-SPEC,official repository,"2 Language, Field Alias",https://spec.graphql.org/September2026/
@@ -139,11 +139,11 @@ HTML-DOM,WHATWG-HTML,official repository,1.10,https://html.spec.whatwg.org/
 HTML-ELEMENTS,WHATWG-HTML,official repository,1.10,https://html.spec.whatwg.org/
 HTML-ORIGIN,WHATWG-HTML,official repository,7.1.1 Origins,https://html.spec.whatwg.org/
 HTML-STORAGE-SCOPE,WHATWG-HTML,official repository,12.1 Introduction,https://html.spec.whatwg.org/
-HX-IOCALERT,HX-APPLIANCE,pending,Overview,https://docs.trellix.com/docs/how-trellix-appliance-alerts-become-endpoint-security-hx-alerts
-HX-NOTONE,HX-APPLIANCE,pending,Alert disparity,https://docs.trellix.com/docs/how-trellix-appliance-alerts-become-endpoint-security-hx-alerts
-HX-PRSEXC,HX-FPREPORT,pending,Determine alert type,https://support.trellix.com/s/article/000001802?language=en_US
-HX-REQNOT,HX-REQCONTAIN,pending,Request containment,https://docs.trellix.com/docs/request-containment-of-a-host-endpoint-2
-HX-SNAPSHOT,HX-TRIAGE,pending,Triages,https://docs.trellix.com/docs/triages
+HX-IOCALERT,HX-APPLIANCE,page reader,Overview,https://docs.trellix.com/docs/how-trellix-appliance-alerts-become-endpoint-security-hx-alerts
+HX-NOTONE,HX-APPLIANCE,page reader,Alert disparity,https://docs.trellix.com/docs/how-trellix-appliance-alerts-become-endpoint-security-hx-alerts
+HX-PRSEXC,HX-FILTERS,page reader,Alert Type,https://docs.trellix.com/docs/using-filters-in-the-alerts-table-1
+HX-REQNOT,HX-REQCONTAIN,page reader,Request containment,https://docs.trellix.com/docs/request-containment-of-a-host-endpoint-2
+HX-SNAPSHOT,HX-TRIAGE,page reader,Triages,https://docs.trellix.com/docs/triages
 ICD-ALTERNATIVES,DNI-OBJECTIVITY,page reader,D.6.e.(4),https://archive.dni.gov/files/documents/ICD/ICD-203.pdf
 ICD-SEPARATE,DNI-OBJECTIVITY,page reader,D.6.e.(3),https://archive.dni.gov/files/documents/ICD/ICD-203.pdf
 IOC-CONTEXT,RFC9424,page reader,5.2.2,https://www.rfc-editor.org/rfc/rfc9424.html
@@ -160,14 +160,14 @@ JWT-ALG,RFC8725,RFC text,3.1,https://www.rfc-editor.org/rfc/rfc8725.html
 JWT-AUD,RFC8725,RFC text,3.9,https://www.rfc-editor.org/rfc/rfc8725.html
 JWT-EXP,RFC7519,RFC text,4.1.4,https://www.rfc-editor.org/info/rfc7519/
 KEV-EXPLOITED,CISA-KEV,page reader,Criteria,https://cisa.gov/known-exploited-vulnerabilities
-KR-PIPA39,KR-PIPA-DECREE,pending,제39조제1항,https://law.go.kr/lsLinkCommonInfo.do?lspttninfSeq=67073
-KR-PIPA40,CIO-PIPA40,pending,시행령 제40조제1항제3호,https://www.cio.com/article/3801998/강은성의-보안-아키텍트-개인정보-유출-사고-시-할-일.html
+KR-PIPA39,KR-PIPA-DECREE,page reader,제39조제1항,https://law.go.kr/lsLinkCommonInfo.do?lspttninfSeq=67073
+KR-PIPA40,KR-PIPA-DECREE,page reader,제40조제1항제3호,https://law.go.kr/lsLinkCommonInfo.do?lspttninfSeq=67073
 LAUNCH-AGENT,APL-LAUNCHD,page reader,Creating a launchd Property List File,https://developer.apple.com/library/archive/documentation/MacOSX/Conceptual/BPSystemStartup/Chapters/CreatinglaunchdJobs.html
 LOG-CLOCK,SP800-92,page reader,"2.3.1, Inconsistent Timestamps",https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-92.pdf
 LOGON-NOREUSE,MS-LOGONREF,official repository,Column Definitions,https://learn.microsoft.com/windows-server/identity/securing-privileged-access/reference-tools-logon-types
 LOL-SIGNED,LOLBAS-README,official repository,Criteria,https://github.com/LOLBAS-Project/LOLBAS
 LOL-USEFUL,LOLBAS-README,official repository,Criteria,https://github.com/LOLBAS-Project/LOLBAS
-LP-DEF,NIST-LEASTPRIV,pending,CNSSI 4009-2022,https://csrc.nist.gov/glossary/term/least_privilege
+LP-DEF,NIST-LEASTPRIV,page reader,CNSSI 4009-2022,https://csrc.nist.gov/glossary/term/least_privilege
 LX-BASHC,LX-MAN-BASH,packaged manual page,OPTIONS,https://man7.org/linux/man-pages/man1/bash.1.html
 LX-EUID,LX-MAN-CRED,packaged manual page,User and group identifiers,https://man7.org/linux/man-pages/man7/credentials.7.html
 LX-EXECPID,LX-MAN-EXECVE,packaged manual page,NOTES,https://man7.org/linux/man-pages/man2/execve.2.html
@@ -200,7 +200,7 @@ NTFS-MFTFREE,MS-MFT,official repository,Master File Table,https://learn.microsof
 NTFS-STREAM,MS-STREAMS,official repository,File Streams,https://learn.microsoft.com/en-us/windows/win32/fileio/file-streams
 NTFS-UTC,MS-FILETIMES,official repository,File Times,https://learn.microsoft.com/en-us/windows/win32/sysinfo/file-times
 OAUTH-TOKEN,RFC6749,RFC text,1.4,https://www.rfc-editor.org/info/rfc6749/
-OIDC-AUD,OIDC-CORE,pending,2,https://openid.net/specs/openid-connect-core-1_0.html
+OIDC-AUD,OIDC-CORE,page reader,2,https://openid.net/specs/openid-connect-core-1_0.html
 OSLOG-MEM,APL-OSLOG,page reader,Choose the Appropriate Log Level,https://developer.apple.com/documentation/os/generating-log-messages-from-your-code
 OSLOG-REDACT,APL-OSLOG,page reader,Redact Sensitive User Data,https://developer.apple.com/documentation/os/generating-log-messages-from-your-code
 OTP-PHISH,SP800-63B,official repository,3.1.5,https://pages.nist.gov/800-63-4/sp800-63b.html
@@ -212,7 +212,7 @@ PE-CERTNOTLOADED,MS-PEFORMAT,official repository,Certificate Table,https://learn
 PE-ENTRY,MS-PEFORMAT,official repository,"Optional Header, AddressOfEntryPoint",https://learn.microsoft.com/en-us/windows/win32/debug/pe-format
 PE-TIME,MS-PEFORMAT,official repository,"COFF File Header, TimeDateStamp",https://learn.microsoft.com/en-us/windows/win32/debug/pe-format
 PF-EIGHT,VELO-EXEC,official repository,Prefetch,https://docs.velociraptor.app/docs/forensic/evidence_of_execution/
-PF-SERVER,MS-IRGUIDE,pending,Prefetch,https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/microsoft-brand/documents/IR-Guidebook-Final.pdf
+PF-SERVER,MS-IRGUIDE,page reader,Prefetch,https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/microsoft-brand/documents/IR-Guidebook-Final.pdf
 PIPE-DEF,MS-NAMEDPIPE,official repository,Definition,https://learn.microsoft.com/en-us/windows/win32/ipc/named-pipes
 PIPE-REMOTE,MS-NAMEDPIPE,official repository,Network use,https://learn.microsoft.com/en-us/windows/win32/ipc/named-pipes
 PROC-DUP,MS-PROCRIGHTS,official repository,PROCESS_DUP_HANDLE (0x0040),https://learn.microsoft.com/en-us/windows/win32/procthread/process-security-and-access-rights
@@ -249,19 +249,19 @@ RFC9113-STREAM,RFC9113,RFC text,2,https://www.rfc-editor.org/rfc/rfc9113.html
 RFC9113-TRANSPORT,RFC9113,RFC text,2,https://www.rfc-editor.org/rfc/rfc9113.html
 RFC9114-PRIOR,RFC9114,RFC text,1.1,https://www.rfc-editor.org/rfc/rfc9114.html
 RFC9114-TRANSPORT,RFC9114,RFC text,1.2,https://www.rfc-editor.org/rfc/rfc9114.html
-RISK-DEF,NIST-RISK,pending,CNSSI 4009,https://csrc.nist.gov/glossary/term/risk
+RISK-DEF,NIST-RISK,page reader,CNSSI 4009,https://csrc.nist.gov/glossary/term/risk
 RISK-LI,CMS-EPSS,page reader,Definition of risk,https://security.cms.gov/posts/assessing-vulnerability-risks-exploit-prediction-scoring-system-epss
 RMM-ATTACK,ATTACK-T1219,ATT&CK STIX data,Description,https://attack.mitre.org/techniques/T1219/
 RMM-AUDIT,CISA-RMM,page reader,Mitigations,https://www.cisa.gov/ncas/alerts/aa23-025a
 RMM-PORTABLE,CISA-RMM,page reader,Portable executables,https://www.cisa.gov/ncas/alerts/aa23-025a
-S1-KILL,S1-HANDBOOK,pending,Mitigation actions,https://www.sentinelone.com/wp-content/uploads/2022/04/SentinelOne-IR-Handbook.pdf
+S1-KILL,GUARDZ-S1,page reader,Mitigation actions,https://support.guardz.com/en/articles/10823885-mitigation-and-threat-actions
 S1-MITSTATUS,S1-THREATPARAM,community repository,mitigationStatuses,https://celerium.github.io/SentinelOne-PowerShellWrapper/site/Threats/Get-SentinelOneThreats.html
-S1-REMEDIATE,S1-HANDBOOK,pending,Mitigation actions,https://www.sentinelone.com/wp-content/uploads/2022/04/SentinelOne-IR-Handbook.pdf
-S1-ROLLBACK,S1-HANDBOOK,pending,Mitigation actions,https://www.sentinelone.com/wp-content/uploads/2022/04/SentinelOne-IR-Handbook.pdf
+S1-REMEDIATE,GUARDZ-S1,page reader,Mitigation actions,https://support.guardz.com/en/articles/10823885-mitigation-and-threat-actions
+S1-ROLLBACK,GUARDZ-S1,page reader,Mitigation actions,https://support.guardz.com/en/articles/10823885-mitigation-and-threat-actions
 S1-VERDICT,S1-THREATPARAM,community repository,analystVerdicts,https://celerium.github.io/SentinelOne-PowerShellWrapper/site/Threats/Get-SentinelOneThreats.html
 SD-ORTHO,SD-SYSTEMCTL,packaged manual page,enable,https://www.freedesktop.org/software/systemd/man/255/systemctl.html
 SD-PERSIST,SD-TIMER,packaged manual page,Persistent=,https://www.freedesktop.org/software/systemd/man/255/systemd.timer.html
-SHIM-INTERACT,MANDIANT-EXEC,pending,ShimCache,https://cloud.google.com/blog/topics/threat-intelligence/execute
+SHIM-INTERACT,MANDIANT-EXEC,page reader,ShimCache,https://cloud.google.com/blog/topics/threat-intelligence/execute
 SIGMA-FP,SIGMA-RULES,official repository,falsepositives,https://sigmahq.io/docs/basics/rules.html
 SIGMA-LEVEL,SIGMA-RULES,official repository,level,https://sigmahq.io/docs/basics/rules.html
 SIGMA-LOGSOURCE,SIGMA-RULES,official repository,logsource,https://sigmahq.io/docs/basics/rules.html
@@ -299,7 +299,7 @@ TLS-LENGTH,RFC8446,RFC text,1,https://www.rfc-editor.org/rfc/rfc8446.html
 UDP-NOGUAR,RFC768,RFC text,Introduction,https://www.rfc-editor.org/rfc/rfc768.html
 UTF8-INVALID,RFC3629,RFC text,3,https://www.rfc-editor.org/rfc/rfc3629.html
 UTF8-LEN,RFC3629,RFC text,3,https://www.rfc-editor.org/rfc/rfc3629.html
-VULN-DEF,NIST-VULN,pending,FIPS 200,https://csrc.nist.gov/glossary/term/vulnerability
+VULN-DEF,NIST-VULN,page reader,FIPS 200,https://csrc.nist.gov/glossary/term/vulnerability
 W1102-CLEAR,MS-1102,page reader,Event Description,https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-1102
 W4624-CACHED,MS-4624,page reader,Logon Type 11,https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4624
 W4624-NETACCOUNT,MS-4624,page reader,Network Account Name,https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4624
@@ -331,14 +331,14 @@ WAF-W04-002-E,RFC3986,RFC text,3.3–3.4,https://www.rfc-editor.org/rfc/rfc3986.
 WAF-W04-003-E,RFC3986,RFC text,5.2,https://www.rfc-editor.org/rfc/rfc3986.html
 WAF-W05-001-E,RFC3986,RFC text,2.1,https://www.rfc-editor.org/rfc/rfc3986.html
 WAF-W06-001-E,RFC8259,RFC text,1,https://www.rfc-editor.org/rfc/rfc8259.html
-WAF-W06-002-E,XML10,pending,3,https://www.w3.org/TR/xml/
+WAF-W06-002-E,XML10,page reader,3,https://www.w3.org/TR/xml/
 WAF-W06-003-E,RFC7578,RFC text,4.1,https://www.rfc-editor.org/rfc/rfc7578.html
 WAF-W06-004-E,RFC8259,RFC text,11,https://www.rfc-editor.org/rfc/rfc8259.html
 WAF-W06-005-E,RFC8259,RFC text,1,https://www.rfc-editor.org/rfc/rfc8259.html
 WIN-ACEORDER,MS-ACEORDER,official repository,Preferred order,https://learn.microsoft.com/en-us/windows/win32/secauthz/order-of-aces-in-a-dacl
 WIN-ADJUST,MS-ADJUSTPRIV,official repository,Remarks,https://learn.microsoft.com/windows/win32/api/securitybaseapi/nf-securitybaseapi-adjusttokenprivileges
-WIN-DENYONLY,MS-ACCESSCHECK2,pending,deny-only SIDs,https://learn.microsoft.com/en-us/archive/blogs/larryosterman/access-checks-part-2
-WIN-EVENT41,MS-EVENT41,pending,Title,https://support.Microsoft.com/kb/2028504
+WIN-DENYONLY,MS-ACCESSCHECK2,page reader,deny-only SIDs,https://learn.microsoft.com/en-us/archive/blogs/larryosterman/access-checks-part-2
+WIN-EVENT41,MS-EVENT41,official repository,Title,https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/event-id-41-restart
 WIN-KERNELSHARED,MS-USERKERNEL,official repository,Kernel mode,https://learn.microsoft.com/windows-hardware/drivers/gettingstarted/user-mode-and-kernel-mode
 WIN-MIC,MS-MIC,official repository,Overview,https://learn.microsoft.com/en-us/windows/win32/secauthz/mandatory-integrity-control
 WIN-PARENTATTR,MS-UPDATEPROCATTR,official repository,PROC_THREAD_ATTRIBUTE_PARENT_PROCESS,https://learn.microsoft.com/en-us/windows/desktop/api/processthreadsapi/nf-processthreadsapi-updateprocthreadattribute
@@ -349,7 +349,7 @@ WIN-SESSION0,MS-SESSION0,official repository,Session 0 Isolation,https://learn.m
 WIN-SVCDLL,MS-SVCHOST,page reader,Overview,https://learn.microsoft.com/en-us/windows/application-management/svchost-service-refactoring
 WIN-SVCSPLIT,MS-SVCHOST,page reader,Separating SvcHost services,https://learn.microsoft.com/en-us/windows/application-management/svchost-service-refactoring
 WIN-TOKEN,MS-ACCESSTOKEN,official repository,Access Tokens,https://learn.microsoft.com/en-us/windows/win32/secauthz/access-tokens
-WIN-UACTOKENS,MS-UAC,pending,Logon process,https://learn.microsoft.com/en-us/windows/security/application-security/application-control/user-account-control/how-it-works
+WIN-UACTOKENS,MS-UAC,page reader,Logon process,https://learn.microsoft.com/en-us/windows/security/application-security/application-control/user-account-control/how-it-works
 WIN-USERPRIVATE,MS-USERKERNEL,official repository,User mode,https://learn.microsoft.com/windows-hardware/drivers/gettingstarted/user-mode-and-kernel-mode
 WMI-CREATE0,MS-WMICREATE,official repository,Return value,https://learn.microsoft.com/en-us/windows/win32/cimwin32prov/create-method-in-class-win32-process
 WMI-REMOTE,MS-WMI,official repository,About WMI,https://learn.microsoft.com/en-us/windows/win32/wmisdk/about-wmi
