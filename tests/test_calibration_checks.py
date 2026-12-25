@@ -17,7 +17,7 @@ class CalibrationChecksTests(unittest.TestCase):
     def test_release(self):
         self.assertTrue(self.check(True))
     def test_overflow(self):
-        self.r[0]["expected_scores"]["R01"]=3
+        self.r[0]["expected_scores"]["R01"]=9
         self.assertTrue(any("invalid expected scores" in e for e in self.check()))
     def test_family(self):
         self.r[0]["item_family_id"]="other"
