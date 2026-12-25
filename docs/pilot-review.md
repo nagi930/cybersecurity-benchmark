@@ -390,3 +390,10 @@ AI authored. Eight short cross-domain items (X02 to X09) were rebuilt.
 
 - The response lengths in X02-002 and the ratios in X05-003, X07-003 and X08-003 are computed and checked in CI.
 - Cloud audit, EDR and SIEM records are synthetic; no product export was used.
+
+## 2026-12-25 practical scenarios, twentieth batch
+
+AI authored. The last nine short items (XPL EX01 to EX08) were rebuilt. No EL3 to EL5 item has a scenario under 300 characters now.
+
+- hidepid visibility, argument boundaries, find -mtime, and the uid of shells opened from sudo vim and sudoedit were checked on Linux.
+- macOS behaviour (unified log, TCC, Gatekeeper, SIP) rests on vendor documents; nothing was run on a Mac.
