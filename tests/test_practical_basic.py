@@ -3,6 +3,7 @@ import importlib
 import re
 import sqlite3
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 from cyberbench.dataset_cli import load_records
@@ -46,6 +47,14 @@ class PracticalBasicTests(unittest.TestCase):
         view=self.python("WAF-W23-001")["view"]
         self.assertEqual([view(con,"1"),view(con,"2"),view(con,"9 OR 1=1")],[(1,"a"),None,None])
         con.close()
+    def test_log_filter_without_shell(self):
+        save=self.python("XPL-EX02-001")["save_errors"]
+        with tempfile.TemporaryDirectory() as folder:
+            source,target=Path(folder,"app.log"),Path(folder,"result.txt")
+            source.write_text("ok\nan error\n",encoding="utf-8")
+            self.assertTrue(save("app",target,{"app":source}))
+            self.assertEqual(target.read_text(encoding="utf-8"),"an error\n")
+            self.assertFalse(save("app; id",target,{"app":source}))
 
 if __name__=="__main__":
     unittest.main()
