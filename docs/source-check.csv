@@ -673,6 +673,7 @@ PS-WSMPROV,MS-PSREMOTE,page reader,본문,https://learn.microsoft.com/en-us/trai
 PS7-LOG,MS-PS7LOG,official repository,Enabling Script Block Logging,https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_logging_windows?view=powershell-7.5
 PSRL-HIST,MS-PSRLOPT,official repository,-HistorySavePath,https://learn.microsoft.com/en-us/powershell/module/psreadline/set-psreadlineoption
 PW-SALT,SP800-63B,official repository,3.1.1.2,https://pages.nist.gov/800-63-4/sp800-63b.html
+PWSH-ALIAS,MS-PWSH,official repository,"Parameters, -EncodedCommand",https://github.com/MicrosoftDocs/PowerShell-Docs/blob/main/reference/7.4/Microsoft.PowerShell.Core/About/about_Pwsh.md
 PY-C,PY-CMDLINE,page reader,-c,https://docs.python.org/3/using/cmdline.html
 PY-M,PY-CMDLINE,page reader,-m,https://docs.python.org/3/using/cmdline.html
 PY-REDIRECT,PY-37NEW,official repository,Notable changes in Python 3.7.2,https://docs.python.org/3/whatsnew/3.7.html
@@ -738,6 +739,7 @@ SIGMA-FP,SIGMA-RULES,official repository,falsepositives,https://sigmahq.io/docs/
 SIGMA-LEVEL,SIGMA-RULES,official repository,level,https://sigmahq.io/docs/basics/rules.html
 SIGMA-LOGSOURCE,SIGMA-RULES,official repository,logsource,https://sigmahq.io/docs/basics/rules.html
 SIGMA-MAP,PYSIGMA-PIPE,official repository,Processing Pipelines,https://sigmahq-pysigma.readthedocs.io/en/v1.0.0/_sources/Processing_Pipelines.rst.txt
+SIGMA-RECASE,SIGMA-MODS,official repository,"Regular Expression, re",https://github.com/SigmaHQ/sigma-specification/blob/main/specification/sigma-appendix-modifiers.md
 SIGN-PUBLISHER,MS-AUTHENTICODE,official repository,Overview,https://learn.microsoft.com/en-us/windows-hardware/drivers/install/authenticode
 SIGN-TIME,MS-TIMESTAMP,official repository,About Cryptographic Time Stamping,https://learn.microsoft.com/en-us/windows/win32/seccrypto/time-stamping-authenticode-signatures
 SIP-DENY,APL-SIP,page reader,"File System Protections, 1번째 문단",https://developer.apple.com/library/archive/documentation/Security/Conceptual/System_Integrity_Protection_Guide/FileSystemProtections/FileSystemProtections.html
