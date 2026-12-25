@@ -215,3 +215,12 @@ AI authored. The remaining 424 items now have a trace, so all 514 items do: 3,22
 - 82 items list 87 gaps, that is, sentences without a public source. In EDR the main ones are boot order (smss.exe, wininit.exe), critical process behaviour, events 7000 and 7009, StartupApproved, the Prefetch file delay, modified time after a copy, NTLM fallback conditions and SentinelOne features.
 - No reference answer was reworded in this batch: no conflict with a quoted source was found. This comparison was made by the same AI that wrote the answers, so it is not an independent review.
 - Review first: S1-* quotes (reseller page), WAF-W40-003 and WAF-W40-004 (legal), macOS items XPL-EX07-001, XPL-EX07-002 and XPL-EX08-001.
+
+## 2026-12-25 second search for the 87 gaps
+
+AI authored. 80 quotes were added, 878 in total, and the gaps fell from 87 to 24. 33 of the new quotes match downloaded source text, 47 come from a page reader or a search excerpt.
+
+- The 24 that remain are limits, not missing sources: author judgement (reports, closing criteria), behaviour that depends on product or version, legal review, and three claims that rest on weaker sources (BAM, StartupApproved, SentinelOne Rollback order).
+- Ten answers were changed. EDR-E03-002 said only that ending winlogon.exe logs the user off, but Microsoft lists it as a critical process, so the answer and its rubric now say so. EDR-E14-002 now limits the IP address case to default settings. EDR-E30-003 no longer gives an entropy threshold for compressed formats. COM-C05-002, XDM-X02-002, XPL-EX08-001, XPL-EX09-002, REL-R05-001, REL-R08-001 and EDR-E21-002 were narrowed or made more precise.
+- SentinelOne Kill, Quarantine, Remediate and Rollback, Storyline and Deep Visibility now cite SentinelOne pages. Only the condition that Remediate must succeed before Rollback still rests on a reseller page.
+- Weaker sources in this batch: an archived copy of KB 299648, a Windows CE command list for dir and del, forum answers by Apple support staff, and forensic blogs.
