@@ -325,3 +325,11 @@ AI authored. Thirteen short common-foundation items (C01 to C08) were rebuilt wi
 
 - PostgreSQL 16 confirmed the reduced grants in C01-004, NGINX the addresses in C03-002 before and after the change, and OpenSSL 3 the four chain results in C05-002. The hash migration code in C07-003 runs in CI.
 - The remaining items are record-matching or arithmetic tasks. No person or model has attempted them.
+
+## 2026-12-25 practical scenarios, tenth batch
+
+AI authored. Thirteen short common items (C09 to C15) were rebuilt.
+
+- Running the C09-004 conversion showed that the previous scenario was wrong: two of the six bytes form a valid UTF-8 character and survive. The new scenario uses the executed result.
+- The answer code in C09-004 and C11-003 and the detection rule in C14-002 run in CI.
+- Judge cases that use C11-003 and C15-002 were rewritten for the new criteria. The labels are AI authored and still need human review.
