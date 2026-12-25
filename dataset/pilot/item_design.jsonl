@@ -31,7 +31,7 @@
 {"item_id": "WAF-W37-001", "verdict": "mixed"}
 {"item_id": "WAF-W37-002", "verdict": "refuted"}
 {"item_id": "WAF-W37-003", "verdict": "confirmed"}
-{"item_id": "WAF-W37-004", "verdict": "mixed"}
+{"item_id": "WAF-W37-004", "verdict": "confirmed"}
 {"item_id":"WAF-W16-001","verdict":"concept"}
 {"item_id": "WAF-W16-002", "verdict": "refuted"}
 {"item_id": "WAF-W16-003", "verdict": "mixed"}
@@ -62,21 +62,21 @@
 {"item_id":"WAF-W32-001","verdict":"concept"}
 {"item_id":"WAF-W32-002","verdict":"confirmed"}
 {"item_id":"WAF-W32-003","verdict":"confirmed"}
-{"item_id":"WAF-W32-004","verdict":"insufficient"}
+{"item_id": "WAF-W32-004", "verdict": "confirmed"}
 {"item_id":"WAF-W33-001","verdict":"mixed"}
 {"item_id":"WAF-W33-002","verdict":"mixed"}
-{"item_id":"WAF-W33-003","verdict":"mixed"}
+{"item_id": "WAF-W33-003", "verdict": "refuted"}
 {"item_id":"WAF-W33-004","verdict":"mixed"}
-{"item_id":"WAF-W34-001","verdict":"refuted"}
+{"item_id": "WAF-W34-001", "verdict": "mixed"}
 {"item_id":"WAF-W34-002","verdict":"refuted"}
 {"item_id":"WAF-W34-003","verdict":"mixed"}
 {"item_id":"WAF-W35-001","verdict":"concept"}
-{"item_id":"WAF-W35-002","verdict":"confirmed"}
-{"item_id":"WAF-W35-003","verdict":"insufficient"}
-{"item_id":"WAF-W35-004","verdict":"confirmed"}
+{"item_id": "WAF-W35-002", "verdict": "refuted"}
+{"item_id": "WAF-W35-003", "verdict": "mixed"}
+{"item_id": "WAF-W35-004", "verdict": "refuted"}
 {"item_id":"WAF-W38-001","verdict":"concept"}
 {"item_id":"WAF-W38-002","verdict":"mixed"}
-{"item_id":"WAF-W38-003","verdict":"insufficient"}
+{"item_id": "WAF-W38-003", "verdict": "mixed"}
 {"item_id":"WAF-W38-004","verdict":"mixed"}
 {"item_id":"WAF-W40-001","verdict":"confirmed"}
 {"item_id":"WAF-W40-002","verdict":"refuted"}

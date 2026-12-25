@@ -354,3 +354,10 @@ AI authored. Ten short WAF items (W16 to W28) were rebuilt.
 
 - Jinja2, Pillow and a two-thread run confirmed W24-002, W28-002 and W22-003. The session check in W16-002 and the masking code in W22-002 run in CI. The Pillow code is not run in CI.
 - No person or model has attempted these items.
+
+## 2026-12-25 practical scenarios, fourteenth batch
+
+AI authored. The last ten short WAF items (W32 to W38) were rebuilt.
+
+- ModSecurity 2.9.7 confirmed that DetectionOnly answers normally while logging the match, and that a gzip body hides the test pattern. AWS WAF was not run; W35-002 follows its documentation.
+- Scores, sampling figures and the bounded inflate code are checked in CI.
