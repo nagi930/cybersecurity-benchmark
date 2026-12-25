@@ -271,3 +271,11 @@ AI authored. Ten early WAF items were rebuilt: W11-001 to 005 (proxies and cache
 - NGINX did not apply `stale-if-error` to a 503 from the origin, only to a refused connection. W11-003 therefore states how its CDN treats errors.
 - `tests/test_practical_02.py` runs the code and policy printed in the answers of W11-001, W11-004, W15-002 and W15-005.
 - No new source was needed. No person or model has attempted the items yet.
+
+## 2026-12-25 practical scenarios, third batch
+
+AI authored. Eight early WAF items were rebuilt: W12-001 to 004 (request handling) and W13-001, 002, 003 and 005 (databases).
+
+- Records and answers come from real runs of Flask 3.1, Pydantic 2, Go `encoding/json` and PostgreSQL 16. The code in the answers was executed: middleware, order model, gateway, route test, reward batch, search function and `find_posts`.
+- `tests/test_practical_03.py` checks the facts in CI. The Flask and Pydantic replays run only where those packages are installed; Go and PostgreSQL runs were done by hand.
+- No new source was needed. No person or model has attempted the items yet.
