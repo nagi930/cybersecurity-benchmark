@@ -56,3 +56,13 @@ EDR-E38-004,C07,removed,ATT-DGA,,시나리오만으로 정해지는 문장
 COM-C16-004,C06,removed,N53-CM3,,시나리오만으로 정해지는 문장
 EDR-E39-003,C01,removed,HX-SNAPSHOT,,시나리오만으로 정해지는 문장
 EDR-E39-003,C02,removed,HX-SNAPSHOT,,시나리오만으로 정해지는 문장
+EDR-E08-003,C07,replaced,CSF-PROV,ADS-FATLOST ADS-MAILLOST,기술 설명에 일반 지침만 인용함
+COM-C04-004,C04,added,,HTML-DNSPRE,기술 설명에 일반 지침만 인용함
+EDR-E15-004,C04,added,,W4769-DC,기술 설명에 일반 지침만 인용함
+EDR-E34-001,C05,added,,PF-EIGHT PF-COUNT,기술 설명에 일반 지침만 인용함
+EDR-E38-003,C07,replaced,CSF-BACKUPOK,S1-ROLL2,기술 설명에 일반 지침만 인용함
+COM-C17-002,C02,added,,TIME-ORDER,기술 설명에 일반 지침만 인용함
+XPL-EX06-002,C03,removed,ICD-ALTERNATIVES,,시나리오만으로 정해지는 문장
+EDR-E40-003,C04,removed,ICD-SEPARATE,,시나리오만으로 정해지는 문장
+EDR-E31-004,C01,removed,CSF-RECORD,,시나리오만으로 정해지는 문장
+EDR-E36-001,C06,removed,CSF-MAG,,시나리오만으로 정해지는 문장

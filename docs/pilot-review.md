@@ -250,3 +250,5 @@ AI authored. Every claim with an outside source was read next to the statements 
 - 21 quotes were added and 4 unused ones removed, 899 in total. Seven evidence statements that were still in English were translated.
 - No answer or rubric text changed. The sentences were judged correct; the link to the source was wrong or thin.
 - Limit: the reviewer is the same AI that wrote the links and read the paraphrased statements, not each full source page. A person should sample the result.
+
+Second pass the same day: the remaining claims that combine general guidance with scenario records were read too, so all 2,644 have now been read. Ten more changed, mostly technical statements that cited only general guidance. The log now holds 67 changes in 59 items, and 902 quotes are recorded. In most of these claims the scenario decides the answer and the guidance only states the principle of judgement.
