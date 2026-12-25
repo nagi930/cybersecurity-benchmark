@@ -15,10 +15,12 @@ API8-CONFIG,OWASP-API-2023,official repository,API8:2023,https://api-security.ow
 API9-INVENTORY,OWASP-API-2023,official repository,API9:2023,https://api-security.owasp.org/editions/2023/en/0x11-t10/
 ATT-ALTPROTO,ATTACK-T1048,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1048/
 ATT-ARCHIVE,ATTACK-T1560-001,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1560/001/
+ATT-ARCHIVE2,ATTACK-T1560-001,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1560/001/
 ATT-AVEXCL,ATTACK-T1564-012,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1564/012/
 ATT-B64,ATTACK-T1132-001,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1132/001/
 ATT-CERTBUY,ATTACK-T1588-003,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1588/003/
 ATT-CLOUDACCT,ATTACK-T1136-003,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1136/003/
+ATT-CLOUDEX,ATTACK-T1567-002,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1567/002/
 ATT-CODESIGN,ATTACK-T1553-002,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1553/002/
 ATT-COOKIE,ATTACK-T1539,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1539/
 ATT-COOKIEMFA,ATTACK-T1550-004,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1550/004/
@@ -28,9 +30,11 @@ ATT-DGA,ATTACK-T1568-002,ATT&CK STIX data,"Description, 1번째 문단",https://
 ATT-ENCCH,ATTACK-T1573,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1573/
 ATT-ENCRYPT,ATTACK-T1486,ATT&CK STIX data,Description,https://attack.mitre.org/techniques/T1486/
 ATT-EXFILC2,ATTACK-T1041,ATT&CK STIX data,Description,https://attack.mitre.org/techniques/T1041/
+ATT-FILEDEL,ATTACK-T1070-004,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1070/004/
 ATT-FINTHEFT,ATTACK-T1657,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1657/
 ATT-FWDRULE,ATTACK-T1114-003,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1114/003/
 ATT-FWDRULE2,ATTACK-T1114-003,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1114/003/
+ATT-HIJACK,ATTACK-T1496,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1496/
 ATT-HOLLOW,ATTACK-T1055-012,ATT&CK STIX data,Description,https://attack.mitre.org/techniques/T1055/012/
 ATT-LAGENT,ATTACK-T1543-001,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1543/001/
 ATT-LDAEMON,ATTACK-T1543-004,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1543/004/
@@ -63,6 +67,7 @@ ATT-TACTIC,ATTACK-FAQ,page reader,Tactics,https://attack.mitre.org/resources/faq
 ATT-TECHNIQUE,ATTACK-FAQ,page reader,Techniques,https://attack.mitre.org/resources/faq/
 ATT-TIMER,ATTACK-T1053-006,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1053/006/
 ATT-TIMESTOMP,ATTACK-T1070-006,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1070/006/
+ATT-USB,ATTACK-T1052-001,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1052/001/
 ATT-USEREX,ATTACK-T1204,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1204/
 ATT-USEREXEC,ATTACK-T1204-002,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1204/002/
 ATT-USEREXEC2,ATTACK-T1204-002,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1204/002/
@@ -134,12 +139,18 @@ CS-SEVERITY,CS-DETECTS,official repository,max_severity,https://developer.crowds
 CS-SHOWUI,CS-ALERTS,official repository,show_in_ui,https://developer.crowdstrike.com/api-reference/collections/alerts/
 CS-TARGETPID,PANTHER-FDR,page reader,TargetProcessId,https://docs.panther.com/data-onboarding/supported-logs/crowdstrike/falcon-data-replicator
 CS-VPATCH,OWASP-CS-VIRTUAL-PATCHING,official repository,Definition: Virtual Patching,https://cheatsheetseries.owasp.org/cheatsheets/Virtual_Patching_Cheat_Sheet.html
+CSF-ASSETPRI,NIST-CSF2,official repository,"ID.AM-05, 하위 범주 문장",https://www.nist.gov/cyberframework
+CSF-BACKUPOK,NIST-CSF2,official repository,"RC.RP-03, 구현 예시 1번",https://www.nist.gov/cyberframework
 CSF-BALANCE,NIST-CSF2,official repository,"RS.MA-03, 구현 예시 3번",https://www.nist.gov/cyberframework
 CSF-CONTAIN,NIST-CSF2,official repository,"RS.MI-01, 하위 범주 문장",https://www.nist.gov/cyberframework
 CSF-CORR,NIST-CSF2,official repository,"DE.AE-03, 하위 범주 문장",https://www.nist.gov/cyberframework
 CSF-DE,NIST-CSF2,official repository,"DETECT (DE), 기능 설명",https://www.nist.gov/cyberframework
+CSF-DECLARE,NIST-CSF2,official repository,"DE.AE-08, 하위 범주 문장",https://www.nist.gov/cyberframework
+CSF-DISRUPT,NIST-CSF2,official repository,"RS.MA-05, 구현 예시 2번",https://www.nist.gov/cyberframework
+CSF-ENDCRIT,NIST-CSF2,official repository,"RC.RP-06, 구현 예시 2번",https://www.nist.gov/cyberframework
 CSF-ERAD,NIST-CSF2,official repository,"RS.MI-02, 하위 범주 문장",https://www.nist.gov/cyberframework
 CSF-INV,NIST-CSF2,official repository,"ID.AM-01, 구현 예시 1번",https://www.nist.gov/cyberframework
+CSF-LEADERS,NIST-CSF2,official repository,"RS.CO-03, 구현 예시 4번",https://www.nist.gov/cyberframework
 CSF-MAG,NIST-CSF2,official repository,"RS.AN-08, 하위 범주 문장",https://www.nist.gov/cyberframework
 CSF-NOTIFY,NIST-CSF2,official repository,"RS.CO-02, 하위 범주 문장",https://www.nist.gov/cyberframework
 CSF-PR,NIST-CSF2,official repository,"PROTECT (PR), 기능 설명",https://www.nist.gov/cyberframework
@@ -152,6 +163,7 @@ CSF-ROOT,NIST-CSF2,official repository,"RS.AN-03, 하위 범주 문장",https://
 CSF-RS,NIST-CSF2,official repository,"RESPOND (RS), 기능 설명",https://www.nist.gov/cyberframework
 CSF-SCOPE,NIST-CSF2,official repository,"RS.AN-08, 구현 예시 1번",https://www.nist.gov/cyberframework
 CSF-SEQ,NIST-CSF2,official repository,"RS.AN-03, 구현 예시 1번",https://www.nist.gov/cyberframework
+CSF-STATUS,NIST-CSF2,official repository,"RS.MA-04, 구현 예시 1번",https://www.nist.gov/cyberframework
 CSP-MODE,W3C-CSP3,official repository,3.2,https://www.w3.org/TR/CSP3/
 CVE-ID,CVE-GLOSSARY,official repository,CVE Identifier (CVE ID),https://www.cve.org/ResourcesSupport/Glossary?activeTerm=glossaryCVEID
 CVSS-SEVERITY,CVSS4-GUIDE,page reader,Changes in CVSS Version 4.0,https://www.first.org/cvss/v4-0/user-guide
@@ -212,7 +224,9 @@ EPOCH-UTC,MAN-TIME2,official repository,"DESCRIPTION, 1번째 문단",https://ma
 EPSS-30,CERT-EPSS,page reader,EPSS Data and Outputs,https://sei.cmu.edu/blog/probably-dont-rely-on-epss-yet/
 ES-RESP,APL-ESPROCESS,page reader,"es_process_t, responsible_audit_token",https://developer.apple.com/documentation/endpointsecurity/es_process_t
 ES-TEAMID,APL-ESPROCESS,page reader,"es_process_t, team_id",https://developer.apple.com/documentation/endpointsecurity/es_process_t
+EVID-HASH,RFC3227,RFC text,3.2 Collection Steps,https://www.rfc-editor.org/rfc/rfc3227.html#section-3.2
 FETCH-CORS,WHATWG-FETCH,official repository,3.3.1 General,https://fetch.spec.whatwg.org/
+FILTER-REMOVE,RFC5475,RFC text,1 Introduction,https://www.rfc-editor.org/rfc/rfc5475.html#section-1
 FP-DEF,NIST-IDSTEST,page reader,False alarms,https://csrc.nist.gov/files/pubs/shared/itlb/itlbul2003-07.pdf
 FP-ENV,NIST-IDSTEST,page reader,False alarms 절,https://csrc.nist.gov/files/pubs/shared/itlb/itlbul2003-07.pdf
 GAI-CITE,NIST-AI600,page reader,"2.2 Confabulation, 7쪽",https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf
@@ -225,16 +239,20 @@ GL-ASYM,RFC4949,RFC text,"4 Definitions, ""asymmetric cryptography""",https://ww
 GL-AUTHN,RFC4949,RFC text,"4 Definitions, ""authentication""",https://www.rfc-editor.org/rfc/rfc4949.html#section-4
 GL-AUTHZ,RFC4949,RFC text,"4 Definitions, ""authorization""",https://www.rfc-editor.org/rfc/rfc4949.html#section-4
 GL-AVAIL,RFC4949,RFC text,"4 Definitions, ""availability""",https://www.rfc-editor.org/rfc/rfc4949.html#section-4
+GL-COMPROMISE,RFC4949,RFC text,"4 Definitions, ""security compromise""",https://www.rfc-editor.org/rfc/rfc4949.html#section-4
 GL-CONF,RFC4949,RFC text,"4 Definitions, ""data confidentiality""",https://www.rfc-editor.org/rfc/rfc4949.html#section-4
 GL-ENC,RFC4949,RFC text,"4 Definitions, ""encryption""",https://www.rfc-editor.org/rfc/rfc4949.html#section-4
+GL-EVENT,RFC4949,RFC text,"4 Definitions, ""security event""",https://www.rfc-editor.org/rfc/rfc4949.html#section-4
 GL-HASH,RFC4949,RFC text,"4 Definitions, ""hash function""",https://www.rfc-editor.org/rfc/rfc4949.html#section-4
 GL-ID,RFC4949,RFC text,"4 Definitions, ""intrusion detection""",https://www.rfc-editor.org/rfc/rfc4949.html#section-4
 GL-INTEG,RFC4949,RFC text,"4 Definitions, ""data integrity""",https://www.rfc-editor.org/rfc/rfc4949.html#section-4
+GL-MALLOGIC,RFC4949,RFC text,"4 Definitions, ""malicious logic""",https://www.rfc-editor.org/rfc/rfc4949.html#section-4
 GL-MISUSE,RFC4949,RFC text,"4 Definitions, ""misuse detection""",https://www.rfc-editor.org/rfc/rfc4949.html#section-4
 GL-SELFSIGN,RFC4949,RFC text,"4 Definitions, ""self-signed certificate""",https://www.rfc-editor.org/rfc/rfc4949.html#section-4
 GL-SIGN,RFC4949,RFC text,"4 Definitions, ""digital signature""",https://www.rfc-editor.org/rfc/rfc4949.html#section-4
 GL-SYM,RFC4949,RFC text,"4 Definitions, ""symmetric cryptography""",https://www.rfc-editor.org/rfc/rfc4949.html#section-4
 GL-THREAT,RFC4949,RFC text,"4 Definitions, ""threat""",https://www.rfc-editor.org/rfc/rfc4949.html#section-4
+GL-VIOLATION,RFC4949,RFC text,"4 Definitions, ""security violation""",https://www.rfc-editor.org/rfc/rfc4949.html#section-4
 GOOGLEBOT-VERIFY,GOOGLE-CRAWLER,page reader,Use command line tools,https://developers.google.com/crawling/docs/crawlers-fetchers/verify-google-requests
 GP-ORDER,MS-GPPROC,official repository,Processing order,https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-processing
 GP-REFRESH,MS-GPPROC,official repository,Refresh interval,https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-processing
@@ -323,6 +341,7 @@ N53-AU3,NIST-80053,official repository,"AU-3 Content of Audit Records, 통제 �
 N53-AU5,NIST-80053,official repository,"AU-5 Response to Audit Logging Process Failures, 해설 1번째 문장",https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
 N53-AU63,NIST-80053,official repository,"AU-6(3) Correlate Audit Record Repositories, 통제 문장",https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
 N53-AU8,NIST-80053,official repository,"AU-8 Time Stamps, 통제 문장 b항",https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
+N53-AU9,NIST-80053,official repository,"AU-9 Protection of Audit Information, 통제 문장 a항",https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
 N53-BOUND,NIST-80053,official repository,"SC-7 Boundary Protection, 통제 문장 a항",https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
 N53-CA7,NIST-80053,official repository,"CA-7 Continuous Monitoring, 통제 문장 b항",https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
 N53-CM3,NIST-80053,official repository,"CM-3 Configuration Change Control, 통제 문장 b항",https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
@@ -419,6 +438,7 @@ S1-MITSTATUS,S1-THREATPARAM,community repository,mitigationStatuses,https://cele
 S1-REMEDIATE,GUARDZ-S1,page reader,Mitigation actions,https://support.guardz.com/en/articles/10823885-mitigation-and-threat-actions
 S1-ROLLBACK,GUARDZ-S1,page reader,Mitigation actions,https://support.guardz.com/en/articles/10823885-mitigation-and-threat-actions
 S1-VERDICT,S1-THREATPARAM,community repository,analystVerdicts,https://celerium.github.io/SentinelOne-PowerShellWrapper/site/Threats/Get-SentinelOneThreats.html
+SAMPLE-EST,RFC5475,RFC text,1 Introduction,https://www.rfc-editor.org/rfc/rfc5475.html#section-1
 SD-ORTHO,SD-SYSTEMCTL,packaged manual page,enable 명령 설명,https://www.freedesktop.org/software/systemd/man/255/systemctl.html
 SD-PERSIST,SD-TIMER,packaged manual page,Persistent= 설명,https://www.freedesktop.org/software/systemd/man/255/systemd.timer.html
 SECRET-REVOKE,OWASP-SECRETS,official repository,"2.7 Secret Lifecycle, Revocation 항목",https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html
