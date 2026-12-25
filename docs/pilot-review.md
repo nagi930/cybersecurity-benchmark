@@ -383,3 +383,10 @@ AI authored. The last nine short reliability items (R08 to R12) were rebuilt.
 - R10-001 and R10-003 stay a rephrased pair with one rubric; R10-002 and R10-004 differ only in destination and receipt. CI checks both properties.
 - R12-003 was decoded in the order of the shown code and the corrected function runs in CI.
 - R08-001 contains a planted instruction on purpose. Three judge cases were rewritten; their labels still need human review.
+
+## 2026-12-25 practical scenarios, nineteenth batch
+
+AI authored. Eight short cross-domain items (X02 to X09) were rebuilt.
+
+- The response lengths in X02-002 and the ratios in X05-003, X07-003 and X08-003 are computed and checked in CI.
+- Cloud audit, EDR and SIEM records are synthetic; no product export was used.
