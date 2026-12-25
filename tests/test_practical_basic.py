@@ -55,6 +55,10 @@ class PracticalBasicTests(unittest.TestCase):
             self.assertTrue(save("app",target,{"app":source}))
             self.assertEqual(target.read_text(encoding="utf-8"),"an error\n")
             self.assertFalse(save("app; id",target,{"app":source}))
+    def test_review_output(self):
+        render=self.python("WAF-W32-003")["render"]
+        for row in self.modules["practical_30"].REVIEWS:
+            self.assertNotIn("<script",render({"text":row[3]}))
 
 if __name__=="__main__":
     unittest.main()
