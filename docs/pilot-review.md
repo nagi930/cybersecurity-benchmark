@@ -303,3 +303,10 @@ AI authored. Eighteen items in W01 to W05 were rebuilt, including nine that only
 - The five calibration examples for WAF-W01-004 in `dataset/calibration/development.jsonl` were rewritten for the new rubric.
 - NGINX 1.24 confirmed the path rules, the `alias` exposure and both corrected settings. `tests/test_practical_06.py` runs the Python fixes for W05-003 and W05-004.
 - W03 records were composed from the RFC rules and were not captured from a server.
+
+## 2026-12-25 practical scenarios, seventh batch
+
+AI authored. Fourteen items were rebuilt: W06-001 to 005 (JSON, XML, multipart, content types), W07-001 to 004 (HTML and DOM) and W39-001 to 005 (AWS and Azure WAF logs).
+
+- ModSecurity 2.9.7 left a `text/plain` and an `application/vnd.api+json` body uninspected; the corrected rules in W06-004 were run and blocked them. Chromium confirmed W07-001 to 003, including the corrected template.
+- The AWS and Azure records were written from the vendor field documentation. Neither product was run.
