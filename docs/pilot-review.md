@@ -310,3 +310,11 @@ AI authored. Fourteen items were rebuilt: W06-001 to 005 (JSON, XML, multipart, 
 
 - ModSecurity 2.9.7 left a `text/plain` and an `application/vnd.api+json` body uninspected; the corrected rules in W06-004 were run and blocked them. Chromium confirmed W07-001 to 003, including the corrected template.
 - The AWS and Azure records were written from the vendor field documentation. Neither product was run.
+
+## 2026-12-25 practical scenarios, eighth batch
+
+AI authored. The eleven W08 items (script execution, client state, client and server boundary) were rebuilt. This completes the 75 early WAF items.
+
+- Chromium confirmed W08-001, 003, 006, 008, 009 and 011: which insertions run, that a fragment is not sent, enforce and report-only policies side by side, storage copying on `window.open`, the six transfer paths before and after the policy change, and rejection of the altered script.
+- W08-002, 005, 007 and 010 are record-matching items. The corrected code in W08-004 and 010 runs in CI.
+- No person or model has attempted these items.
