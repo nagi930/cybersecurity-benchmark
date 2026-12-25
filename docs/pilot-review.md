@@ -340,3 +340,10 @@ AI authored. Thirteen short common items (C15 to C20) were rebuilt.
 
 - SQLite confirmed the wrong and corrected queries in C16-002 and C16-003; both run in CI. The sampling error and the chance of an empty sample in C19-002 are computed.
 - Eight judge cases that use C16-002 were rewritten for the new criteria. The labels still need human review.
+
+## 2026-12-25 practical scenarios, twelfth batch
+
+AI authored. Twelve short common items (C21 to C25) were rebuilt. This completes the 51 short EL3 to EL5 common items.
+
+- These items match records and do arithmetic; nothing was executed in a lab. The published figures (missing lines, rates, covered days, sizes) are checked in CI.
+- C25-003 cites the 72-hour notice period from the decree. When the clock starts and whether a report is due are left to legal review.

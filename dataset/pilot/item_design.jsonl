@@ -327,26 +327,26 @@
 {"item_id": "COM-C20-004", "verdict": "mixed"}
 {"item_id":"COM-C21-001","verdict":"concept"}
 {"item_id":"COM-C21-002","verdict":"mixed"}
-{"item_id":"COM-C21-003","verdict":"refuted"}
+{"item_id": "COM-C21-003", "verdict": "insufficient"}
 {"item_id":"COM-C21-004","verdict":"mixed"}
 {"item_id":"COM-C21-005","verdict":"insufficient"}
 {"item_id":"COM-C22-001","verdict":"refuted"}
 {"item_id":"COM-C22-002","verdict":"insufficient"}
 {"item_id":"COM-C22-003","verdict":"mixed"}
 {"item_id":"COM-C22-004","verdict":"concept"}
-{"item_id":"COM-C23-001","verdict":"mixed"}
+{"item_id": "COM-C23-001", "verdict": "refuted"}
 {"item_id":"COM-C23-002","verdict":"concept"}
 {"item_id":"COM-C23-003","verdict":"mixed"}
-{"item_id":"COM-C23-004","verdict":"refuted"}
+{"item_id": "COM-C23-004", "verdict": "insufficient"}
 {"item_id":"COM-C23-005","verdict":"mixed"}
 {"item_id":"COM-C24-001","verdict":"concept"}
-{"item_id":"COM-C24-002","verdict":"mixed"}
+{"item_id": "COM-C24-002", "verdict": "refuted"}
 {"item_id":"COM-C24-003","verdict":"mixed"}
 {"item_id":"COM-C24-004","verdict":"mixed"}
 {"item_id":"COM-C25-001","verdict":"concept"}
 {"item_id":"COM-C25-002","verdict":"mixed"}
 {"item_id":"COM-C25-003","verdict":"insufficient"}
-{"item_id":"COM-C25-004","verdict":"mixed"}
+{"item_id": "COM-C25-004", "verdict": "refuted"}
 {"item_id":"XDM-X01-001","verdict":"confirmed"}
 {"item_id":"XDM-X01-002","verdict":"mixed"}
 {"item_id":"XDM-X01-003","verdict":"mixed"}
