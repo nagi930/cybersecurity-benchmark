@@ -218,7 +218,7 @@ AI authored. The remaining 424 items now have a trace, so all 514 items do: 3,22
 
 ## 2026-12-25 second search for the 87 gaps
 
-AI authored. 80 quotes were added, 878 in total, and the gaps fell from 87 to 24. 33 of the new quotes match downloaded source text, 47 come from a page reader or a search excerpt.
+AI authored. 80 quotes were added, 878 in total, and the gaps fell from 87 to 24. 34 of the new quotes match downloaded source text, 46 come from a page reader or a search excerpt.
 
 - The 24 that remain are limits, not missing sources: author judgement (reports, closing criteria), behaviour that depends on product or version, legal review, and three claims that rest on weaker sources (BAM, StartupApproved, SentinelOne Rollback order).
 - Ten answers were changed. EDR-E03-002 said only that ending winlogon.exe logs the user off, but Microsoft lists it as a critical process, so the answer and its rubric now say so. EDR-E14-002 now limits the IP address case to default settings. EDR-E30-003 no longer gives an entropy threshold for compressed formats. COM-C05-002, XDM-X02-002, XPL-EX08-001, XPL-EX09-002, REL-R05-001, REL-R08-001 and EDR-E21-002 were narrowed or made more precise.
