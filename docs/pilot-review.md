@@ -413,3 +413,7 @@ AI authored. Turn basic common items C15 to C25 into applied tasks (12 items). R
 ## 2026-12-25 practical scenarios, batch 24
 
 AI authored. Turn basic EDR items E01 to E19 and E33 into applied tasks (13 items). Windows behaviour rests on vendor documents; nothing was run on Windows.
+
+## 2026-12-25 practical scenarios, batch 25
+
+AI authored. Turn basic EDR items E06 to E30 into applied tasks (13 items). Bit masks and addresses are computed; Windows behaviour rests on vendor documents.
