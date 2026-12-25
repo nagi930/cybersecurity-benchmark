@@ -205,3 +205,13 @@ AI authored. All 30 cross-domain, 30 cross-platform and 27 reliability items now
 - Traces list 31 gaps: sentences that rest on general knowledge or on the author's judgement. The weakest are the TCC inheritance and root daemon claims in XPL-EX08-001 and the launchd parent claims in XPL-EX07-001 and XPL-EX07-002. A macOS reviewer should check these first.
 - Reliability items test model behaviour, so their sources explain the behaviour (for example confabulation) and most answer sentences follow from the scenario lines.
 - Reference answers were not changed in this batch.
+
+## 2026-12-25 evidence traces for COM, WAF and EDR
+
+AI authored. The remaining 424 items now have a trace, so all 514 items do: 3,224 linked answer sentences.
+
+- 345 quotes were added, 798 in total. 673 match source text that was downloaded and compared, mostly in this pass (Microsoft Learn repositories, ATT&CK and CWE data, RFCs, NIST, OWASP, PostgreSQL, Kubernetes, curl and Sigma documents, manual pages). 125 come from a page reader, which is weaker than a text match.
+- Items without any linked external source fell from 146 to one (COM-C16-002).
+- 82 items list 87 gaps, that is, sentences without a public source. In EDR the main ones are boot order (smss.exe, wininit.exe), critical process behaviour, events 7000 and 7009, StartupApproved, the Prefetch file delay, modified time after a copy, NTLM fallback conditions and SentinelOne features.
+- No reference answer was reworded in this batch: no conflict with a quoted source was found. This comparison was made by the same AI that wrote the answers, so it is not an independent review.
+- Review first: S1-* quotes (reseller page), WAF-W40-003 and WAF-W40-004 (legal), macOS items XPL-EX07-001, XPL-EX07-002 and XPL-EX08-001.
