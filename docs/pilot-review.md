@@ -295,3 +295,11 @@ AI authored. The five W09 items (same-origin policy, CORS, CSP, violation report
 
 - The enforced policy in W09-003 blocked only three of the listed events; a JSONP endpoint and an injected `base` element still ran attacker code.
 - `tests/test_practical_05.py` runs the CORS fixes; the Flask parts are skipped in CI, where Flask is not installed. The browser runs were done by hand.
+
+## 2026-12-25 practical scenarios, sixth batch
+
+AI authored. Eighteen items in W01 to W05 were rebuilt, including nine that only asked for definitions. The user decided that all 13 early EL1 and EL2 items become applied questions.
+
+- The five calibration examples for WAF-W01-004 in `dataset/calibration/development.jsonl` were rewritten for the new rubric.
+- NGINX 1.24 confirmed the path rules, the `alias` exposure and both corrected settings. `tests/test_practical_06.py` runs the Python fixes for W05-003 and W05-004.
+- W03 records were composed from the RFC rules and were not captured from a server.
