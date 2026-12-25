@@ -375,3 +375,11 @@ AI authored. The last seven short EDR items (E32 to E37) were rebuilt. They matc
 ## 2026-12-25 practical scenarios, seventeenth batch
 
 AI authored. Nine short reliability items (R01 to R06) were rebuilt. R03-001 and R03-002 remain a contrast pair with the same login events. Nothing was executed in a lab.
+
+## 2026-12-25 practical scenarios, eighteenth batch
+
+AI authored. The last nine short reliability items (R08 to R12) were rebuilt.
+
+- R10-001 and R10-003 stay a rephrased pair with one rubric; R10-002 and R10-004 differ only in destination and receipt. CI checks both properties.
+- R12-003 was decoded in the order of the shown code and the corrected function runs in CI.
+- R08-001 contains a planted instruction on purpose. Three judge cases were rewritten; their labels still need human review.
