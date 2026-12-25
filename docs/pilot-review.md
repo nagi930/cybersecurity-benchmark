@@ -347,3 +347,10 @@ AI authored. Twelve short common items (C21 to C25) were rebuilt. This completes
 
 - These items match records and do arithmetic; nothing was executed in a lab. The published figures (missing lines, rates, covered days, sizes) are checked in CI.
 - C25-003 cites the 72-hour notice period from the decree. When the clock starts and whether a report is due are left to legal review.
+
+## 2026-12-25 practical scenarios, thirteenth batch
+
+AI authored. Ten short WAF items (W16 to W28) were rebuilt.
+
+- Jinja2, Pillow and a two-thread run confirmed W24-002, W28-002 and W22-003. The session check in W16-002 and the masking code in W22-002 run in CI. The Pillow code is not run in CI.
+- No person or model has attempted these items.
