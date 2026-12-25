@@ -397,3 +397,7 @@ AI authored. The last nine short items (XPL EX01 to EX08) were rebuilt. No EL3 t
 
 - hidepid visibility, argument boundaries, find -mtime, and the uid of shells opened from sudo vim and sudoedit were checked on Linux.
 - macOS behaviour (unified log, TCC, Gatekeeper, SIP) rests on vendor documents; nothing was run on a Mac.
+
+## 2026-12-25 practical scenarios, batch 21
+
+AI authored. Turn basic common items C01 to C07 into applied tasks (14 items). The address code runs in CI and the RSA size limit was checked with OpenSSL.
