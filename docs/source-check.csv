@@ -19,11 +19,14 @@ API6-FLOW,OWASP-API-2023,official repository,API6:2023,https://api-security.owas
 API8-CONFIG,OWASP-API-2023,official repository,API8:2023,https://api-security.owasp.org/editions/2023/en/0x11-t10/
 API9-INVENTORY,OWASP-API-2023,official repository,API9:2023,https://api-security.owasp.org/editions/2023/en/0x11-t10/
 API9-OLD,OWASP-APISEC,official repository,"API9:2023, Threat agents",https://owasp.org/API-Security/editions/2023/en/0xa9-improper-inventory-management/
+ATT-ACCT,ATTACK-T1136,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1136/
+ATT-ACCTMOD,ATTACK-T1098,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1098/
 ATT-ALTPROTO,ATTACK-T1048,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1048/
 ATT-ARCHIVE,ATTACK-T1560-001,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1560/001/
 ATT-ARCHIVE2,ATTACK-T1560-001,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1560/001/
 ATT-AVEXCL,ATTACK-T1564-012,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1564/012/
 ATT-B64,ATTACK-T1132-001,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1132/001/
+ATT-BITS,ATTACK-T1197,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1197/
 ATT-CERTBUY,ATTACK-T1588-003,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1588/003/
 ATT-CLOUDACCT,ATTACK-T1136-003,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1136/003/
 ATT-CLOUDEX,ATTACK-T1567-002,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1567/002/
@@ -33,6 +36,7 @@ ATT-COOKIEMFA,ATTACK-T1550-004,ATT&CK STIX data,"Description, 1번째 문단",ht
 ATT-CREDFILE,ATTACK-T1552-001,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1552/001/
 ATT-CRON,ATTACK-T1053-003,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1053/003/
 ATT-DGA,ATTACK-T1568-002,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1568/002/
+ATT-DISABLE,ATTACK-T1685,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1685/
 ATT-DRVEXPL,ATTACK-T1068,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1068/
 ATT-ENCCH,ATTACK-T1573,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1573/
 ATT-ENCRYPT,ATTACK-T1486,ATT&CK STIX data,Description,https://attack.mitre.org/techniques/T1486/
@@ -47,19 +51,27 @@ ATT-IMDS,ATTACK-T1552-005,ATT&CK STIX data,"Description, 1번째 문단",https:/
 ATT-INJECT,ATTACK-T1055,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1055/
 ATT-LAGENT,ATTACK-T1543-001,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1543/001/
 ATT-LDAEMON,ATTACK-T1543-004,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1543/004/
+ATT-LSASS,ATTACK-T1003-001,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1003/001/
 ATT-MASQ,ATTACK-T1036-005,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1036/005/
 ATT-MASQ2,ATTACK-T1036-005,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1036/005/
 ATT-MFAFATIGUE,ATTACK-T1621,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1621/
 ATT-MFAFATIGUE2,ATTACK-T1621,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1621/
+ATT-MSHTA,ATTACK-T1218-005,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1218/005/
+ATT-NETSCAN,ATTACK-T1046,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1046/
 ATT-PHISH,ATTACK-T1566,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1566/
 ATT-PPID,ATTACK-T1134-004,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1134/004/
 ATT-PRIVEXPL,ATTACK-T1068,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1068/
 ATT-PRIVKEY,ATTACK-T1552-004,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1552/004/
 ATT-PROCEDURE,ATTACK-FAQ,page reader,Procedures,https://attack.mitre.org/resources/faq/
 ATT-PSH,ATTACK-T1059-001,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1059/001/
+ATT-PTH,ATTACK-T1550-002,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1550/002/
 ATT-RAT,ATTACK-T1219,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1219/
 ATT-RECOVERY,ATTACK-T1490,ATT&CK STIX data,Description,https://attack.mitre.org/techniques/T1490/
+ATT-RMMTOOL,ATTACK-T1219,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1219/
 ATT-RUNDLL,ATTACK-T1218-011,ATT&CK STIX data,Description,https://attack.mitre.org/techniques/T1218/011/
+ATT-RUNKEY,ATTACK-T1547-001,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1547/001/
+ATT-SAM,ATTACK-T1003-002,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1003/002/
+ATT-SBPROXY,ATTACK-T1218,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1218/
 ATT-SCANBLK,ATTACK-T1595-001,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1595/001/
 ATT-SCHTASK,ATTACK-T1053-005,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1053/005/
 ATT-SETUID,ATTACK-T1548-001,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1548/001/
@@ -74,10 +86,13 @@ ATT-STUFFING2,ATTACK-T1110-004,ATT&CK STIX data,"Description, 1번째 문단",ht
 ATT-SUPPLY,ATTACK-T1195-002,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1195/002/
 ATT-SUPPLY2,ATTACK-T1195-002,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1195/002/
 ATT-SVCEXEC,ATTACK-T1569-002,ATT&CK STIX data,Description,https://attack.mitre.org/techniques/T1569/002/
+ATT-SVCPERM,ATTACK-T1574-010,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1574/010/
 ATT-TACTIC,ATTACK-FAQ,page reader,Tactics,https://attack.mitre.org/resources/faq/
 ATT-TECHNIQUE,ATTACK-FAQ,page reader,Techniques,https://attack.mitre.org/resources/faq/
 ATT-TIMER,ATTACK-T1053-006,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1053/006/
 ATT-TIMESTOMP,ATTACK-T1070-006,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1070/006/
+ATT-UACBYP,ATTACK-T1548-002,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1548/002/
+ATT-UNQUOTED,ATTACK-T1574-009,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1574/009/
 ATT-USB,ATTACK-T1052-001,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1052/001/
 ATT-USEREX,ATTACK-T1204,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1204/
 ATT-USEREXEC,ATTACK-T1204-002,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1204/002/
@@ -86,6 +101,7 @@ ATT-VALID,ATTACK-T1078,ATT&CK STIX data,"Description, 1번째 문단",https://at
 ATT-VERSION,ATTACK-VERSIONS,page reader,Current version,https://attack.mitre.org/resources/versions/
 ATT-VISHING,ATTACK-T1566-004,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1566/004/
 ATT-WEBSHELL,ATTACK-T1505-003,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1505/003/
+ATT-WINSVC,ATTACK-T1543-003,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1543/003/
 ATT-WMI,ATTACK-T1047,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1047/
 ATT-WORDLIST,ATTACK-T1595-003,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1595/003/
 AUD-AUID,AUD-CTL,packaged manual page,필드 목록의 auid,https://man7.org/linux/man-pages/man8/auditctl.8.html
@@ -109,6 +125,7 @@ BACKPORT,RH-BACKPORT,page reader,Backporting,https://access.redhat.com/security/
 BAM-LIMITS,NK0-BAM,page reader,Considerations 항목,https://nk0.gitbook.io/dfir/windows/forensics/evidence-of-execution/bam
 BASH-PIPE,MAN-BASH1T,packaged manual page,"SHELL GRAMMAR, Pipelines",https://man7.org/linux/man-pages/man1/bash.1.html
 BEARER-ANY,RFC6750,RFC text,Abstract,https://www.rfc-editor.org/rfc/rfc6750.html#section-A
+BITS-TRANSIENT,MS-BITSLIFE,official repository,TRANSIENT ERROR,https://learn.microsoft.com/en-us/windows/win32/bits/life-cycle-of-a-bits-job
 CACHE-COOKIE,RFC9111,RFC text,7.3 Caching of Sensitive Information,https://www.rfc-editor.org/rfc/rfc9111.html#section-7.3
 CACHE-KEY,RFC9111,RFC text,2 Overview of Cache Operation,https://www.rfc-editor.org/rfc/rfc9111.html#section-2
 CACHE-REVAL,RFC9111,RFC text,4.2.4 Serving Stale Responses,https://www.rfc-editor.org/rfc/rfc9111.html#section-4.2.4
@@ -119,6 +136,8 @@ CERT-PATH,RFC5280,RFC text,3.2 Certification Paths and Trust,https://www.rfc-edi
 CERT-REVOKE,RFC5280,RFC text,3.3 Revocation,https://www.rfc-editor.org/rfc/rfc5280.html#section-3.3
 CERT-VALIDITY,RFC5280,RFC text,4.1.2.5,https://www.rfc-editor.org/rfc/rfc5280.html
 CERT-WILDCARD,RFC9525,page reader,6.3,https://www.rfc-editor.org/rfc/rfc9525.html
+CG-LIMIT,MS-CREDGUARD,page reader,Credential Guard protection limits,https://learn.microsoft.com/en-us/windows/security/identity-protection/credential-guard/how-it-works
+CG-VBS,MS-CREDGUARD,page reader,도입부,https://learn.microsoft.com/en-us/windows/security/identity-protection/credential-guard/how-it-works
 CMD-AND,MS-CMD,official repository,&&,https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/cmd
 CMD-BACKSLASH,MS-CMDPARSE,page reader,Rules,https://learn.microsoft.com/en-us/cpp/c-language/parsing-c-command-line-arguments
 CMD-C,MS-CMD,official repository,/c,https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/cmd
@@ -426,9 +445,11 @@ LOG-CLOCK,SP800-92,page reader,"2.3.1, Inconsistent Timestamps",https://nvlpubs.
 LOG-SRCPORT,RFC6302,RFC text,4 Security Considerations,https://www.rfc-editor.org/rfc/rfc6302.html#section-4
 LOG-UNTRUSTED,OWASP-LOGCS,official repository,"Event data sources 절, 목록 다음의 1번째 문단",https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html#event-data-sources
 LOGON-NOREUSE,MS-LOGONREF,official repository,Column Definitions,https://learn.microsoft.com/windows-server/identity/securing-privileged-access/reference-tools-logon-types
+LOL-CERTUTIL,LOL-CERTUTIL,official repository,"Commands, 첫 항목",https://lolbas-project.github.io/lolbas/Binaries/Certutil/
 LOL-SIGNED,LOLBAS-README,official repository,Criteria,https://github.com/LOLBAS-Project/LOLBAS
 LOL-USEFUL,LOLBAS-README,official repository,Criteria,https://github.com/LOLBAS-Project/LOLBAS
 LP-DEF,NIST-LEASTPRIV,page reader,CNSSI 4009-2022,https://csrc.nist.gov/glossary/term/least_privilege
+LSA-PROTECT,MS-LSAPROT,page reader,도입부,https://learn.microsoft.com/en-us/windows-server/security/credentials-protection-and-management/configuring-additional-lsa-protection
 LSASS-CRED,ATTACK-T1003-001,ATT&CK STIX data,"Description, 1번째 문단",https://attack.mitre.org/techniques/T1003/001/
 LX-BASHC,LX-MAN-BASH,packaged manual page,"OPTIONS, -c",https://man7.org/linux/man-pages/man1/bash.1.html
 LX-EUID,LX-MAN-CRED,packaged manual page,"User and group identifiers, 실효 ID를 설명하는 항목",https://man7.org/linux/man-pages/man7/credentials.7.html
@@ -557,6 +578,7 @@ PY-M,PY-CMDLINE,page reader,-m,https://docs.python.org/3/using/cmdline.html
 REG-HIVEFILES,MS-REGHIVES,official repository,Registry Hives,https://learn.microsoft.com/en-us/windows/win32/sysinfo/registry-hives
 REG-RUN,MS-RUNKEY,official repository,Overview,https://learn.microsoft.com/windows/win32/setupapi/run-and-runonce-registry-keys
 REG-USERFIRST,MS-HKCR,official repository,HKEY_CLASSES_ROOT Key,https://learn.microsoft.com/en-us/windows/win32/sysinfo/hkey-classes-root-key
+REG-USERHIVE,MS-REGHIVES,official repository,본문,https://learn.microsoft.com/en-us/windows/win32/sysinfo/registry-hives
 RFC-ORDER,RFC3227,RFC text,2.1 Order of Volatility,https://www.rfc-editor.org/rfc/rfc3227.html
 RFC-SHUTDOWN,RFC3227,RFC text,2.2 Things to avoid,https://www.rfc-editor.org/rfc/rfc3227.html
 RFC3986-CHARSET,RFC3986,RFC text,1.2.1,https://www.rfc-editor.org/rfc/rfc3986.html
@@ -587,6 +609,7 @@ S1-REMEDIATE,GUARDZ-S1,page reader,Mitigation actions,https://support.guardz.com
 S1-ROLLBACK,GUARDZ-S1,page reader,Mitigation actions,https://support.guardz.com/en/articles/10823885-mitigation-and-threat-actions
 S1-VERDICT,S1-THREATPARAM,community repository,analystVerdicts,https://celerium.github.io/SentinelOne-PowerShellWrapper/site/Threats/Get-SentinelOneThreats.html
 SAMPLE-EST,RFC5475,RFC text,1 Introduction,https://www.rfc-editor.org/rfc/rfc5475.html#section-1
+SCM-REMOTE,MS-SCM,official repository,도입부,https://learn.microsoft.com/en-us/windows/win32/services/service-control-manager
 SD-ORTHO,SD-SYSTEMCTL,packaged manual page,enable 명령 설명,https://www.freedesktop.org/software/systemd/man/255/systemctl.html
 SD-PERSIST,SD-TIMER,packaged manual page,Persistent= 설명,https://www.freedesktop.org/software/systemd/man/255/systemd.timer.html
 SECRET-REVOKE,OWASP-SECRETS,official repository,"2.7 Secret Lifecycle, Revocation 항목",https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html
@@ -620,6 +643,7 @@ SUNSET,RFC8594,RFC text,Abstract,https://www.rfc-editor.org/rfc/rfc8594.html#sec
 SVC-AUTO,MS-AUTOSTART,official repository,Overview,https://learn.microsoft.com/en-us/windows/win32/services/automatically-starting-services
 SVC-DB,MS-SCMDB,official repository,Overview,https://learn.microsoft.com/en-us/windows/win32/services/database-of-installed-services
 SVC-LOCALSYSTEM,MS-LOCALSYSTEM,official repository,Overview,https://learn.microsoft.com/en-us/windows/win32/services/localsystem-account
+SVC-QUOTE,MS-CREATESVC,official repository,lpBinaryPathName,https://learn.microsoft.com/en-us/windows/win32/api/winsvc/nf-winsvc-createservicea
 SYSMON-ACCESS,MS-SYSMON,official repository,Event ID 10,https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon
 SYSMON-CREATE,MS-SYSMON,official repository,Event ID 11,https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon
 SYSMON-DNS,MS-SYSMON,official repository,Event ID 22,https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon
@@ -715,6 +739,7 @@ WIN-HANDLE,MS-HANDLEOBJ,official repository,도입부,https://learn.microsoft.co
 WIN-KERNELSHARED,MS-USERKERNEL,official repository,Kernel mode,https://learn.microsoft.com/windows-hardware/drivers/gettingstarted/user-mode-and-kernel-mode
 WIN-LSASESS,MS-LSASESS,official repository,본문,https://learn.microsoft.com/en-us/windows/win32/secauthn/lsa-logon-sessions
 WIN-MIC,MS-MIC,official repository,Overview,https://learn.microsoft.com/en-us/windows/win32/secauthz/mandatory-integrity-control
+WIN-MICORDER,MS-MIC,official repository,본문,https://learn.microsoft.com/en-us/windows/win32/secauthz/mandatory-integrity-control
 WIN-PARENTATTR,MS-UPDATEPROCATTR,official repository,PROC_THREAD_ATTRIBUTE_PARENT_PROCESS,https://learn.microsoft.com/en-us/windows/desktop/api/processthreadsapi/nf-processthreadsapi-updateprocthreadattribute
 WIN-PARENTRIGHT,MS-UPDATEPROCATTR,official repository,PROC_THREAD_ATTRIBUTE_PARENT_PROCESS,https://learn.microsoft.com/en-us/windows/desktop/api/processthreadsapi/nf-processthreadsapi-updateprocthreadattribute
 WIN-PID,MS-GETPROCESSID,official repository,Remarks,https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-getprocessid
