@@ -266,36 +266,36 @@
 {"item_id": "COM-C06-004", "verdict": "refuted"}
 {"item_id":"COM-C06-005","verdict":"insufficient"}
 {"item_id": "COM-C07-001", "verdict": "refuted"}
-{"item_id":"COM-C07-002","verdict":"concept"}
+{"item_id": "COM-C07-002", "verdict": "mixed"}
 {"item_id":"COM-C07-003","verdict":"refuted"}
 {"item_id": "COM-C07-004", "verdict": "refuted"}
-{"item_id":"COM-C08-001","verdict":"concept"}
+{"item_id": "COM-C08-001", "verdict": "mixed"}
 {"item_id":"COM-C08-002","verdict":"refuted"}
-{"item_id":"COM-C08-003","verdict":"concept"}
+{"item_id": "COM-C08-003", "verdict": "refuted"}
 {"item_id":"COM-C08-004","verdict":"mixed"}
-{"item_id":"COM-C09-001","verdict":"concept"}
-{"item_id":"COM-C09-002","verdict":"concept"}
+{"item_id": "COM-C09-001", "verdict": "refuted"}
+{"item_id": "COM-C09-002", "verdict": "refuted"}
 {"item_id": "COM-C09-003", "verdict": "refuted"}
 {"item_id": "COM-C09-004", "verdict": "mixed"}
-{"item_id":"COM-C10-001","verdict":"concept"}
-{"item_id":"COM-C10-002","verdict":"concept"}
+{"item_id": "COM-C10-001", "verdict": "refuted"}
+{"item_id": "COM-C10-002", "verdict": "mixed"}
 {"item_id":"COM-C10-003","verdict":"mixed"}
 {"item_id":"COM-C10-004","verdict":"refuted"}
-{"item_id":"COM-C11-001","verdict":"concept"}
+{"item_id": "COM-C11-001", "verdict": "refuted"}
 {"item_id":"COM-C11-002","verdict":"mixed"}
 {"item_id":"COM-C11-003","verdict":"mixed"}
 {"item_id": "COM-C11-004", "verdict": "mixed"}
 {"item_id":"COM-C11-005","verdict":"mixed"}
-{"item_id":"COM-C12-001","verdict":"concept"}
-{"item_id":"COM-C12-002","verdict":"concept"}
+{"item_id": "COM-C12-001", "verdict": "mixed"}
+{"item_id": "COM-C12-002", "verdict": "refuted"}
 {"item_id": "COM-C12-003", "verdict": "mixed"}
 {"item_id":"COM-C12-004","verdict":"mixed"}
-{"item_id":"COM-C13-001","verdict":"concept"}
+{"item_id": "COM-C13-001", "verdict": "refuted"}
 {"item_id": "COM-C13-002", "verdict": "mixed"}
 {"item_id": "COM-C13-003", "verdict": "mixed"}
 {"item_id":"COM-C13-004","verdict":"mixed"}
 {"item_id":"COM-C13-005","verdict":"insufficient"}
-{"item_id":"COM-C14-001","verdict":"concept"}
+{"item_id": "COM-C14-001", "verdict": "mixed"}
 {"item_id": "COM-C14-002", "verdict": "refuted"}
 {"item_id":"COM-C14-003","verdict":"concept"}
 {"item_id":"COM-C14-004","verdict":"refuted"}
