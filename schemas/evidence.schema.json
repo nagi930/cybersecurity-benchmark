@@ -56,6 +56,16 @@
         "draft",
         "verified"
       ]
+    },
+    "context": {
+      "type": "string",
+      "minLength": 1,
+      "description": "What the passage around the quote says, in our own words"
+    },
+    "url": {
+      "type": "string",
+      "pattern": "^https://",
+      "description": "Deep link to the section, when it differs from the source URL"
     }
   },
   "allOf": [
