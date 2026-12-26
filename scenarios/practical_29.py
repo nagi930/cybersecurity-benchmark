@@ -21,7 +21,21 @@ def shell():
 def euid():
     return T(["[서버 LX-12에서 찾은 set-user-ID 파일 12/24]","-rwsr-xr-x root root  /usr/bin/passwd     배포판의 기본 파일","-rwsr-xr-x root root  /var/tmp/.cache     12/23 04:12에 생김. 내용이 /bin/bash와 같음","","[프로세스 상태]","u1  passwd           실제 UID 1005(jun)      실효 UID 0","u2  /var/tmp/.cache -p  실제 UID 33(www-data)   실효 UID 0","u3  cat /etc/shadow   실제 UID 1005(jun)      실효 UID 1005","","[자료]","/etc/shadow는 root만 쓸 수 있고 일반 사용자는 읽지 못함","","[담당자 의견]","\"u2는 www-data가 실행했으니 www-data의 권한밖에 없습니다. u1도 실효 UID가 0이니 침해입니다. u3은 shadow를 읽었으니 비밀번호가 유출됐습니다.\""]),{}
 def systemd():
-    return T(["[서버 LX-30의 서비스 12/24 10:20]","서비스    is-enabled   is-active   설명","svc-a    enabled      active      웹 서버","svc-b    disabled     active      개발자가 시험하려고 손으로 켠 도구","svc-c    enabled      inactive    12/23에 공격자가 만든 서비스. 10:05에 담당자가 systemctl stop으로 멈춤","svc-d    disabled     inactive    쓰지 않는 메일 서버","","오늘 밤 23:00에 커널 업데이트로 재부팅할 예정","","[담당자 의견]","\"svc-c는 inactive이니 처리가 끝났습니다. svc-b는 지금 잘 돌고 있으니 재부팅해도 그대로 돌 것입니다.\""]),{}
+    return T([
+        "[서버 LX-30의 서비스 12/24 10:20]",
+        "서비스    is-enabled   is-active   설명",
+        "svc-a    enabled      active      웹 서버",
+        "svc-b    disabled     active      개발자가 시험하려고 손으로 켠 도구",
+        "svc-c    enabled      inactive    12/23에 공격자가 만든 서비스. 10:05에 담당자가 systemctl stop으로 멈춤",
+        "svc-d    disabled     inactive    이전 메일 서버", "",
+        "오늘 밤 23:00에 커널 업데이트로 재부팅할 예정",
+        "10:15에 반영한 svc-a.service의 [Unit] 설정에 Wants=svc-d.service 추가. 이후 svc-a 재시작 없음",
+        "이 서버에서 Wants는 해당 유닛의 시작 시 함께 시작을 요청할 대상을 지정함",
+        "다른 시작 경로는 없으며 모든 시작 요청은 성공하고 서비스는 계속 실행됨", "",
+        "[담당자 의견]",
+        '"svc-c는 inactive이니 처리가 끝났습니다. svc-b는 지금 잘 돌고 있으니 재부팅해도 그대로 돌 것입니다."',
+    ]), {"in_answer": ["Wants=svc-d.service"]}
+
 def dual():
     return T(["[find를 실행한 기록 세 건 12/24]","a  14:02  park(관리자), 터미널          find / -name \"*.log\" -size +1G","b  14:30  www-data, 부모 apache2의 sh   find / -perm -4000 -type f 2>/dev/null","      14:31  같은 sh                    /usr/bin/pkexec --version","c  03:00  root, 부모 cron              find / -perm -4000 -type f -newer /var/lib/audit/last","      작업 등록 2년 전. 결과를 보안팀 메일로 보냄","","[자료]","-perm -4000은 set-user-ID가 붙은 파일을 찾는 조건","","[두 사람의 의견]","가 \"find는 운영체제의 기본 도구이니 모두 정상입니다.\"","나 \"-perm -4000은 공격자가 쓰는 조건이니 b와 c가 공격입니다. find를 지웁시다.\""]),{}
 def launchd():
