@@ -15,6 +15,12 @@ Grading resumes in the same directory and picks up responses added since the las
 
 The Judge returns critical errors by ID (CE1, CE2, ...); stored grades contain the listed text. JSON inside a code block or after `<think>` reasoning is accepted, but two different grade objects in one response are an error. Set `structured_output` to true to send a JSON Schema constraint, if the server supports it. A valid JSON grade does not establish scoring accuracy.
 
+## Permitted scores
+
+The `judge-v3` prompt supplies `allowed_scores` for each criterion. For a rubric with separate 3-point and 2-point elements, only 0, 2, 3 and 5 are valid. A separately stated alternative award is a standalone total. It cannot be added to another element. A legacy criterion without an explicit breakdown retains the integer range from zero to its maximum.
+
+Grade validation and calibration use the same calculation. An unsupported value is a grading error. Keep the raw output and regrade in a new directory when changing the prompt or rubric. A valid total still needs a reason supported by the response and evidence.
+
 ## Report
 
 ```sh

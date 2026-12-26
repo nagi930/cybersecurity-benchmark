@@ -16,6 +16,22 @@ def _parts(description):
     segments = description.split("미충족")[0].split(";")
     return [int(n) for s in segments if "하면" not in s for n in PART.findall(s) if int(n)]
 
+def allowed_scores(criterion):
+    """Return additive scores for explicit rubrics, retaining legacy free ranges."""
+    maximum = criterion["points"]
+    description = criterion.get("description", "")
+    parts = _parts(description)
+    if not parts or sum(parts) != maximum:
+        return range(maximum + 1)
+    totals = {0}
+    for points in parts:
+        totals |= {n + points for n in totals}
+    # An explicit alternative is a lower total, never a new additive part.
+    for segment in description.split("미충족")[0].split(";"):
+        if "하면" in segment:
+            totals.update(int(n) for n in PART.findall(segment) if int(n) <= maximum)
+    return sorted(totals)
+
 def rubric_errors(answers):
     """Contradictory partial credit; always an error, drafts included."""
     errors = []
