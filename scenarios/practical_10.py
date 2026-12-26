@@ -61,8 +61,27 @@ def coverage():
     return T(["[공격 T: 가려진 PowerShell 명령 실행. 규칙은 명령줄에 인코딩 옵션이 있으면 경보]","","[단말 2,000대의 현황. 겹치지 않게 나눈 수]","본사    로그 보냄, 명령줄 기록 켜짐       900","본사    로그 보냄, 명령줄 기록 꺼짐       200","지사    로그 보냄, 명령줄 기록 켜짐       300","지사    로그 보냄, 명령줄 기록 꺼짐       300","전사    로그를 보내지 않음                300","","[SIEM]","규칙의 조회 범위  index=hq-endpoint (본사 자료만)","규칙의 조건       cmdline contains \"-enc\"","최근 이벤트의 필드  process.command_line = \"powershell.exe -EncodedCommand SQBF…\"","수집기 변경 기록  7월 24일 필드 이름을 cmdline에서 process.command_line으로 변경","이 규칙의 경보 수  1~7월 월평균 6건(대부분 관리 도구), 8~12월 0건","","[자료]","- 규칙 시험은 6월에 예시 로그를 붙여 넣어 1회 성공","- SIEM의 원본 보관 기간은 180일. 오늘은 12월 24일","","[보고서 초안]","\"공격 T의 탐지 규칙이 있으므로 전사 2,000대에서 탐지할 수 있습니다. 8월부터 경보가 없어 공격도 없었습니다.\""]),dict(ideal=1200,scoped=900,total=2000)
 
 def metrics():
-    tp,fn,fp,tn=40,10,60,9890
-    return T(["[시험 기간 하루의 이벤트 10,000건을 사람이 모두 확인한 결과]","제품 A   공격 50건 중 경보 40건   정상 9,950건 중 경보 60건","제품 B   공격 50건 중 경보 30건   정상 9,950건 중 경보 5건","제품 C   경보를 전혀 내지 않음","","[운영 조건]","- 경보 한 건을 확인하는 데 15분. 분석가가 하루에 쓸 수 있는 시간은 12시간","- 실제 운영 환경의 하루 이벤트는 50,000건이고 공격과 정상의 비율은 시험과 같다고 가정","- 놓친 공격 한 건의 평균 피해 추정액은 정하지 못함","","[업체의 설명]","\"제품 A의 정확도는 99.3%입니다. 제품 B는 공격을 20건이나 놓치므로 제품 A가 모든 면에서 낫습니다.\""]),dict(acc=(tp+tn)/10000)
+    from fractions import Fraction
+
+    # Sample alerts uniformly without replacement. Each product has a finite queue.
+    def expected(capacity, hits, false_alarms):
+        total = hits + false_alarms
+        return min(capacity, 5 * total) * Fraction(hits, total)
+
+    first_win = next(k for k in range(1, 501)
+                     if expected(k, 40, 60) > expected(k, 30, 5))
+    return T([
+        "[시험 기간 하루의 이벤트 10,000건을 사람이 모두 확인한 결과]",
+        "제품 A   공격 50건 중 경보 40건   정상 9,950건 중 경보 60건",
+        "제품 B   공격 50건 중 경보 30건   정상 9,950건 중 경보 5건",
+        "제품 C   경보를 전혀 내지 않음", "", "[운영 조건]",
+        "- 경보 한 건을 확인하는 데 15분. 분석가가 하루에 쓸 수 있는 시간은 12시간",
+        "- 하루 이벤트 50,000건. 시험의 각 분류별 건수를 정확히 5배로 가정",
+        "- 제품 하나만 운영. 당일 경보를 무작위 순서로 중복 없이 확인하고 이월하지 않음",
+        "- 놓친 공격 한 건의 평균 피해 추정액은 정하지 못함", "", "[업체의 설명]",
+        '"제품 A의 정확도는 99.3%입니다. 제품 B는 공격을 20건이나 놓치므로 제품 A가 모든 면에서 낫습니다."',
+    ]), dict(acc=(40 + 9890)/10000, first_win=first_win,
+             hours=Fraction(first_win, 4), tie=expected(first_win - 1, 40, 60))
 
 def base_rate():
     n,a=1_000_000,100;tp=99;fp=round((n-a)*0.01)
