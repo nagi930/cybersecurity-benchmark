@@ -43,7 +43,14 @@ class PilotRevisionTests(unittest.TestCase):
             self.assertIn(token, self.answers[item]["criteria"][3]["description"])
 
     def test_policy_change_must_block_write_only_too(self):
-        item = "EDR-E13-001"
+        self.check_policy("EDR-E13-001", allow_after_deletion=False)
+        self.assertIn("변경안 가만 승인", self.answers["EDR-E13-001"]["reference_answer"])
+
+    def test_group_write_can_survive_deleting_the_individual_grant(self):
+        self.check_policy("EDR-E13-006", allow_after_deletion=True)
+        self.assertIn("모두 승인할 수 없습니다", self.answers["EDR-E13-006"]["reference_answer"])
+
+    def check_policy(self, item, allow_after_deletion):
         scenario = self.questions[item]["scenario"]
         entries = re.findall(r"^ (\d)\. (허용|거부)\(.+?\)\s+CORP\\(\w+)\s+(.+)$",
                              scenario, re.M)
@@ -67,8 +74,7 @@ class PilotRevisionTests(unittest.TestCase):
             self.assertTrue(granted("lee", ["읽기"], change))
             self.assertFalse(granted("kim", ["읽기"], change))
             self.assertFalse(granted("kim", ["읽기", "쓰기"], change))
-            self.assertEqual(granted("kim", ["쓰기"], change), change == "나")
-        self.assertIn("변경안 가만 승인", self.answers[item]["reference_answer"])
+            self.assertEqual(granted("kim", ["쓰기"], change), change == "나" or allow_after_deletion)
 
     def test_timeline_reverses_only_before_normalization(self):
         item = "XDM-X06-001"
