@@ -7,7 +7,7 @@
 ## 설치와 검사
 
 ```sh
-python -m pip install -e .
+python -m pip install -e ".[test]"
 python -m unittest discover -s tests
 cyberbench-validate
 cyberbench-validate-dataset \
@@ -43,4 +43,4 @@ cyberbench run --config configs/baseline.example.json \
 
 - 코드와 문서: [Apache-2.0](LICENSE)
 - `dataset/`과 `blueprint/`: [CC BY 4.0](LICENSE-DATA)
-- RFC, 제조사 문서 등에서 인용한 문구는 위 라이선스에 포함되지 않으며 원저작자의 조건을 따릅니다.
+- RFC, 제조사 문서 등에서 인용한 문구는 위 라이선스에 포함되지 않으며 원저작자의 조건을 따릅니다. [제3자 인용문 공개 권리 검토](docs/publication-review.md)는 진행 중입니다.

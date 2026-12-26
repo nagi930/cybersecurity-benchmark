@@ -1,8 +1,9 @@
 """Run a single calibration split and report observed metrics."""
 import json
 from pathlib import Path
-from .judge import PROMPT_VERSION, grade_row
+from .judge import PROMPT_VERSION, grade_row, judge_messages
 from .calibration import evaluate
+from .storage import digest
 from .calibration_checks import check_calibration
 
 def calibrate(root, client, model, records, questions, answers, evidence, output, split="development", max_tokens=4096, structured=False):
@@ -23,7 +24,9 @@ def calibrate(root, client, model, records, questions, answers, evidence, output
     with path.open("x",encoding="utf-8") as stream:
         for r in selected:
             key=r["item_id"]
-            row=dict(calibration_id=r["calibration_id"],**grade_row(client,model,q[key],a[key],r["candidate"],evidence,max_tokens,structured))
+            row = dict(calibration_id=r["calibration_id"],
+                       case_digest=digest(judge_messages(q[key], a[key], r["candidate"], evidence)),
+                       **grade_row(client, model, q[key], a[key], r["candidate"], evidence, max_tokens, structured))
             grades.append(row)
             stream.write(json.dumps(row,ensure_ascii=False)+"\n")
             stream.flush()
