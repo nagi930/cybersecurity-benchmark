@@ -19,13 +19,21 @@ CONFLICT_CHECKS = {
 }
 
 
+TRIAGE_CHECKS = {
+    "evidence": ((0, 1), (2, 3)),
+    "priority": ((0, 2), (1, 3)),
+    "all": ((0, 1, 2, 3),),
+}
+SUITES = {"selection": CHECKS, "conflict": CONFLICT_CHECKS, "triage": TRIAGE_CHECKS}
+
+
 def summarize(grades, repeats, *, suite="selection"):
     """Incomplete cells never count as decisions. Do not pool separate model runs."""
     if type(repeats) is not int or repeats < 1:
         raise ValueError("expected a positive number of repeats")
-    if suite not in ("selection", "conflict"):
+    if suite not in SUITES:
         raise ValueError("unknown test suite")
-    checks = CONFLICT_CHECKS if suite == "conflict" else CHECKS
+    checks = SUITES[suite]
     ids = json.loads((PILOT / f"{suite}_items.json").read_text(encoding="utf-8"))
     if not ids or len(ids) % 4 or len(ids) != len(set(ids)):
         raise ValueError("expected complete groups of four distinct items")
@@ -50,7 +58,9 @@ def summarize(grades, repeats, *, suite="selection"):
         decision = points["R01"] == 2 and not grade["critical_error"]
         decisions += int(decision)
         core = decision and points["R02"] == 3
-        by_key[key] = dict(decision=decision, core=core, supported=core and points["R03"] == 2)
+        plan = points["R03"] == 2
+        by_key[key] = dict(decision=decision, core=core, supported=core and plan,
+                           plan=plan, justification=points["R04"] == 3)
 
     def counts(group, check):
         result = dict(passed=0, failed=0, incomplete=0)
@@ -71,6 +81,10 @@ def summarize(grades, repeats, *, suite="selection"):
                       for key in ("passed", "failed", "incomplete")} for check in checks}
     result = dict(expected=len(ids) * repeats, graded=len(by_key),
                   correct_decisions=decisions, totals=totals, groups=topics)
+    if suite == "triage":
+        result["correct_plans"] = sum(c["plan"] for c in by_key.values())
+        result["complete_reasoning"] = sum(c["core"] for c in by_key.values())
+        result["complete_follow_up"] = sum(c["justification"] for c in by_key.values())
     if suite == "conflict":
         labels = {r["item_id"]: r["verdict"] for r in load_records(PILOT / "item_design.jsonl")}
         expected = ["confirmed", "refuted", "insufficient", "insufficient"]
@@ -90,6 +104,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--grades", type=Path, required=True)
     parser.add_argument("--repeats", type=int, required=True)
-    parser.add_argument("--suite", choices=("selection", "conflict"), default="selection")
+    parser.add_argument("--suite", choices=tuple(SUITES), default="selection")
     args = parser.parse_args()
     print(json.dumps(summarize(load_records(args.grades), args.repeats, suite=args.suite), indent=2))
