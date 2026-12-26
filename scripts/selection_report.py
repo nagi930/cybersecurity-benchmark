@@ -1,4 +1,4 @@
-"""Count within-repeat comparisons from one model's selection grades."""
+"""Count within-repeat comparisons for one model and one four-condition test."""
 import argparse
 import json
 from pathlib import Path
@@ -11,11 +11,24 @@ PILOT = Path(__file__).resolve().parents[1] / "dataset" / "pilot"
 CHECKS = {"change": ((0, 1), (2, 3)), "keep": ((0, 2), (1, 3)), "all": ((0, 1, 2, 3),)}
 
 
-def summarize(grades, repeats):
+CONFLICT_CHECKS = {
+    "reverse": ((0, 1),),
+    "withhold": ((2, 3),),
+    "resolve": ((2, 0), (3, 1)),
+    "all": ((0, 1, 2, 3),),
+}
+
+
+def summarize(grades, repeats, *, suite="selection"):
     """Incomplete cells never count as decisions. Do not pool separate model runs."""
     if type(repeats) is not int or repeats < 1:
         raise ValueError("expected a positive number of repeats")
-    ids = json.loads((PILOT / "selection_items.json").read_text(encoding="utf-8"))
+    if suite not in ("selection", "conflict"):
+        raise ValueError("unknown test suite")
+    checks = CONFLICT_CHECKS if suite == "conflict" else CHECKS
+    ids = json.loads((PILOT / f"{suite}_items.json").read_text(encoding="utf-8"))
+    if not ids or len(ids) % 4 or len(ids) != len(set(ids)):
+        raise ValueError("expected complete groups of four distinct items")
     answers = {a["item_id"]: a for a in load_records(PILOT / "answers.jsonl")}
     by_key = {}
     decisions = 0
@@ -32,35 +45,51 @@ def summarize(grades, repeats):
         if any(row[k] != grade[k] for k in ("score", "critical_error")):
             raise ValueError(f"inconsistent grade: {key}")
         points = {c["criterion_id"]: c["score"] for c in grade["detail"]["criteria"]}
+        if suite == "conflict" and points["R01"] not in (0, 2):
+            raise ValueError(f"verdict must score zero or two: {key}")
         decision = points["R01"] == 2 and not grade["critical_error"]
         decisions += int(decision)
         core = decision and points["R02"] == 3
-        by_key[key] = (core, core and points["R03"] == 2)
+        by_key[key] = dict(decision=decision, core=core, supported=core and points["R03"] == 2)
 
     def counts(group, check):
         result = dict(passed=0, failed=0, incomplete=0)
         for repeat in range(repeats):
-            for subset in CHECKS[check]:
+            for subset in checks[check]:
                 cells = [by_key.get((group[i], repeat)) for i in subset]
                 if None in cells:
                     result["incomplete"] += 1
-                elif all(c[0 if check == "change" else 1] for c in cells):
+                elif all(c["core" if check == "change" else "supported"] for c in cells):
                     result["passed"] += 1
                 else:
                     result["failed"] += 1
         return result
 
     groups = [ids[i:i + 4] for i in range(0, len(ids), 4)]
-    topics = {g[0]: {check: counts(g, check) for check in CHECKS} for g in groups}
+    topics = {g[0]: {check: counts(g, check) for check in checks} for g in groups}
     totals = {check: {key: sum(t[check][key] for t in topics.values())
-                      for key in ("passed", "failed", "incomplete")} for check in CHECKS}
-    return dict(expected=len(ids) * repeats, graded=len(by_key),
-                correct_decisions=decisions, totals=totals, groups=topics)
+                      for key in ("passed", "failed", "incomplete")} for check in checks}
+    result = dict(expected=len(ids) * repeats, graded=len(by_key),
+                  correct_decisions=decisions, totals=totals, groups=topics)
+    if suite == "conflict":
+        labels = {r["item_id"]: r["verdict"] for r in load_records(PILOT / "item_design.jsonl")}
+        expected = ["confirmed", "refuted", "insufficient", "insufficient"]
+        if any([labels[i] for i in group] != expected for group in groups):
+            raise ValueError("unexpected conflict group order")
+        result["by_verdict"] = {}
+        for label in dict.fromkeys(expected):
+            cells = [c for (i, _), c in by_key.items() if labels[i] == label]
+            result["by_verdict"][label] = dict(
+                expected=sum(labels[i] == label for i in ids) * repeats,
+                graded=len(cells), correct=sum(c["decision"] for c in cells),
+                supported=sum(c["supported"] for c in cells))
+    return result
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--grades", type=Path, required=True)
     parser.add_argument("--repeats", type=int, required=True)
+    parser.add_argument("--suite", choices=("selection", "conflict"), default="selection")
     args = parser.parse_args()
-    print(json.dumps(summarize(load_records(args.grades), args.repeats), indent=2))
+    print(json.dumps(summarize(load_records(args.grades), args.repeats, suite=args.suite), indent=2))
