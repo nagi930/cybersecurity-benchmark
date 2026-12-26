@@ -7,7 +7,7 @@
 ## 설치와 검사
 
 ```sh
-python -m pip install -e .
+python -m pip install -e ".[test]"
 python -m unittest discover -s tests
 cyberbench-validate
 cyberbench-validate-dataset \
