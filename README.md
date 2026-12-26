@@ -2,7 +2,7 @@
 
 보안 분석 LLM을 평가하는 한국어 벤치마크입니다. WAF, EDR, 공통 보안 지식과 증거 기반 판단 능력을 rubric으로 채점합니다.
 
-> **개발 중입니다.** 518문항 모두 초안입니다. 일부 문항으로 모델 응답을 점검했으며 전체 문항에 대한 독립 검증은 남아 있습니다. 점수를 모델 비교에 사용하지 마세요.
+> **개발 중입니다.** 534문항 모두 초안입니다. 일부 문항으로 모델 응답을 점검했으며 전체 문항에 대한 독립 검증은 남아 있습니다. 점수를 모델 비교에 사용하지 마세요.
 
 ## 설치와 검사
 
@@ -26,7 +26,7 @@ cyberbench run --config configs/baseline.example.json \
   --questions dataset/pilot/questions.jsonl --output runs/baseline
 ```
 
-30문항 시험 평가는 [안내](docs/discrimination-test.md)를 따라 명령 하나로 실행합니다. [대조 시험](docs/contrast-test.md)은 같은 질문에서 조건 하나만 바꾼 네 쌍을 별도로 평가합니다.
+30문항 시험 평가는 [안내](docs/discrimination-test.md)를 따라 명령 하나로 실행합니다. [대조 시험](docs/contrast-test.md)은 같은 질문에서 조건 하나만 바꾼 네 쌍을 별도로 평가합니다. [증거 선별 시험](docs/evidence-selection.md)은 결론을 바꿀 때와 유지할 때를 구분하는지 16문항으로 확인합니다.
 
 `cyberbench grade`로 채점하고 `cyberbench report`로 집계합니다. 채점은 [채점 가이드](docs/grading-guide.md), Judge 보정은 [보정 가이드](docs/calibration-guide.md)를 참고하세요.
 
