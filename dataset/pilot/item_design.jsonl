@@ -512,3 +512,7 @@
 {"item_id": "WAF-W08-009", "verdict": "mixed"}
 {"item_id": "WAF-W08-010", "verdict": "refuted"}
 {"item_id": "WAF-W08-011", "verdict": "mixed"}
+{"item_id":"COM-C14-005","verdict":"insufficient"}
+{"item_id":"COM-C15-006","verdict":"refuted"}
+{"item_id":"EDR-E13-006","verdict":"mixed"}
+{"item_id":"XPL-EX04-004","verdict":"concept"}
