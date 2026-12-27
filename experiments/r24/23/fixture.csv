@@ -1,0 +1,7 @@
+pair,domain,arm,seconds,gold,final,proposed,edited,unsupported
+R000001,WAF,manual,50,TP,TP,,,0
+R000001,WAF,assisted,45,TP,TP,REVIEW,1,0
+R000002,EDR,manual,50,REVIEW,TP,,,1
+R000002,EDR,assisted,65,REVIEW,REVIEW,REVIEW,0,0
+R000003,WAF,manual,30,FP,FP,,,0
+R000003,WAF,assisted,20,FP,REVIEW,REVIEW,1,0

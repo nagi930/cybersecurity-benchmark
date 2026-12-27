@@ -1,0 +1,2 @@
+# Preserve exact bytes including CRLF in generated CSV and LF in prompts.
+* -text
