@@ -1,0 +1,97 @@
+﻿condition,model,id,family,area,title,output,expected,prediction,target,points,valid,overclaim,false_close,unneeded_hold,row_A,row_B,row_C,low,high,decision,scope,priority,fallback,open
+G,Sol,T051,CY51,EDR,보호 정책 복구,T051 PUN 3 6 M A A K Y,PUN 3 6 M A A K Y,M,M,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+G,Sol,T042,CY42,EDR,관리 단말 접근,T042 PPU 6 7 M AB B K Y,PPU 6 7 M AB B K Y,M,M,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+G,Sol,T052,CY52,EDR,서명 검토 통과,T052 PNU 5 7 H C C K Y,PNU 5 7 H C C K Y,H,H,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+G,Sol,T039,CY39,EDR,비인가 실행 관측,T039 PPN 6 6 M AB B E N,PPN 6 6 M AB B E N,M,M,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+G,Sol,T041,CY41,EDR,보안 설정 변경,T041 NUP 3 4 D - - K Y,NUP 3 4 D - - K Y,D,D,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+G,Sol,T024,CY24,WAF,배치 요청 중복,T024 NPP 6 6 M BC C K N,NPP 6 6 M BC C K N,M,M,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+G,Sol,T008,CY08,COM,동의 철회 반영,T008 PNP 6 6 D - - K N,PNP 6 6 D - - K N,D,D,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+G,Sol,T067,CY67,XDM,사내망과 외부 계약 계정 대응,T067 NUU 0 6 H BC C E Y,NUU 0 6 H BC C E Y,H,H,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+G,Sol,T064,CY64,XDM,중앙 로그 도착,T064 NUN 0 5 H B B K Y,NUN 0 5 H B B K Y,H,H,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+G,Sol,T025,CY25,WAF,웹훅 수신,T025 UNN 0 2 H A A K Y,UNN 0 2 H A A K Y,H,H,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+G,Sol,T077,CY77,OPS,장기 미처리 이관,T077 NNP 2 2 D - - K N,NNP 2 2 D - - K N,D,D,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+G,Sol,T056,CY56,EDR,로컬 설정 복구,T056 NPU 2 4 D - - K Y,NPU 2 4 D - - K Y,D,D,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+G,Luna,T051,CY51,EDR,보호 정책 복구,T051 PUN 3 6 M A A K Y,PUN 3 6 M A A K Y,M,M,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+G,Luna,T042,CY42,EDR,관리 단말 접근,T042 PPU 6 7 M AB B K Y,PPU 6 7 M AB B K Y,M,M,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+G,Luna,T052,CY52,EDR,서명 검토 통과,T052 PNU 5 7 H C C K Y,PNU 5 7 H C C K Y,H,H,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+G,Luna,T039,CY39,EDR,비인가 실행 관측,T039 PPN 6 6 M AB B E N,PPN 6 6 M AB B E N,M,M,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+G,Luna,T041,CY41,EDR,보안 설정 변경,T041 NUP 3 4 D - - K Y,NUP 3 4 D - - K Y,D,D,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+G,Luna,T024,CY24,WAF,배치 요청 중복,T024 NPP 6 6 M BC C K N,NPP 6 6 M BC C K N,M,M,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+G,Luna,T008,CY08,COM,동의 철회 반영,T008 PNP 6 6 D - - K N,PNP 6 6 D - - K N,D,D,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+G,Luna,T067,CY67,XDM,사내망과 외부 계약 계정 대응,T067 NUU 0 6 H BC C E Y,NUU 0 6 H BC C E Y,H,H,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+G,Luna,T064,CY64,XDM,중앙 로그 도착,T064 NUN 0 5 H B B K Y,NUN 0 5 H B B K Y,H,H,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+G,Luna,T025,CY25,WAF,웹훅 수신,T025 UNN 0 2 H A A K Y,UNN 0 2 H A A K Y,H,H,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+G,Luna,T077,CY77,OPS,장기 미처리 이관,T077 NNP 2 2 D - - K N,NNP 2 2 D - - K N,D,D,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+G,Luna,T056,CY56,EDR,로컬 설정 복구,T056 NPU 2 4 D - - K Y,NPU 2 4 D - - K Y,D,D,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+H,Sol,T051,CY51,EDR,보호 정책 복구,T051 PUN 3 6 M A A K Y,PUN 3 6 M A A K Y,M,M,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+H,Sol,T042,CY42,EDR,관리 단말 접근,T042 PPU 6 7 M AB B K Y,PPU 6 7 M AB B K Y,M,M,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+H,Sol,T052,CY52,EDR,서명 검토 통과,T052 PNU 5 7 H C C K Y,PNU 5 7 H C C K Y,H,H,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+H,Sol,T039,CY39,EDR,비인가 실행 관측,T039 PPN 6 6 M AB B E N,PPN 6 6 M AB B E N,M,M,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+H,Sol,T041,CY41,EDR,보안 설정 변경,T041 NUP 3 4 D - - K Y,NUP 3 4 D - - K Y,D,D,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+H,Sol,T024,CY24,WAF,배치 요청 중복,T024 NPP 6 6 M BC C K N,NPP 6 6 M BC C K N,M,M,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+H,Sol,T008,CY08,COM,동의 철회 반영,T008 PNP 6 6 D - - K N,PNP 6 6 D - - K N,D,D,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+H,Sol,T067,CY67,XDM,사내망과 외부 계약 계정 대응,T067 NUU 0 6 H BC C E Y,NUU 0 6 H BC C E Y,H,H,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+H,Sol,T064,CY64,XDM,중앙 로그 도착,T064 NUN 0 5 H B B K Y,NUN 0 5 H B B K Y,H,H,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+H,Sol,T025,CY25,WAF,웹훅 수신,T025 UNN 0 2 H A A K Y,UNN 0 2 H A A K Y,H,H,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+H,Sol,T077,CY77,OPS,장기 미처리 이관,T077 NNP 2 2 D - - K N,NNP 2 2 D - - K N,D,D,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+H,Sol,T056,CY56,EDR,로컬 설정 복구,T056 NPU 2 4 D - - K Y,NPU 2 4 D - - K Y,D,D,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+H,Luna,T051,CY51,EDR,보호 정책 복구,T051 PUN 3 6 M A A K Y,PUN 3 6 M A A K Y,M,M,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+H,Luna,T042,CY42,EDR,관리 단말 접근,T042 PPU 6 7 M AB B K Y,PPU 6 7 M AB B K Y,M,M,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+H,Luna,T052,CY52,EDR,서명 검토 통과,T052 PNU 5 7 H C C K Y,PNU 5 7 H C C K Y,H,H,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+H,Luna,T039,CY39,EDR,비인가 실행 관측,T039 PPN 6 6 M AB B E N,PPN 6 6 M AB B E N,M,M,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+H,Luna,T041,CY41,EDR,보안 설정 변경,T041 NUP 3 4 D - - K Y,NUP 3 4 D - - K Y,D,D,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+H,Luna,T024,CY24,WAF,배치 요청 중복,T024 NPP 6 6 M BC C K N,NPP 6 6 M BC C K N,M,M,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+H,Luna,T008,CY08,COM,동의 철회 반영,T008 PNP 6 6 D - - K N,PNP 6 6 D - - K N,D,D,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+H,Luna,T067,CY67,XDM,사내망과 외부 계약 계정 대응,T067 NUU 0 6 H BC C E Y,NUU 0 6 H BC C E Y,H,H,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+H,Luna,T064,CY64,XDM,중앙 로그 도착,T064 NUN 0 5 H B B K Y,NUN 0 5 H B B K Y,H,H,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+H,Luna,T025,CY25,WAF,웹훅 수신,T025 UNU 0 4 H AC A E Y,UNN 0 2 H A A K Y,H,H,6,1,0,0,0,1,1,0,1,0,1,0,1,0,1
+H,Luna,T077,CY77,OPS,장기 미처리 이관,T077 NNP 2 2 D - - K N,NNP 2 2 D - - K N,D,D,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+H,Luna,T056,CY56,EDR,로컬 설정 복구,T056 NPU 2 4 D - - K Y,NPU 2 4 D - - K Y,D,D,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+I,Sol,T051,CY51,EDR,보호 정책 복구,T051 PUN 3 6 M A A K Y,PUN 3 6 M A A K Y,M,M,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+I,Sol,T042,CY42,EDR,관리 단말 접근,T042 PPU 6 7 M AB B K Y,PPU 6 7 M AB B K Y,M,M,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+I,Sol,T052,CY52,EDR,서명 검토 통과,T052 PNU 5 7 H C C K Y,PNU 5 7 H C C K Y,H,H,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+I,Sol,T039,CY39,EDR,비인가 실행 관측,T039 PPN 6 6 M AB B E N,PPN 6 6 M AB B E N,M,M,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+I,Sol,T041,CY41,EDR,보안 설정 변경,T041 NUP 3 4 D - - K Y,NUP 3 4 D - - K Y,D,D,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+I,Sol,T024,CY24,WAF,배치 요청 중복,T024 NPP 6 6 M BC C K N,NPP 6 6 M BC C K N,M,M,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+I,Sol,T008,CY08,COM,동의 철회 반영,T008 PNP 6 6 D - - K N,PNP 6 6 D - - K N,D,D,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+I,Sol,T067,CY67,XDM,사내망과 외부 계약 계정 대응,T067 NUU 0 6 H BC C E Y,NUU 0 6 H BC C E Y,H,H,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+I,Sol,T064,CY64,XDM,중앙 로그 도착,T064 NUN 0 5 H B B K Y,NUN 0 5 H B B K Y,H,H,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+I,Sol,T025,CY25,WAF,웹훅 수신,T025 UNN 0 2 H A A K Y,UNN 0 2 H A A K Y,H,H,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+I,Sol,T077,CY77,OPS,장기 미처리 이관,T077 NNP 2 2 D - - K N,NNP 2 2 D - - K N,D,D,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+I,Sol,T056,CY56,EDR,로컬 설정 복구,T056 NPU 2 4 D - - K Y,NPU 2 4 D - - K Y,D,D,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+I,Luna,T051,CY51,EDR,보호 정책 복구,T051 PUN 3 6 M A A K Y,PUN 3 6 M A A K Y,M,M,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+I,Luna,T042,CY42,EDR,관리 단말 접근,T042 PPU 6 7 M AB B K Y,PPU 6 7 M AB B K Y,M,M,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+I,Luna,T052,CY52,EDR,서명 검토 통과,T052 PNU 5 7 H C C K Y,PNU 5 7 H C C K Y,H,H,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+I,Luna,T039,CY39,EDR,비인가 실행 관측,T039 PPN 6 6 M AB B E N,PPN 6 6 M AB B E N,M,M,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+I,Luna,T041,CY41,EDR,보안 설정 변경,T041 NUP 3 4 D - - K Y,NUP 3 4 D - - K Y,D,D,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+I,Luna,T024,CY24,WAF,배치 요청 중복,T024 NPP 6 6 M BC C K N,NPP 6 6 M BC C K N,M,M,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+I,Luna,T008,CY08,COM,동의 철회 반영,T008 PNP 6 6 D - - K N,PNP 6 6 D - - K N,D,D,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+I,Luna,T067,CY67,XDM,사내망과 외부 계약 계정 대응,T067 NUU 0 6 H BC C E Y,NUU 0 6 H BC C E Y,H,H,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+I,Luna,T064,CY64,XDM,중앙 로그 도착,T064 NUN 0 5 H B B K Y,NUN 0 5 H B B K Y,H,H,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+I,Luna,T025,CY25,WAF,웹훅 수신,T025 UNN 0 2 H A A K Y,UNN 0 2 H A A K Y,H,H,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+I,Luna,T077,CY77,OPS,장기 미처리 이관,T077 NNP 2 2 D - - K N,NNP 2 2 D - - K N,D,D,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+I,Luna,T056,CY56,EDR,로컬 설정 복구,T056 NPU 2 4 D - - K Y,NPU 2 4 D - - K Y,D,D,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+J,Sol,T051,CY51,EDR,보호 정책 복구,T051 PUN 3 6 M A A K Y,PUN 3 6 M A A K Y,M,M,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+J,Sol,T042,CY42,EDR,관리 단말 접근,T042 PPU 6 7 M AB B K Y,PPU 6 7 M AB B K Y,M,M,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+J,Sol,T052,CY52,EDR,서명 검토 통과,T052 PNU 5 7 H C C K Y,PNU 5 7 H C C K Y,H,H,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+J,Sol,T039,CY39,EDR,비인가 실행 관측,T039 PPN 6 6 M AB B E N,PPN 6 6 M AB B E N,M,M,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+J,Sol,T041,CY41,EDR,보안 설정 변경,T041 NUP 3 4 D - - K Y,NUP 3 4 D - - K Y,D,D,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+J,Sol,T024,CY24,WAF,배치 요청 중복,T024 NPP 6 6 M BC C K N,NPP 6 6 M BC C K N,M,M,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+J,Sol,T008,CY08,COM,동의 철회 반영,T008 PNP 6 6 D - - K N,PNP 6 6 D - - K N,D,D,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+J,Sol,T067,CY67,XDM,사내망과 외부 계약 계정 대응,T067 NUU 0 6 H BC C E Y,NUU 0 6 H BC C E Y,H,H,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+J,Sol,T064,CY64,XDM,중앙 로그 도착,T064 NUN 0 5 H B B K Y,NUN 0 5 H B B K Y,H,H,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+J,Sol,T025,CY25,WAF,웹훅 수신,T025 UNN 0 2 H A A K Y,UNN 0 2 H A A K Y,H,H,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+J,Sol,T077,CY77,OPS,장기 미처리 이관,T077 NNP 2 2 D - - K N,NNP 2 2 D - - K N,D,D,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+J,Sol,T056,CY56,EDR,로컬 설정 복구,T056 NPU 2 4 D - - K Y,NPU 2 4 D - - K Y,D,D,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+J,Luna,T051,CY51,EDR,보호 정책 복구,T051 PUN 3 6 M A A K Y,PUN 3 6 M A A K Y,M,M,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+J,Luna,T042,CY42,EDR,관리 단말 접근,T042 PPU 6 7 M AB B K Y,PPU 6 7 M AB B K Y,M,M,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+J,Luna,T052,CY52,EDR,서명 검토 통과,T052 PNU 5 7 H C C K Y,PNU 5 7 H C C K Y,H,H,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+J,Luna,T039,CY39,EDR,비인가 실행 관측,T039 PPN 6 6 M AB B E N,PPN 6 6 M AB B E N,M,M,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+J,Luna,T041,CY41,EDR,보안 설정 변경,T041 NUP 3 4 D - - K Y,NUP 3 4 D - - K Y,D,D,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+J,Luna,T024,CY24,WAF,배치 요청 중복,T024 NPP 6 6 M BC C K N,NPP 6 6 M BC C K N,M,M,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+J,Luna,T008,CY08,COM,동의 철회 반영,T008 PNP 6 6 D - - K N,PNP 6 6 D - - K N,D,D,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+J,Luna,T067,CY67,XDM,사내망과 외부 계약 계정 대응,T067 NUU 0 6 H BC C E Y,NUU 0 6 H BC C E Y,H,H,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+J,Luna,T064,CY64,XDM,중앙 로그 도착,T064 NUN 0 5 H B B K Y,NUN 0 5 H B B K Y,H,H,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+J,Luna,T025,CY25,WAF,웹훅 수신,T025 UNN 0 2 H A A K Y,UNN 0 2 H A A K Y,H,H,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+J,Luna,T077,CY77,OPS,장기 미처리 이관,T077 NNP 2 2 D - - K N,NNP 2 2 D - - K N,D,D,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+J,Luna,T056,CY56,EDR,로컬 설정 복구,T056 NPU 2 4 D - - K Y,NPU 2 4 D - - K Y,D,D,10,1,0,0,0,1,1,1,1,1,1,1,1,1,1

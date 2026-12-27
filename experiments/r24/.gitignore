@@ -1,0 +1,7 @@
+# Keep machine-specific runs separate from the published experiment.
+/local-config.json
+/local_runs/
+/15/local/
+/adapter-*/
+/compare-*/
+__pycache__/

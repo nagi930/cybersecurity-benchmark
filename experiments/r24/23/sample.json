@@ -1,0 +1,27 @@
+{
+  "rows": 40,
+  "columns": "발생일시,장비,위협유형,심각도,조치상태,탐지건수,차단건수,담당팀",
+  "duplicate_file": true,
+  "domains": {
+    "WAF": {
+      "n": 24,
+      "detected": 1700,
+      "blocks": 1622,
+      "complete_gap": 0,
+      "impossible": 0
+    },
+    "EDR": {
+      "n": 16,
+      "detected": 1160,
+      "blocks": 1116,
+      "complete_gap": 0,
+      "impossible": 0
+    }
+  },
+  "unknown": 0,
+  "files": [
+    "sample_waf_edr_events_202611 (1).csv",
+    "sample_waf_edr_events_202611.csv"
+  ],
+  "nature": "표본 집계 파일. 실제 관제 여부 미확인. 같은 내용 한 번만 집계. 최종 판정, AI 원문과 수정 이력, 업무 시간 없음."
+}
