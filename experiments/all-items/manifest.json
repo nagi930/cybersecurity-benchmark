@@ -1,0 +1,2231 @@
+{
+  "files": {
+    "dataset/pilot/questions.jsonl": "b8f30333ef4bc7e40a8576ce068e1ce93ebd5ce8fc1128b9c989e489036d3734",
+    "dataset/pilot/answers.jsonl": "dc85cfd65eb03ce9b26e0adcf7005bed2bba123065213bfac9623f8f245216de",
+    "dataset/pilot/hard_items.json": "a9e7c465cb16e530276b9fc1d3c6b0673521fc14d62310fe2a497d8f64ed1081",
+    "dataset/pilot/index.csv": "35fd7e2bb5ddc43d37697ec788d3ad27e15d3d70ba53cf495020933a84328ec0",
+    "dataset/pilot/evidence.jsonl": "47d40870117abe51665edb213d667f951485b1ec62d82fb78b38799177201880",
+    "dataset/pilot/derivations.jsonl": "d85873eec987230703e32dfe72504ebab23434884e2cc62506ec8928a8dabdd6",
+    "dataset/pilot/sources.jsonl": "86a37833a5c5a2f311dbe2484d939ac17a28f73e6559ca06d4beb53fb26c186f",
+    "experiments/incident-review/responses.jsonl": "fe49e5942dab68a58a9f1d03b77d902879b02d9df644460280065d115545ca4b",
+    "experiments/incident-review/packets.csv": "645d73921f17e177c18f7ef50bd3c010a2c93db14ff74e03ee39d594b21a9f29",
+    "experiments/incident-review/prompts/v3.1.txt": "3cce71fa6fb54b734dc238dcb9cf77981770a0bf4da66f2008cb3d45b9fff646",
+    "experiments/incident-review/prompts/v3.2.txt": "394d4dd725e31f2e049b460a2102e60531f3d2ef0df6663ce81dc69de99b92c8",
+    "experiments/all-items/guide.txt": "37b5fea20c5fe48d0abd628ba0a4dffcd2ed6b87319907bccbc0cda149b7ff21",
+    "experiments/all-items/grades.jsonl": "22afc15cb30910d7050cbb6143b0bdb40461197d0a20d12fee338ff1d306a513",
+    "experiments/all-items/repeat.jsonl": "7e00464a0497288626cd48dde90c0f2007126e9c2980dfd3849b6c72faeb86ae",
+    "experiments/all-items/responses_sa.jsonl": "067f5c56411b757c469bba34d0c8fd413bd4d0cba55e8ac3f309003a838f74ca",
+    "experiments/all-items/responses_sb.jsonl": "765d313bfa6c7aab1b234ca95fefaa91c744ecb2985bf1362ecd20c22c5ec3da",
+    "experiments/all-items/responses_la.jsonl": "8f70c1e456089a315f3fabba824f72b466e6e7425721866739cec559e81609c1",
+    "experiments/all-items/responses_lb.jsonl": "456fe521c380bed68ddc45517164c64a93f4a124e4d7f504f9a10a94268beb59",
+    "blueprint/taxonomy.json": "e49ec5e4c3570e2af05c429b8b6c7913724dbbf9411b2fbd36ae67a74cafdb78",
+    "blueprint/competencies/common.jsonl": "18034aa60cb403d493f37bdae1b223e20e360e1ef5466d8e1509fca96abe7d12",
+    "blueprint/competencies/cross_domain.jsonl": "4447281e05f796f6811e606c303e233ccc41b73405831a114cbbb1356d622cf6",
+    "blueprint/competencies/cross_platform.jsonl": "ba577616aeaed01cf023dad260674cb23a2ba0473fa1d5224c2a752f3ec4efd4",
+    "blueprint/competencies/edr.jsonl": "dcc6a15ad4ea58682fd171f345105f417feccbee7eafacafdf34fbf4523f0858",
+    "blueprint/competencies/judge.jsonl": "f6e2f758506fd49d47e9aae99fba45326b556002d7df7a7fbe19212a83b94ddb",
+    "blueprint/competencies/reliability.jsonl": "3c4a63cd99ccab95350c5cf197d7f28e21e07b562ac572997783be0cfe1cbfee",
+    "blueprint/competencies/waf.jsonl": "175fd13720b48207e6644d29bbc46dd2d721c71f96ba97290f13b8a36b01cf1b"
+  },
+  "target_sessions": 120,
+  "reports": 4000,
+  "items": 1000,
+  "batches": [
+    {
+      "batch": "00",
+      "subset": "new900",
+      "ids": [
+        "WAF-W35-674",
+        "EDR-E19-004",
+        "WAF-W40-004",
+        "EDR-E18-004",
+        "XPL-EX03-319",
+        "EDR-E13-008",
+        "REL-R10-002",
+        "EDR-E21-409",
+        "COM-C17-004",
+        "WAF-W38-168",
+        "COM-C04-005",
+        "COM-C16-468",
+        "COM-C18-249",
+        "EDR-E13-005",
+        "COM-C04-362",
+        "WAF-W04-392",
+        "XPL-EX09-002",
+        "XDM-X01-002",
+        "WAF-W17-664",
+        "WAF-W14-004",
+        "COM-C18-003",
+        "WAF-W02-130",
+        "EDR-E04-408",
+        "WAF-W29-001",
+        "WAF-W27-003",
+        "XDM-X02-005",
+        "COM-C02-462",
+        "EDR-E09-003",
+        "WAF-W18-458",
+        "EDR-E12-004",
+        "REL-R05-004",
+        "WAF-W36-002",
+        "REL-R07-002",
+        "WAF-W23-003",
+        "COM-C16-387",
+        "EDR-E07-003",
+        "EDR-E31-424",
+        "EDR-E28-002",
+        "WAF-W09-003",
+        "WAF-W38-454",
+        "REL-R09-002",
+        "COM-C24-685",
+        "COM-C03-679",
+        "XPL-EX04-002",
+        "COM-C11-003"
+      ],
+      "blind_sha256": "d5c87e7ab643a5121e66dea1d68b2ed9023ecd1c32d906c21eb31a1e22d8a6af",
+      "inputs": {
+        "sa": {
+          "packet": "sa00",
+          "sha256": "f6e5abf79e4ccbc1c79347544d64b9714e50a77c6c09d5af0693a39c3ec638c2",
+          "model": "gpt-6.2-sol",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "sb": {
+          "packet": "sb00",
+          "sha256": "fd578ae44232b2f1e7e73bb55870ee70aca1aa6b835ebc1255e26ea6d13cd58c",
+          "model": "gpt-6.2-sol",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        },
+        "la": {
+          "packet": "la00",
+          "sha256": "f6e5abf79e4ccbc1c79347544d64b9714e50a77c6c09d5af0693a39c3ec638c2",
+          "model": "gpt-6-luna",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "lb": {
+          "packet": "lb00",
+          "sha256": "fd578ae44232b2f1e7e73bb55870ee70aca1aa6b835ebc1255e26ea6d13cd58c",
+          "model": "gpt-6-luna",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        }
+      }
+    },
+    {
+      "batch": "01",
+      "subset": "new900",
+      "ids": [
+        "COM-C21-001",
+        "COM-C21-384",
+        "COM-C02-001",
+        "EDR-E09-128",
+        "EDR-E36-003",
+        "EDR-E26-001",
+        "COM-C23-491",
+        "COM-C19-472",
+        "WAF-W17-002",
+        "WAF-W03-431",
+        "WAF-W19-455",
+        "REL-R02-377",
+        "WAF-W19-004",
+        "WAF-W36-447",
+        "EDR-E40-003",
+        "WAF-W18-001",
+        "EDR-E37-302",
+        "COM-C13-005",
+        "XDM-X08-007",
+        "EDR-E30-637",
+        "XPL-EX01-315",
+        "REL-R08-001",
+        "EDR-E11-004",
+        "COM-C12-369",
+        "WAF-W13-003",
+        "EDR-E20-003",
+        "COM-C15-006",
+        "EDR-E22-629",
+        "EDR-E04-003",
+        "XPL-EX03-002",
+        "COM-C18-002",
+        "XDM-X04-005",
+        "EDR-E26-635",
+        "WAF-W20-004",
+        "EDR-E29-002",
+        "WAF-W30-002",
+        "EDR-E29-001",
+        "COM-C06-688",
+        "WAF-W10-001",
+        "COM-C23-003",
+        "XPL-EX05-427",
+        "REL-R08-379",
+        "EDR-E14-004",
+        "XPL-EX10-003",
+        "WAF-W08-003"
+      ],
+      "blind_sha256": "40acecda9ae7e2404a1866b439c1caacb903b280374972f1eb4441fe016c5cda",
+      "inputs": {
+        "sa": {
+          "packet": "sa01",
+          "sha256": "8b7d032da5ee37a98a043c8f30606e0671549681e76026a71508d448a27a8202",
+          "model": "gpt-6.2-sol",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "sb": {
+          "packet": "sb01",
+          "sha256": "5d50b5eb9001d265909eb5a0149901f6b97b4522e9e1fe1cef757411c33498dc",
+          "model": "gpt-6.2-sol",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        },
+        "la": {
+          "packet": "la01",
+          "sha256": "8b7d032da5ee37a98a043c8f30606e0671549681e76026a71508d448a27a8202",
+          "model": "gpt-6-luna",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "lb": {
+          "packet": "lb01",
+          "sha256": "5d50b5eb9001d265909eb5a0149901f6b97b4522e9e1fe1cef757411c33498dc",
+          "model": "gpt-6-luna",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        }
+      }
+    },
+    {
+      "batch": "02",
+      "subset": "new900",
+      "ids": [
+        "WAF-W12-004",
+        "EDR-E23-003",
+        "WAF-W32-001",
+        "COM-C09-365",
+        "COM-C13-003",
+        "EDR-E33-411",
+        "COM-C09-003",
+        "EDR-E17-003",
+        "WAF-W22-203",
+        "XPL-EX08-002",
+        "XDM-X09-007",
+        "WAF-W11-002",
+        "EDR-E24-632",
+        "COM-C19-474",
+        "XPL-EX01-003",
+        "COM-C13-004",
+        "COM-C09-004",
+        "EDR-E14-142",
+        "COM-C15-001",
+        "COM-C19-005",
+        "COM-C06-001",
+        "COM-C18-374",
+        "WAF-W22-003",
+        "WAF-W10-237",
+        "WAF-W18-657",
+        "XDM-X03-005",
+        "WAF-W19-246",
+        "WAF-W10-004",
+        "WAF-W39-002",
+        "WAF-W32-002",
+        "WAF-W14-005",
+        "EDR-E31-002",
+        "WAF-W36-450",
+        "WAF-W13-660",
+        "WAF-W32-439",
+        "EDR-E12-002",
+        "WAF-W31-002",
+        "EDR-E29-239",
+        "WAF-W38-001",
+        "EDR-E05-004",
+        "COM-C14-003",
+        "COM-C11-005",
+        "XDM-X05-001",
+        "WAF-W09-344",
+        "WAF-W35-003"
+      ],
+      "blind_sha256": "c7cf04dfbaebaa0c9bd4237752a7e07b5c8e0872c7c3a50cad0d56f2a7bfef33",
+      "inputs": {
+        "sa": {
+          "packet": "sa02",
+          "sha256": "10112a7c3863bb0c7e2602404c22c0fb41a9c927188605935b62b2fe3a04e0f1",
+          "model": "gpt-6.2-sol",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "sb": {
+          "packet": "sb02",
+          "sha256": "1bb479667a5a1fba71f222ffc9d14f2a2f3c7370c3a6589f13372dea9b2d708b",
+          "model": "gpt-6.2-sol",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        },
+        "la": {
+          "packet": "la02",
+          "sha256": "10112a7c3863bb0c7e2602404c22c0fb41a9c927188605935b62b2fe3a04e0f1",
+          "model": "gpt-6-luna",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "lb": {
+          "packet": "lb02",
+          "sha256": "1bb479667a5a1fba71f222ffc9d14f2a2f3c7370c3a6589f13372dea9b2d708b",
+          "model": "gpt-6-luna",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        }
+      }
+    },
+    {
+      "batch": "03",
+      "subset": "new900",
+      "ids": [
+        "EDR-E32-002",
+        "COM-C02-460",
+        "WAF-W18-655",
+        "COM-C11-001",
+        "EDR-E38-404",
+        "COM-C05-005",
+        "XDM-X06-002",
+        "XPL-EX09-651",
+        "COM-C12-001",
+        "EDR-E37-303",
+        "WAF-W11-003",
+        "EDR-E19-003",
+        "WAF-W06-003",
+        "COM-C23-005",
+        "XPL-EX04-004",
+        "XPL-EX05-322",
+        "WAF-W16-339",
+        "WAF-W05-003",
+        "COM-C10-002",
+        "XDM-X03-611",
+        "XPL-EX08-003",
+        "COM-C15-005",
+        "XDM-X01-604",
+        "COM-C10-004",
+        "XDM-X01-602",
+        "WAF-W17-001",
+        "WAF-W27-443",
+        "COM-C14-004",
+        "WAF-W21-355",
+        "EDR-E10-414",
+        "EDR-E15-001",
+        "WAF-W08-010",
+        "EDR-E34-004",
+        "WAF-W20-002",
+        "COM-C21-005",
+        "XDM-X02-605",
+        "EDR-E38-305",
+        "WAF-W11-004",
+        "XPL-EX03-648",
+        "XDM-X09-002",
+        "XPL-EX02-003",
+        "COM-C14-002",
+        "EDR-E39-645",
+        "XDM-X03-004",
+        "XPL-EX04-430"
+      ],
+      "blind_sha256": "81c826af21acb212ce358826446db99086b73a049475b0ae6a2d4a4bacb12974",
+      "inputs": {
+        "sa": {
+          "packet": "sa03",
+          "sha256": "d5f10c84a87e1154c9d057831456f5a4741bf32492d1edaaec814bdfd25119b0",
+          "model": "gpt-6.2-sol",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "sb": {
+          "packet": "sb03",
+          "sha256": "759d7f5827b05ba9e970d32ee769bf7d73cddcec5385e12b573cdf3dacda5325",
+          "model": "gpt-6.2-sol",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        },
+        "la": {
+          "packet": "la03",
+          "sha256": "d5f10c84a87e1154c9d057831456f5a4741bf32492d1edaaec814bdfd25119b0",
+          "model": "gpt-6-luna",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "lb": {
+          "packet": "lb03",
+          "sha256": "759d7f5827b05ba9e970d32ee769bf7d73cddcec5385e12b573cdf3dacda5325",
+          "model": "gpt-6-luna",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        }
+      }
+    },
+    {
+      "batch": "04",
+      "subset": "new900",
+      "ids": [
+        "EDR-E05-005",
+        "XDM-X04-004",
+        "COM-C03-677",
+        "EDR-E11-628",
+        "XPL-EX09-652",
+        "WAF-W03-003",
+        "WAF-W38-137",
+        "WAF-W35-002",
+        "WAF-W37-334",
+        "WAF-W09-002",
+        "EDR-E01-001",
+        "COM-C25-001",
+        "EDR-E27-003",
+        "COM-C14-464",
+        "COM-C19-376",
+        "WAF-W32-004",
+        "EDR-E32-114",
+        "EDR-E36-222",
+        "XPL-EX04-001",
+        "COM-C16-467",
+        "COM-C03-001",
+        "COM-C25-002",
+        "WAF-W29-672",
+        "COM-C13-002",
+        "EDR-E08-242",
+        "WAF-W33-004",
+        "COM-C02-002",
+        "COM-C09-002",
+        "WAF-W04-003",
+        "XPL-EX07-002",
+        "XDM-X07-006",
+        "EDR-E39-004",
+        "EDR-E01-002",
+        "EDR-E32-005",
+        "WAF-W01-004",
+        "EDR-E16-120",
+        "WAF-W15-002",
+        "EDR-E38-403",
+        "EDR-E04-407",
+        "WAF-W24-003",
+        "WAF-W28-666",
+        "XDM-X03-001",
+        "WAF-W15-486",
+        "COM-C12-004",
+        "EDR-E32-124"
+      ],
+      "blind_sha256": "a21826be19bd39d6ebe0ceacb56c2b42d425e025c9880c5308de61671bffcd75",
+      "inputs": {
+        "sa": {
+          "packet": "sa04",
+          "sha256": "de2f7611746490c0d94e99dc8da5eb78cf6acc9e897c13f15115b49973b2d039",
+          "model": "gpt-6.2-sol",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "sb": {
+          "packet": "sb04",
+          "sha256": "44b4306808c54937809a2913ee6ae1224298e108388eace325cb1e03b26ec420",
+          "model": "gpt-6.2-sol",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        },
+        "la": {
+          "packet": "la04",
+          "sha256": "de2f7611746490c0d94e99dc8da5eb78cf6acc9e897c13f15115b49973b2d039",
+          "model": "gpt-6-luna",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "lb": {
+          "packet": "lb04",
+          "sha256": "44b4306808c54937809a2913ee6ae1224298e108388eace325cb1e03b26ec420",
+          "model": "gpt-6-luna",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        }
+      }
+    },
+    {
+      "batch": "05",
+      "subset": "new900",
+      "ids": [
+        "EDR-E10-003",
+        "XDM-X02-002",
+        "COM-C14-001",
+        "COM-C04-360",
+        "EDR-E40-002",
+        "WAF-W12-005",
+        "WAF-W21-002",
+        "EDR-E24-633",
+        "EDR-E11-001",
+        "WAF-W37-331",
+        "COM-C05-357",
+        "WAF-W10-005",
+        "WAF-W05-001",
+        "WAF-W06-001",
+        "WAF-W21-001",
+        "WAF-W17-337",
+        "XPL-EX04-003",
+        "WAF-W38-004",
+        "EDR-E38-308",
+        "COM-C22-004",
+        "XDM-X08-619",
+        "XPL-EX05-001",
+        "REL-R05-002",
+        "WAF-W36-669",
+        "WAF-W35-001",
+        "XDM-X03-610",
+        "WAF-W34-002",
+        "WAF-W37-452",
+        "COM-C14-005",
+        "EDR-E33-003",
+        "WAF-W04-002",
+        "XDM-X09-626",
+        "WAF-W13-004",
+        "COM-C03-678",
+        "COM-C02-675",
+        "EDR-E08-004",
+        "XDM-X06-001",
+        "EDR-E02-003",
+        "REL-R01-001",
+        "EDR-E39-311",
+        "REL-R05-006",
+        "WAF-W13-002",
+        "COM-C15-003",
+        "XPL-EX05-425",
+        "COM-C21-003"
+      ],
+      "blind_sha256": "da35642507d75e8e8dbed95c24c0d9056d1a9c38fc7787d0f2e8285652cdab05",
+      "inputs": {
+        "sa": {
+          "packet": "sa05",
+          "sha256": "ba35f3fcb47d6272018c69d978df1cb29cfb01fabfff64ec339f17ff01928216",
+          "model": "gpt-6.2-sol",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "sb": {
+          "packet": "sb05",
+          "sha256": "19df8555d3e79d622b5517b3e3b4014cc204a371ffca04780f6ca80fbc391656",
+          "model": "gpt-6.2-sol",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        },
+        "la": {
+          "packet": "la05",
+          "sha256": "ba35f3fcb47d6272018c69d978df1cb29cfb01fabfff64ec339f17ff01928216",
+          "model": "gpt-6-luna",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "lb": {
+          "packet": "lb05",
+          "sha256": "19df8555d3e79d622b5517b3e3b4014cc204a371ffca04780f6ca80fbc391656",
+          "model": "gpt-6-luna",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        }
+      }
+    },
+    {
+      "batch": "06",
+      "subset": "new900",
+      "ids": [
+        "REL-R02-002",
+        "EDR-E30-638",
+        "WAF-W07-348",
+        "WAF-W23-001",
+        "XDM-X08-622",
+        "WAF-W17-338",
+        "EDR-E02-002",
+        "XDM-X04-007",
+        "XDM-X08-004",
+        "EDR-E39-003",
+        "XPL-EX08-001",
+        "EDR-E37-004",
+        "REL-R04-691",
+        "COM-C04-359",
+        "XPL-EX07-001",
+        "XDM-X03-609",
+        "REL-R03-001",
+        "EDR-E39-310",
+        "COM-C12-367",
+        "WAF-W40-003",
+        "EDR-E17-004",
+        "EDR-E16-001",
+        "COM-C04-003",
+        "WAF-W06-005",
+        "COM-C10-001",
+        "WAF-W13-349",
+        "COM-C02-676",
+        "COM-C04-148",
+        "XDM-X04-001",
+        "WAF-W14-003",
+        "REL-R03-002",
+        "EDR-E39-312",
+        "EDR-E33-002",
+        "WAF-W37-451",
+        "EDR-E29-004",
+        "EDR-E10-002",
+        "WAF-W06-345",
+        "WAF-W25-001",
+        "XPL-EX07-003",
+        "XPL-EX07-324",
+        "COM-C14-006",
+        "COM-C05-358",
+        "COM-C13-001",
+        "EDR-E38-307",
+        "XPL-EX09-653"
+      ],
+      "blind_sha256": "1ab4692cb28557b7b5b6835b5de89cef96fe58ccc02dfdf74696516775dd399e",
+      "inputs": {
+        "sa": {
+          "packet": "sa06",
+          "sha256": "ec496811e29b33008292049a0bd6e3c3896eff8a4f13fe515697d0e5fb258ae7",
+          "model": "gpt-6.2-sol",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "sb": {
+          "packet": "sb06",
+          "sha256": "a8360f6456b6ef90326e2c8ed53f75da50ef3548b2d1a8ce114e82b4a4f99efd",
+          "model": "gpt-6.2-sol",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        },
+        "la": {
+          "packet": "la06",
+          "sha256": "ec496811e29b33008292049a0bd6e3c3896eff8a4f13fe515697d0e5fb258ae7",
+          "model": "gpt-6-luna",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "lb": {
+          "packet": "lb06",
+          "sha256": "a8360f6456b6ef90326e2c8ed53f75da50ef3548b2d1a8ce114e82b4a4f99efd",
+          "model": "gpt-6-luna",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        }
+      }
+    },
+    {
+      "batch": "07",
+      "subset": "new900",
+      "ids": [
+        "WAF-W28-386",
+        "EDR-E37-641",
+        "EDR-E13-002",
+        "XDM-X04-006",
+        "EDR-E39-001",
+        "XDM-X08-006",
+        "WAF-W14-438",
+        "WAF-W39-003",
+        "REL-R07-001",
+        "XDM-X03-612",
+        "WAF-W16-002",
+        "COM-C15-466",
+        "COM-C17-371",
+        "WAF-W16-662",
+        "WAF-W10-003",
+        "COM-C23-001",
+        "EDR-E11-003",
+        "EDR-E09-001",
+        "EDR-E15-004",
+        "EDR-E28-419",
+        "REL-R12-002",
+        "WAF-W15-004",
+        "WAF-W28-002",
+        "WAF-W32-441",
+        "WAF-W09-341",
+        "COM-C23-002",
+        "WAF-W11-436",
+        "WAF-W27-001",
+        "WAF-W38-002",
+        "EDR-E10-413",
+        "EDR-E15-417",
+        "EDR-E35-313",
+        "COM-C03-002",
+        "EDR-E18-002",
+        "EDR-E05-003",
+        "EDR-E14-001",
+        "COM-C14-008",
+        "COM-C16-003",
+        "COM-C09-001",
+        "COM-C08-364",
+        "WAF-W27-444",
+        "EDR-E30-003",
+        "EDR-E36-480",
+        "REL-R11-001",
+        "WAF-W09-001"
+      ],
+      "blind_sha256": "15b41157ff8c8676aca15c7a7b9f9cde4acdb560273852fa62ab7905751d2fd4",
+      "inputs": {
+        "sa": {
+          "packet": "sa07",
+          "sha256": "99cd5e0c700ccbbdd0b05fb9018d3c09bb3ffca6c2003786c00842aed7f97b9f",
+          "model": "gpt-6.2-sol",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "sb": {
+          "packet": "sb07",
+          "sha256": "749b26bca7944b5e2331ccf47d15913dc693504243103fdab0b78e56eceb2b7e",
+          "model": "gpt-6.2-sol",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        },
+        "la": {
+          "packet": "la07",
+          "sha256": "99cd5e0c700ccbbdd0b05fb9018d3c09bb3ffca6c2003786c00842aed7f97b9f",
+          "model": "gpt-6-luna",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "lb": {
+          "packet": "lb07",
+          "sha256": "749b26bca7944b5e2331ccf47d15913dc693504243103fdab0b78e56eceb2b7e",
+          "model": "gpt-6-luna",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        }
+      }
+    },
+    {
+      "batch": "08",
+      "subset": "new900",
+      "ids": [
+        "COM-C06-004",
+        "REL-R08-002",
+        "REL-R10-004",
+        "EDR-E08-241",
+        "XDM-X04-614",
+        "EDR-E22-002",
+        "WAF-W38-003",
+        "XDM-X02-007",
+        "XPL-EX01-318",
+        "WAF-W36-004",
+        "COM-C10-003",
+        "EDR-E31-423",
+        "COM-C17-372",
+        "EDR-E06-003",
+        "WAF-W02-001",
+        "XPL-EX04-007",
+        "WAF-W21-003",
+        "EDR-E32-113",
+        "EDR-E21-410",
+        "EDR-E18-003",
+        "WAF-W13-005",
+        "COM-C14-463",
+        "COM-C19-001",
+        "WAF-W15-485",
+        "WAF-W38-167",
+        "XPL-EX09-003",
+        "EDR-E12-001",
+        "COM-C04-244",
+        "EDR-E32-121",
+        "EDR-E30-001",
+        "EDR-E25-003",
+        "EDR-E23-001",
+        "COM-C04-361",
+        "EDR-E10-001",
+        "COM-C23-004",
+        "WAF-W35-673",
+        "XDM-X09-004",
+        "EDR-E30-639",
+        "XPL-EX02-001",
+        "COM-C01-001",
+        "XDM-X10-003",
+        "XDM-X08-003",
+        "COM-C16-388",
+        "WAF-W07-001",
+        "EDR-E37-402"
+      ],
+      "blind_sha256": "fbe6305e1eded0c55deced97f85ee7a19470064c219cf8b22c22918d1ebf6660",
+      "inputs": {
+        "sa": {
+          "packet": "sa08",
+          "sha256": "2bfae19fef34ca0862c77aede4d0accf5026f2a7731759d786430ddc34f6c416",
+          "model": "gpt-6.2-sol",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "sb": {
+          "packet": "sb08",
+          "sha256": "6ee4007096907d01c74c31765bfe1065589edc7c084ba299cbf5b61460633398",
+          "model": "gpt-6.2-sol",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        },
+        "la": {
+          "packet": "la08",
+          "sha256": "2bfae19fef34ca0862c77aede4d0accf5026f2a7731759d786430ddc34f6c416",
+          "model": "gpt-6-luna",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "lb": {
+          "packet": "lb08",
+          "sha256": "6ee4007096907d01c74c31765bfe1065589edc7c084ba299cbf5b61460633398",
+          "model": "gpt-6-luna",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        }
+      }
+    },
+    {
+      "batch": "09",
+      "subset": "new900",
+      "ids": [
+        "WAF-W16-001",
+        "XPL-EX04-005",
+        "XDM-X09-006",
+        "REL-R02-001",
+        "EDR-E03-005",
+        "COM-C07-001",
+        "EDR-E31-001",
+        "EDR-E15-418",
+        "EDR-E03-002",
+        "EDR-E08-003",
+        "REL-R06-382",
+        "WAF-W06-004",
+        "WAF-W04-391",
+        "REL-R12-003",
+        "WAF-W21-356",
+        "EDR-E06-001",
+        "EDR-E04-002",
+        "WAF-W38-453",
+        "WAF-W02-003",
+        "XDM-X02-006",
+        "EDR-E02-478",
+        "COM-C04-004",
+        "WAF-W06-002",
+        "XDM-X03-002",
+        "WAF-W32-442",
+        "REL-R11-002",
+        "COM-C18-250",
+        "COM-C24-686",
+        "WAF-W17-663",
+        "EDR-E39-002",
+        "WAF-W02-129",
+        "WAF-W14-437",
+        "WAF-W19-002",
+        "WAF-W39-004",
+        "WAF-W24-001",
+        "XDM-X01-601",
+        "XPL-EX03-320",
+        "EDR-E38-004",
+        "EDR-E32-122",
+        "XPL-EX01-001",
+        "XDM-X08-001",
+        "COM-C15-465",
+        "XDM-X04-613",
+        "COM-C03-680",
+        "COM-C08-363"
+      ],
+      "blind_sha256": "7c28d4f2c05384de57ee6231fd3bfff29d0c76cf172cc2aabb064f0ef7244336",
+      "inputs": {
+        "sa": {
+          "packet": "sa09",
+          "sha256": "904ae560e0fdf152bbbf39224353596e607860e359153968ac8ee2a6fb7af11f",
+          "model": "gpt-6.2-sol",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "sb": {
+          "packet": "sb09",
+          "sha256": "f6c15bafb2d921a6f304a723ed033dbdb90917ccbfc15e1afb2c865ec0eb836e",
+          "model": "gpt-6.2-sol",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        },
+        "la": {
+          "packet": "la09",
+          "sha256": "904ae560e0fdf152bbbf39224353596e607860e359153968ac8ee2a6fb7af11f",
+          "model": "gpt-6-luna",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "lb": {
+          "packet": "lb09",
+          "sha256": "f6c15bafb2d921a6f304a723ed033dbdb90917ccbfc15e1afb2c865ec0eb836e",
+          "model": "gpt-6-luna",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        }
+      }
+    },
+    {
+      "batch": "10",
+      "subset": "new900",
+      "ids": [
+        "XDM-X09-005",
+        "WAF-W36-449",
+        "WAF-W10-238",
+        "WAF-W30-003",
+        "COM-C01-004",
+        "COM-C05-004",
+        "COM-C01-690",
+        "WAF-W31-001",
+        "COM-C19-002",
+        "EDR-E21-002",
+        "COM-C22-002",
+        "EDR-E14-141",
+        "XPL-EX05-321",
+        "WAF-W14-002",
+        "COM-C02-005",
+        "WAF-W12-001",
+        "EDR-E20-001",
+        "COM-C18-373",
+        "XDM-X01-003",
+        "EDR-E19-002",
+        "EDR-E32-421",
+        "WAF-W18-656",
+        "REL-R06-001",
+        "WAF-W33-667",
+        "REL-R10-003",
+        "WAF-W39-001",
+        "EDR-E04-001",
+        "XDM-X07-617",
+        "WAF-W15-003",
+        "COM-C02-004",
+        "WAF-W03-002",
+        "COM-C05-003",
+        "EDR-E30-004",
+        "WAF-W35-445",
+        "XPL-EX04-006",
+        "EDR-E21-001",
+        "EDR-E38-002",
+        "EDR-E31-003",
+        "REL-R01-002",
+        "EDR-E14-101",
+        "WAF-W06-346",
+        "EDR-E36-001",
+        "REL-R05-693",
+        "COM-C20-002",
+        "XDM-X02-004"
+      ],
+      "blind_sha256": "79d28098fe358ba228f3e8425d89094aea5253ac6226475f08f6647ca4ee42dc",
+      "inputs": {
+        "sa": {
+          "packet": "sa10",
+          "sha256": "d5a4ee01e32c187a6e54c4eb2591a2b3ce43f9723af5d5b8826abcafa4062385",
+          "model": "gpt-6.2-sol",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "sb": {
+          "packet": "sb10",
+          "sha256": "ebc941f2cb1b31a7663487266793c8466f4a1946f57291cc5a3a3d824379f1ef",
+          "model": "gpt-6.2-sol",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        },
+        "la": {
+          "packet": "la10",
+          "sha256": "d5a4ee01e32c187a6e54c4eb2591a2b3ce43f9723af5d5b8826abcafa4062385",
+          "model": "gpt-6-luna",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "lb": {
+          "packet": "lb10",
+          "sha256": "ebc941f2cb1b31a7663487266793c8466f4a1946f57291cc5a3a3d824379f1ef",
+          "model": "gpt-6-luna",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        }
+      }
+    },
+    {
+      "batch": "11",
+      "subset": "new900",
+      "ids": [
+        "XPL-EX03-003",
+        "XPL-EX01-317",
+        "WAF-W33-003",
+        "WAF-W14-001",
+        "COM-C16-002",
+        "XDM-X03-006",
+        "WAF-W38-138",
+        "WAF-W37-004",
+        "WAF-W08-002",
+        "COM-C24-002",
+        "COM-C16-001",
+        "COM-C18-001",
+        "EDR-E08-005",
+        "EDR-E38-306",
+        "WAF-W34-003",
+        "EDR-E35-314",
+        "EDR-E11-416",
+        "WAF-W11-005",
+        "WAF-W19-001",
+        "WAF-W19-245",
+        "WAF-W32-440",
+        "EDR-E08-002",
+        "EDR-E30-640",
+        "COM-C09-366",
+        "WAF-W37-003",
+        "EDR-E29-186",
+        "EDR-E33-412",
+        "XPL-EX02-002",
+        "WAF-W18-457",
+        "COM-C04-243",
+        "WAF-W16-661",
+        "WAF-W22-204",
+        "XDM-X10-002",
+        "WAF-W10-002",
+        "EDR-E22-004",
+        "EDR-E13-007",
+        "REL-R05-001",
+        "WAF-W20-001",
+        "EDR-E09-002",
+        "EDR-E37-401",
+        "EDR-E03-001",
+        "WAF-W09-005",
+        "WAF-W23-004",
+        "EDR-E13-003",
+        "COM-C11-002"
+      ],
+      "blind_sha256": "ab393394226c54aad6b4a40547084efd9a8d9568f989ee05115fb80331b165c5",
+      "inputs": {
+        "sa": {
+          "packet": "sa11",
+          "sha256": "e361548bd87cdd180cac1c1286237989d4d90ed9d6108c70353b15345cb70243",
+          "model": "gpt-6.2-sol",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "sb": {
+          "packet": "sb11",
+          "sha256": "75dd1003d32a10125e8943a0e28cb4ddb9fad96acca5c71b3920bf2297daeec2",
+          "model": "gpt-6.2-sol",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        },
+        "la": {
+          "packet": "la11",
+          "sha256": "e361548bd87cdd180cac1c1286237989d4d90ed9d6108c70353b15345cb70243",
+          "model": "gpt-6-luna",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "lb": {
+          "packet": "lb11",
+          "sha256": "75dd1003d32a10125e8943a0e28cb4ddb9fad96acca5c71b3920bf2297daeec2",
+          "model": "gpt-6-luna",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        }
+      }
+    },
+    {
+      "batch": "12",
+      "subset": "new900",
+      "ids": [
+        "XDM-X07-007",
+        "COM-C12-002",
+        "XDM-X07-001",
+        "EDR-E10-004",
+        "EDR-E07-004",
+        "EDR-E32-422",
+        "WAF-W36-448",
+        "EDR-E29-003",
+        "WAF-W38-236",
+        "WAF-W09-342",
+        "EDR-E28-420",
+        "COM-C16-004",
+        "COM-C05-001",
+        "WAF-W05-004",
+        "COM-C06-003",
+        "EDR-E31-004",
+        "EDR-E38-643",
+        "COM-C18-004",
+        "EDR-E05-406",
+        "EDR-E34-002",
+        "EDR-E22-001",
+        "EDR-E36-479",
+        "EDR-E37-001",
+        "XDM-X08-621",
+        "WAF-W15-005",
+        "XPL-EX09-001",
+        "WAF-W20-003",
+        "XPL-EX01-316",
+        "EDR-E14-233",
+        "EDR-E14-003",
+        "REL-R10-001",
+        "EDR-E33-231",
+        "COM-C24-475",
+        "EDR-E36-004",
+        "EDR-E13-006",
+        "COM-C01-003",
+        "WAF-W35-446",
+        "WAF-W40-002",
+        "XPL-EX05-002",
+        "EDR-E02-001",
+        "XDM-X06-007",
+        "XDM-X07-618",
+        "EDR-E06-004",
+        "WAF-W36-003",
+        "COM-C15-009"
+      ],
+      "blind_sha256": "bbdca8c970d4971f1d3806223d86d7cb337b0a20bc401799350a2055831124e6",
+      "inputs": {
+        "sa": {
+          "packet": "sa12",
+          "sha256": "28520e20050d38ff38a01a0bf4dbc9f60904b1aa191d36857ac639dc14067218",
+          "model": "gpt-6.2-sol",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "sb": {
+          "packet": "sb12",
+          "sha256": "45256d58b60a7f1692a858c08be0a19d12eff1573794df5dbdda38b3e76dc356",
+          "model": "gpt-6.2-sol",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        },
+        "la": {
+          "packet": "la12",
+          "sha256": "28520e20050d38ff38a01a0bf4dbc9f60904b1aa191d36857ac639dc14067218",
+          "model": "gpt-6-luna",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "lb": {
+          "packet": "lb12",
+          "sha256": "45256d58b60a7f1692a858c08be0a19d12eff1573794df5dbdda38b3e76dc356",
+          "model": "gpt-6-luna",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        }
+      }
+    },
+    {
+      "batch": "13",
+      "subset": "new900",
+      "ids": [
+        "EDR-E24-003",
+        "WAF-W19-456",
+        "XDM-X04-002",
+        "WAF-W01-002",
+        "EDR-E16-002",
+        "WAF-W28-001",
+        "WAF-W18-658",
+        "REL-R04-692",
+        "WAF-W02-002",
+        "EDR-E05-405",
+        "EDR-E29-240",
+        "WAF-W12-003",
+        "WAF-W37-333",
+        "WAF-W39-005",
+        "EDR-E16-119",
+        "XPL-EX03-001",
+        "WAF-W31-003",
+        "WAF-W29-671",
+        "COM-C22-003",
+        "EDR-E24-631",
+        "COM-C02-461",
+        "COM-C24-476",
+        "REL-R09-001",
+        "EDR-E14-234",
+        "XPL-EX01-002",
+        "WAF-W13-001",
+        "WAF-W27-002",
+        "XDM-X03-003",
+        "EDR-E21-003",
+        "WAF-W22-001",
+        "COM-C07-003",
+        "WAF-W33-001",
+        "WAF-W11-435",
+        "COM-C20-003",
+        "WAF-W08-007",
+        "WAF-W25-002",
+        "WAF-W15-001",
+        "COM-C12-368",
+        "XPL-EX05-003",
+        "COM-C15-004",
+        "COM-C15-002",
+        "COM-C19-375",
+        "COM-C24-003",
+        "XPL-EX06-003",
+        "EDR-E33-232"
+      ],
+      "blind_sha256": "745db62d5645b4c3f81783a7ad2d56ebcdff5a65370e7a80076d83c89a525a44",
+      "inputs": {
+        "sa": {
+          "packet": "sa13",
+          "sha256": "03d0060d884ec8e27f6f7bdc8356b6849bacef456cc5afd3935c2e2c1e0eb358",
+          "model": "gpt-6.2-sol",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "sb": {
+          "packet": "sb13",
+          "sha256": "3c94e8fd8df51b9aa8a57f7a75d339887e036698a9a5c17b3546acc2edc50810",
+          "model": "gpt-6.2-sol",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        },
+        "la": {
+          "packet": "la13",
+          "sha256": "03d0060d884ec8e27f6f7bdc8356b6849bacef456cc5afd3935c2e2c1e0eb358",
+          "model": "gpt-6-luna",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "lb": {
+          "packet": "lb13",
+          "sha256": "3c94e8fd8df51b9aa8a57f7a75d339887e036698a9a5c17b3546acc2edc50810",
+          "model": "gpt-6-luna",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        }
+      }
+    },
+    {
+      "batch": "14",
+      "subset": "new900",
+      "ids": [
+        "EDR-E33-004",
+        "WAF-W02-136",
+        "COM-C04-002",
+        "EDR-E16-004",
+        "COM-C08-003",
+        "COM-C04-145",
+        "WAF-W07-002",
+        "EDR-E03-003",
+        "COM-C20-684",
+        "COM-C15-008",
+        "XDM-X01-001",
+        "EDR-E17-482",
+        "COM-C20-004",
+        "WAF-W24-002",
+        "XDM-X07-004",
+        "COM-C08-002",
+        "EDR-E33-001",
+        "COM-C01-002",
+        "WAF-W04-001",
+        "WAF-W33-002",
+        "EDR-E13-009",
+        "XPL-EX08-325",
+        "WAF-W26-001",
+        "REL-R09-489",
+        "COM-C17-003",
+        "COM-C16-470",
+        "XPL-EX08-328",
+        "WAF-W16-003",
+        "COM-C17-191",
+        "WAF-W37-001",
+        "COM-C03-003",
+        "WAF-W13-350",
+        "XDM-X06-005",
+        "COM-C06-002",
+        "XDM-X09-624",
+        "COM-C08-001",
+        "WAF-W09-343",
+        "WAF-W11-248",
+        "COM-C19-004",
+        "WAF-W07-347",
+        "EDR-E11-627",
+        "WAF-W38-235",
+        "WAF-W10-352",
+        "REL-R12-001",
+        "WAF-W34-001"
+      ],
+      "blind_sha256": "7560d75c02f60ba9957a11a3adbafd0893bf9142c2b06ea606798bc15d33da51",
+      "inputs": {
+        "sa": {
+          "packet": "sa14",
+          "sha256": "0f9408846b423d8422f8be5cece39fbed051e461a523653e9b62e1ec54a1adc1",
+          "model": "gpt-6.2-sol",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "sb": {
+          "packet": "sb14",
+          "sha256": "90f94a3e127386e2ddf815cb67b2bb86dff21d095b8a3696ab2317fe51bf10c0",
+          "model": "gpt-6.2-sol",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        },
+        "la": {
+          "packet": "la14",
+          "sha256": "0f9408846b423d8422f8be5cece39fbed051e461a523653e9b62e1ec54a1adc1",
+          "model": "gpt-6-luna",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "lb": {
+          "packet": "lb14",
+          "sha256": "90f94a3e127386e2ddf815cb67b2bb86dff21d095b8a3696ab2317fe51bf10c0",
+          "model": "gpt-6-luna",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        }
+      }
+    },
+    {
+      "batch": "15",
+      "subset": "new900",
+      "ids": [
+        "WAF-W29-003",
+        "WAF-W12-002",
+        "EDR-E40-004",
+        "COM-C06-160",
+        "EDR-E22-003",
+        "XDM-X08-005",
+        "WAF-W01-001",
+        "WAF-W05-353",
+        "WAF-W37-002",
+        "WAF-W18-003",
+        "EDR-E17-481",
+        "XDM-X02-607",
+        "EDR-E16-003",
+        "XDM-X05-616",
+        "XDM-X08-620",
+        "EDR-E37-304",
+        "WAF-W17-003",
+        "WAF-W02-135",
+        "WAF-W23-002",
+        "REL-R05-003",
+        "COM-C13-681",
+        "WAF-W08-009",
+        "COM-C17-390",
+        "EDR-E33-005",
+        "XPL-EX06-650",
+        "COM-C14-009",
+        "EDR-E37-002",
+        "XPL-EX09-330",
+        "EDR-E32-003",
+        "WAF-W01-003",
+        "EDR-E06-002",
+        "EDR-E35-001",
+        "EDR-E05-001",
+        "EDR-E27-001",
+        "WAF-W08-001",
+        "COM-C20-487",
+        "WAF-W30-001",
+        "COM-C20-001",
+        "WAF-W10-433",
+        "COM-C25-004",
+        "COM-C12-003",
+        "WAF-W39-336",
+        "EDR-E01-003",
+        "COM-C02-003",
+        "EDR-E14-002"
+      ],
+      "blind_sha256": "d34e677d73325f096102a546594076dc553b1adbe394fb5d927289638869e869",
+      "inputs": {
+        "sa": {
+          "packet": "sa15",
+          "sha256": "9637ebac41a7cca7e9ff71eb301c725bfb1a74f45aeb38265ab13fe31582d8b5",
+          "model": "gpt-6.2-sol",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "sb": {
+          "packet": "sb15",
+          "sha256": "bb7a35a0deb4d60516e7b834761264a4749dfc7cc7a9320a6895ffa205a68b37",
+          "model": "gpt-6.2-sol",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        },
+        "la": {
+          "packet": "la15",
+          "sha256": "9637ebac41a7cca7e9ff71eb301c725bfb1a74f45aeb38265ab13fe31582d8b5",
+          "model": "gpt-6-luna",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "lb": {
+          "packet": "lb15",
+          "sha256": "bb7a35a0deb4d60516e7b834761264a4749dfc7cc7a9320a6895ffa205a68b37",
+          "model": "gpt-6-luna",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        }
+      }
+    },
+    {
+      "batch": "16",
+      "subset": "new900",
+      "ids": [
+        "XDM-X05-615",
+        "WAF-W07-004",
+        "XDM-X06-004",
+        "WAF-W22-002",
+        "XDM-X07-003",
+        "XDM-X01-603",
+        "XDM-X09-003",
+        "COM-C17-002",
+        "XDM-X06-003",
+        "XDM-X02-608",
+        "WAF-W10-351",
+        "XPL-EX04-429",
+        "COM-C08-004",
+        "XPL-EX06-002",
+        "COM-C24-004",
+        "EDR-E20-002",
+        "WAF-W19-003",
+        "XDM-X02-606",
+        "EDR-E23-002",
+        "XDM-X02-003",
+        "EDR-E08-001",
+        "COM-C06-484",
+        "XPL-EX08-327",
+        "WAF-W17-004",
+        "WAF-W05-354",
+        "COM-C21-002",
+        "REL-R08-380",
+        "COM-C20-488",
+        "COM-C13-682",
+        "EDR-E17-002",
+        "XPL-EX04-008",
+        "COM-C05-002",
+        "EDR-E30-002",
+        "EDR-E07-002",
+        "EDR-E18-001",
+        "XDM-X04-003",
+        "WAF-W01-005",
+        "COM-C17-389",
+        "WAF-W25-003",
+        "WAF-W08-006",
+        "XPL-EX09-329",
+        "EDR-E19-001",
+        "XPL-EX06-649",
+        "EDR-E38-003",
+        "XDM-X09-001"
+      ],
+      "blind_sha256": "f3a2c649b2ad83e608ba28c3695c936f8a5e5bde647a7a07b56a33e9ae0f8883",
+      "inputs": {
+        "sa": {
+          "packet": "sa16",
+          "sha256": "e4434929ce4d4e2e352d49b92989f324c0f754c84925b59a27b9fecda5b47600",
+          "model": "gpt-6.2-sol",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "sb": {
+          "packet": "sb16",
+          "sha256": "f340231141cf14de50f56dc1f416509ab1263e7a5e803d929ea6d6f17508b884",
+          "model": "gpt-6.2-sol",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        },
+        "la": {
+          "packet": "la16",
+          "sha256": "e4434929ce4d4e2e352d49b92989f324c0f754c84925b59a27b9fecda5b47600",
+          "model": "gpt-6-luna",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "lb": {
+          "packet": "lb16",
+          "sha256": "f340231141cf14de50f56dc1f416509ab1263e7a5e803d929ea6d6f17508b884",
+          "model": "gpt-6-luna",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        }
+      }
+    },
+    {
+      "batch": "17",
+      "subset": "new900",
+      "ids": [
+        "COM-C06-159",
+        "COM-C06-483",
+        "WAF-W11-247",
+        "EDR-E09-127",
+        "WAF-W26-003",
+        "COM-C22-001",
+        "EDR-E25-002",
+        "EDR-E13-010",
+        "EDR-E26-636",
+        "EDR-E15-003",
+        "EDR-E34-001",
+        "COM-C21-004",
+        "EDR-E12-003",
+        "XDM-X09-625",
+        "COM-C12-370",
+        "REL-R04-002",
+        "WAF-W07-003",
+        "XDM-X05-003",
+        "EDR-E11-002",
+        "COM-C16-469",
+        "COM-C15-010",
+        "COM-C06-687",
+        "XDM-X06-006",
+        "WAF-W18-002",
+        "REL-R09-490",
+        "EDR-E13-004",
+        "COM-C23-492",
+        "EDR-E35-003",
+        "WAF-W35-004",
+        "COM-C20-683",
+        "WAF-W36-001",
+        "EDR-E34-003",
+        "COM-C04-147",
+        "WAF-W08-005",
+        "XDM-X07-005",
+        "WAF-W37-332",
+        "XPL-EX05-426",
+        "XPL-EX06-001",
+        "EDR-E24-634",
+        "COM-C19-003",
+        "XPL-EX10-001",
+        "XDM-X10-001",
+        "EDR-E05-002",
+        "WAF-W39-335",
+        "EDR-E36-002"
+      ],
+      "blind_sha256": "990b5bc0c314e2a8fb9cc2452284f65ff356c191a12c1dc3b2cd73cd05a7ad0a",
+      "inputs": {
+        "sa": {
+          "packet": "sa17",
+          "sha256": "9c70fcfca9f7987c16ff98cccb836368e5c013ec6ac6ce4f8d828e1f9c14bc0e",
+          "model": "gpt-6.2-sol",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "sb": {
+          "packet": "sb17",
+          "sha256": "e91c20b6207ab82f4770b33834b9f2a39d906edb46de58cd71ca78fe7d7ecd94",
+          "model": "gpt-6.2-sol",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        },
+        "la": {
+          "packet": "la17",
+          "sha256": "9c70fcfca9f7987c16ff98cccb836368e5c013ec6ac6ce4f8d828e1f9c14bc0e",
+          "model": "gpt-6-luna",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "lb": {
+          "packet": "lb17",
+          "sha256": "e91c20b6207ab82f4770b33834b9f2a39d906edb46de58cd71ca78fe7d7ecd94",
+          "model": "gpt-6-luna",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        }
+      }
+    },
+    {
+      "batch": "18",
+      "subset": "new900",
+      "ids": [
+        "WAF-W32-003",
+        "EDR-E38-001",
+        "XDM-X03-007",
+        "XPL-EX03-647",
+        "WAF-W08-011",
+        "EDR-E13-001",
+        "EDR-E07-001",
+        "COM-C01-689",
+        "EDR-E37-642",
+        "EDR-E36-221",
+        "COM-C07-004",
+        "WAF-W26-002",
+        "COM-C03-004",
+        "EDR-E26-002",
+        "REL-R02-378",
+        "REL-R06-381",
+        "EDR-E32-004",
+        "EDR-E09-004",
+        "EDR-E38-644",
+        "COM-C15-007",
+        "EDR-E14-102",
+        "EDR-E32-123",
+        "EDR-E29-185",
+        "WAF-W16-340",
+        "EDR-E02-477",
+        "COM-C04-001",
+        "EDR-E17-001",
+        "WAF-W03-001",
+        "COM-C11-004",
+        "XDM-X07-002",
+        "WAF-W08-004",
+        "EDR-E39-646",
+        "XDM-X05-002",
+        "EDR-E40-001",
+        "WAF-W40-001",
+        "REL-R04-001",
+        "EDR-E11-415",
+        "REL-R05-694",
+        "COM-C02-459",
+        "WAF-W09-004",
+        "XPL-EX10-002",
+        "WAF-W28-665",
+        "XDM-X02-001",
+        "WAF-W33-668",
+        "EDR-E37-003"
+      ],
+      "blind_sha256": "d8500465ff3b601a19fcba7a8cb53480cacb0fa27fef52afa35ee5e7b6fd9036",
+      "inputs": {
+        "sa": {
+          "packet": "sa18",
+          "sha256": "cd8b74aa4408ec10a1f0713ec47804a4d4a9b4c18aa641a711c64e3e6b8862e5",
+          "model": "gpt-6.2-sol",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "sb": {
+          "packet": "sb18",
+          "sha256": "af8e65fadc7df0f993f17d95971c1ef12e1331aeb6fc8263421c5433539bc58c",
+          "model": "gpt-6.2-sol",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        },
+        "la": {
+          "packet": "la18",
+          "sha256": "cd8b74aa4408ec10a1f0713ec47804a4d4a9b4c18aa641a711c64e3e6b8862e5",
+          "model": "gpt-6-luna",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "lb": {
+          "packet": "lb18",
+          "sha256": "af8e65fadc7df0f993f17d95971c1ef12e1331aeb6fc8263421c5433539bc58c",
+          "model": "gpt-6-luna",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        }
+      }
+    },
+    {
+      "batch": "19",
+      "subset": "new900",
+      "ids": [
+        "EDR-E22-630",
+        "COM-C25-003",
+        "XPL-EX08-326",
+        "COM-C21-383",
+        "COM-C06-005",
+        "EDR-E28-001",
+        "COM-C17-001",
+        "EDR-E24-001",
+        "WAF-W28-003",
+        "WAF-W08-008",
+        "EDR-E03-004",
+        "COM-C07-002",
+        "COM-C17-192",
+        "XPL-EX09-654",
+        "EDR-E15-002",
+        "COM-C19-471",
+        "EDR-E26-003",
+        "WAF-W11-001",
+        "EDR-E35-002",
+        "XPL-EX05-428",
+        "COM-C04-146",
+        "WAF-W13-659",
+        "EDR-E39-309",
+        "EDR-E35-004",
+        "REL-R05-005",
+        "WAF-W36-670",
+        "WAF-W10-434",
+        "XDM-X09-623",
+        "WAF-W29-002",
+        "COM-C14-007",
+        "WAF-W05-002",
+        "XDM-X08-002",
+        "EDR-E32-001",
+        "EDR-E24-002",
+        "EDR-E37-301",
+        "WAF-W18-004",
+        "EDR-E27-002",
+        "WAF-W28-385",
+        "XPL-EX07-323",
+        "COM-C19-473",
+        "EDR-E28-003",
+        "WAF-W03-432",
+        "COM-C24-001",
+        "REL-R06-002",
+        "EDR-E25-001"
+      ],
+      "blind_sha256": "cf2782c06b8d0a3cb362bb1d0b133b5448fa62099fa8451c0d8035d816e36e22",
+      "inputs": {
+        "sa": {
+          "packet": "sa19",
+          "sha256": "835fa6607754d3e24491956e46b4fbb770f36f6657c4804242835bfd3be13453",
+          "model": "gpt-6.2-sol",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "sb": {
+          "packet": "sb19",
+          "sha256": "06c7a12ddd26598293635bded793f0d79f1e3200319a094abb4cbe781efb7214",
+          "model": "gpt-6.2-sol",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        },
+        "la": {
+          "packet": "la19",
+          "sha256": "835fa6607754d3e24491956e46b4fbb770f36f6657c4804242835bfd3be13453",
+          "model": "gpt-6-luna",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "lb": {
+          "packet": "lb19",
+          "sha256": "06c7a12ddd26598293635bded793f0d79f1e3200319a094abb4cbe781efb7214",
+          "model": "gpt-6-luna",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        }
+      }
+    },
+    {
+      "batch": "20",
+      "subset": "prior100",
+      "ids": [
+        "EDR-E14-509",
+        "EDR-E14-551",
+        "EDR-E40-585",
+        "EDR-E14-579",
+        "WAF-W40-507",
+        "WAF-W40-536",
+        "WAF-W40-518",
+        "WAF-W11-584",
+        "EDR-E14-538",
+        "EDR-E14-594"
+      ],
+      "blind_sha256": "c1489d359716e8ed1163fba34d5c683dcaa42f1438fd4f3fd21ccf9d87b1bedc",
+      "inputs": {
+        "sa": {
+          "packet": "sa0",
+          "sha256": "8d8880de1c41a8c51548e0c18b281e137d3a0974def427d56e02d08bc307e83c",
+          "model": "gpt-6.2-sol",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "sb": {
+          "packet": "sb0",
+          "sha256": "807cf4a6b671bd8148391b499c22b3ffeb1ca726cc9211525158e5cc8fa64d65",
+          "model": "gpt-6.2-sol",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        },
+        "la": {
+          "packet": "la0",
+          "sha256": "8d8880de1c41a8c51548e0c18b281e137d3a0974def427d56e02d08bc307e83c",
+          "model": "gpt-6-luna",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "lb": {
+          "packet": "lb0",
+          "sha256": "807cf4a6b671bd8148391b499c22b3ffeb1ca726cc9211525158e5cc8fa64d65",
+          "model": "gpt-6-luna",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        }
+      }
+    },
+    {
+      "batch": "21",
+      "subset": "prior100",
+      "ids": [
+        "EDR-E40-501",
+        "COM-C06-506",
+        "EDR-E36-511",
+        "WAF-W40-560",
+        "WAF-W40-546",
+        "WAF-W40-574",
+        "WAF-W11-598",
+        "EDR-E40-529",
+        "EDR-E36-596",
+        "WAF-W40-591"
+      ],
+      "blind_sha256": "bea7498898be89588f7ffb5d7a05948be69ecd684118592ee62a71bdd4ac0a65",
+      "inputs": {
+        "sa": {
+          "packet": "sa1",
+          "sha256": "76bc182e67d9d0c5e84e9834280051d73d0f9c960eaa5b8261f3abd342beffdc",
+          "model": "gpt-6.2-sol",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "sb": {
+          "packet": "sb1",
+          "sha256": "227934c9f85b725ace90d8634d7be7ff8a7d339deabee58c13fac65f8c74d71e",
+          "model": "gpt-6.2-sol",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        },
+        "la": {
+          "packet": "la1",
+          "sha256": "76bc182e67d9d0c5e84e9834280051d73d0f9c960eaa5b8261f3abd342beffdc",
+          "model": "gpt-6-luna",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "lb": {
+          "packet": "lb1",
+          "sha256": "227934c9f85b725ace90d8634d7be7ff8a7d339deabee58c13fac65f8c74d71e",
+          "model": "gpt-6-luna",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        }
+      }
+    },
+    {
+      "batch": "22",
+      "subset": "prior100",
+      "ids": [
+        "EDR-E40-599",
+        "COM-C06-562",
+        "EDR-E40-516",
+        "EDR-E36-540",
+        "WAF-W40-577",
+        "WAF-W40-564",
+        "WAF-W11-514",
+        "EDR-E14-566",
+        "EDR-E40-571",
+        "WAF-W11-528"
+      ],
+      "blind_sha256": "05860e4d7d3b4a27192f56fa8cc58bf8457b3be71edaa8f5fbf6e0f2be0ae30d",
+      "inputs": {
+        "sa": {
+          "packet": "sa2",
+          "sha256": "2ff0d8bd817fbd15518a042d187544bded8fe513f08b0ad9230c47f2083ab1b8",
+          "model": "gpt-6.2-sol",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "sb": {
+          "packet": "sb2",
+          "sha256": "ad374dcb1b1657bf90ab4717ee4f6df9a2f6583493c7e724ed0fb718f44a521d",
+          "model": "gpt-6.2-sol",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        },
+        "la": {
+          "packet": "la2",
+          "sha256": "2ff0d8bd817fbd15518a042d187544bded8fe513f08b0ad9230c47f2083ab1b8",
+          "model": "gpt-6-luna",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "lb": {
+          "packet": "lb2",
+          "sha256": "ad374dcb1b1657bf90ab4717ee4f6df9a2f6583493c7e724ed0fb718f44a521d",
+          "model": "gpt-6-luna",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        }
+      }
+    },
+    {
+      "batch": "23",
+      "subset": "prior100",
+      "ids": [
+        "WAF-W11-542",
+        "EDR-E36-568",
+        "EDR-E36-554",
+        "WAF-W40-521",
+        "WAF-W11-570",
+        "COM-C06-589",
+        "WAF-W40-587",
+        "WAF-W40-503",
+        "EDR-E36-582",
+        "COM-C06-547"
+      ],
+      "blind_sha256": "edfcd0303933cb83b1c91e1c58afc888e4cb208731dfe20546c74a426498d5c1",
+      "inputs": {
+        "sa": {
+          "packet": "sa3",
+          "sha256": "66ab9b73da534ccc4c911dd7b2c833af524ffcee7b18c29cffbeeef2c050f76f",
+          "model": "gpt-6.2-sol",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "sb": {
+          "packet": "sb3",
+          "sha256": "525b7c1813ec70546926c8e9982928a94c26657fae859b4fe0d236774ddf84c5",
+          "model": "gpt-6.2-sol",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        },
+        "la": {
+          "packet": "la3",
+          "sha256": "66ab9b73da534ccc4c911dd7b2c833af524ffcee7b18c29cffbeeef2c050f76f",
+          "model": "gpt-6-luna",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "lb": {
+          "packet": "lb3",
+          "sha256": "525b7c1813ec70546926c8e9982928a94c26657fae859b4fe0d236774ddf84c5",
+          "model": "gpt-6-luna",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        }
+      }
+    },
+    {
+      "batch": "24",
+      "subset": "prior100",
+      "ids": [
+        "EDR-E36-526",
+        "WAF-W40-531",
+        "COM-C06-520",
+        "COM-C06-534",
+        "EDR-E40-558",
+        "WAF-W11-556",
+        "EDR-E14-524",
+        "EDR-E40-544",
+        "WAF-W40-550",
+        "COM-C06-575"
+      ],
+      "blind_sha256": "ab2243fde77743fad0dacb15f0fab73e3cf7706fbc2f95ed027df4cac127dcbd",
+      "inputs": {
+        "sa": {
+          "packet": "sa4",
+          "sha256": "1aa107b32662f09a8a259f3858bb6600d52dca0778b743c58e2001ff38723416",
+          "model": "gpt-6.2-sol",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "sb": {
+          "packet": "sb4",
+          "sha256": "cbbf10df497b08b70ae5f3f704333eb9c37427c128910ec7b40e54d2865c3120",
+          "model": "gpt-6.2-sol",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        },
+        "la": {
+          "packet": "la4",
+          "sha256": "1aa107b32662f09a8a259f3858bb6600d52dca0778b743c58e2001ff38723416",
+          "model": "gpt-6-luna",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "lb": {
+          "packet": "lb4",
+          "sha256": "cbbf10df497b08b70ae5f3f704333eb9c37427c128910ec7b40e54d2865c3120",
+          "model": "gpt-6-luna",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        }
+      }
+    },
+    {
+      "batch": "25",
+      "subset": "prior100",
+      "ids": [
+        "WAF-W40-535",
+        "EDR-E14-537",
+        "EDR-E14-552",
+        "WAF-W40-508",
+        "WAF-W40-517",
+        "EDR-E14-593",
+        "EDR-E14-510",
+        "EDR-E14-580",
+        "WAF-W11-583",
+        "EDR-E40-586"
+      ],
+      "blind_sha256": "efb1c9bbb59630605725faff5e0970e3e95397b569734f4dea68d07fea03e353",
+      "inputs": {
+        "sa": {
+          "packet": "sa5",
+          "sha256": "f3d0bd21f459100dba35d60da99620d6cc13fe83a4a5a7eb449269dc9ee50df5",
+          "model": "gpt-6.2-sol",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "sb": {
+          "packet": "sb5",
+          "sha256": "5ef33a8d845bdeeac06a8cd98b3c0ef677e0dda4b58539547c02dc8cc0d3bf00",
+          "model": "gpt-6.2-sol",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        },
+        "la": {
+          "packet": "la5",
+          "sha256": "f3d0bd21f459100dba35d60da99620d6cc13fe83a4a5a7eb449269dc9ee50df5",
+          "model": "gpt-6-luna",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "lb": {
+          "packet": "lb5",
+          "sha256": "5ef33a8d845bdeeac06a8cd98b3c0ef677e0dda4b58539547c02dc8cc0d3bf00",
+          "model": "gpt-6-luna",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        }
+      }
+    },
+    {
+      "batch": "26",
+      "subset": "prior100",
+      "ids": [
+        "EDR-E40-502",
+        "EDR-E36-595",
+        "WAF-W11-597",
+        "WAF-W40-592",
+        "EDR-E40-530",
+        "COM-C06-505",
+        "WAF-W40-559",
+        "WAF-W40-545",
+        "EDR-E36-512",
+        "WAF-W40-573"
+      ],
+      "blind_sha256": "69e883aa3684083ce33c189b15570e52a5db23e1796d767459a9d941f8d9b2c8",
+      "inputs": {
+        "sa": {
+          "packet": "sa6",
+          "sha256": "ad66f96f9aecc2a0c437674261e8b464d3d6d31ba8fa515f41fbb7b8c5062e0d",
+          "model": "gpt-6.2-sol",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "sb": {
+          "packet": "sb6",
+          "sha256": "5c19d48beda5d3da597a76128deb76ad3cf9ea433890024461004830dd24dd76",
+          "model": "gpt-6.2-sol",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        },
+        "la": {
+          "packet": "la6",
+          "sha256": "ad66f96f9aecc2a0c437674261e8b464d3d6d31ba8fa515f41fbb7b8c5062e0d",
+          "model": "gpt-6-luna",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "lb": {
+          "packet": "lb6",
+          "sha256": "5c19d48beda5d3da597a76128deb76ad3cf9ea433890024461004830dd24dd76",
+          "model": "gpt-6-luna",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        }
+      }
+    },
+    {
+      "batch": "27",
+      "subset": "prior100",
+      "ids": [
+        "WAF-W11-513",
+        "WAF-W11-527",
+        "EDR-E40-572",
+        "EDR-E40-600",
+        "EDR-E40-515",
+        "WAF-W40-563",
+        "EDR-E14-565",
+        "COM-C06-561",
+        "WAF-W40-578",
+        "EDR-E36-539"
+      ],
+      "blind_sha256": "429f09f791e10611a921ecf0e5ccce4d52d64e5d683f59899aec92c3b8448b96",
+      "inputs": {
+        "sa": {
+          "packet": "sa7",
+          "sha256": "b03dfb0027f4ada5f79e5b65dec42e33f563a7bb43d8479f6866ff9a5c8f27b1",
+          "model": "gpt-6.2-sol",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "sb": {
+          "packet": "sb7",
+          "sha256": "35b158a1bff8408250f01ca6cf85f9f6e74fcb7e5c35af1066feca323152043e",
+          "model": "gpt-6.2-sol",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        },
+        "la": {
+          "packet": "la7",
+          "sha256": "b03dfb0027f4ada5f79e5b65dec42e33f563a7bb43d8479f6866ff9a5c8f27b1",
+          "model": "gpt-6-luna",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "lb": {
+          "packet": "lb7",
+          "sha256": "35b158a1bff8408250f01ca6cf85f9f6e74fcb7e5c35af1066feca323152043e",
+          "model": "gpt-6-luna",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        }
+      }
+    },
+    {
+      "batch": "28",
+      "subset": "prior100",
+      "ids": [
+        "WAF-W11-541",
+        "WAF-W40-588",
+        "WAF-W40-522",
+        "EDR-E36-581",
+        "EDR-E36-567",
+        "EDR-E36-553",
+        "COM-C06-590",
+        "WAF-W40-504",
+        "WAF-W11-569",
+        "COM-C06-548"
+      ],
+      "blind_sha256": "3fdfae5205eca8e96bf94dcbe69719d28f82eb73e350537e398338a1f2de8654",
+      "inputs": {
+        "sa": {
+          "packet": "sa8",
+          "sha256": "76daca2715b20bc8c8ec22d88fd471c8e8a24844dc90d51796e7bdcbe81818ef",
+          "model": "gpt-6.2-sol",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "sb": {
+          "packet": "sb8",
+          "sha256": "ab2e5dc16fa78c5f147fc83baf0aabea881c80f0c53cf7ec6629d6d48534365a",
+          "model": "gpt-6.2-sol",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        },
+        "la": {
+          "packet": "la8",
+          "sha256": "76daca2715b20bc8c8ec22d88fd471c8e8a24844dc90d51796e7bdcbe81818ef",
+          "model": "gpt-6-luna",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "lb": {
+          "packet": "lb8",
+          "sha256": "ab2e5dc16fa78c5f147fc83baf0aabea881c80f0c53cf7ec6629d6d48534365a",
+          "model": "gpt-6-luna",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        }
+      }
+    },
+    {
+      "batch": "29",
+      "subset": "prior100",
+      "ids": [
+        "WAF-W40-549",
+        "WAF-W11-555",
+        "EDR-E36-525",
+        "COM-C06-519",
+        "COM-C06-576",
+        "WAF-W40-532",
+        "EDR-E40-557",
+        "EDR-E40-543",
+        "EDR-E14-523",
+        "COM-C06-533"
+      ],
+      "blind_sha256": "a187dd70ec2eba6cae58fbefa688f14f39defd01ab1ae2cd018b8604ad37f21c",
+      "inputs": {
+        "sa": {
+          "packet": "sa9",
+          "sha256": "918e5014e427c0093940ee17f051742dc51f7e889884616686b171f19ab2d9e5",
+          "model": "gpt-6.2-sol",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "sb": {
+          "packet": "sb9",
+          "sha256": "2a29657dc1b3031e27af056bfa30d9c676f95ebf9921c6c3f2260240274945ce",
+          "model": "gpt-6.2-sol",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        },
+        "la": {
+          "packet": "la9",
+          "sha256": "918e5014e427c0093940ee17f051742dc51f7e889884616686b171f19ab2d9e5",
+          "model": "gpt-6-luna",
+          "version": "3.1",
+          "reasoning_effort": "high"
+        },
+        "lb": {
+          "packet": "lb9",
+          "sha256": "2a29657dc1b3031e27af056bfa30d9c676f95ebf9921c6c3f2260240274945ce",
+          "model": "gpt-6-luna",
+          "version": "3.2",
+          "reasoning_effort": "high"
+        }
+      }
+    }
+  ],
+  "recheck": [
+    {
+      "batch": "30",
+      "ids": [
+        "EDR-E13-005",
+        "XPL-EX01-315",
+        "COM-C18-374",
+        "WAF-W18-655",
+        "XDM-X04-004",
+        "XDM-X02-002",
+        "XPL-EX07-001",
+        "XDM-X08-006",
+        "EDR-E06-003",
+        "COM-C07-001",
+        "COM-C02-005",
+        "COM-C24-002",
+        "WAF-W09-342",
+        "WAF-W18-658",
+        "EDR-E16-004",
+        "WAF-W05-353",
+        "WAF-W10-351",
+        "COM-C06-159",
+        "COM-C01-689",
+        "XPL-EX05-428"
+      ],
+      "blind_sha256": "a66596e52db933433f5ae1fd90435acdeea82918c792ec5f96ea0797995b4355"
+    },
+    {
+      "batch": "31",
+      "ids": [
+        "EDR-E07-003",
+        "REL-R08-379",
+        "XDM-X03-005",
+        "EDR-E34-004",
+        "EDR-E39-004",
+        "WAF-W13-004",
+        "WAF-W13-349",
+        "WAF-W28-002",
+        "EDR-E10-001",
+        "WAF-W17-663",
+        "WAF-W35-445",
+        "COM-C11-002",
+        "WAF-W36-003",
+        "EDR-E14-234",
+        "COM-C06-002",
+        "COM-C12-003",
+        "WAF-W17-004",
+        "XDM-X06-006",
+        "EDR-E17-001",
+        "XDM-X09-623"
+      ],
+      "blind_sha256": "473866fd14518bd7bd6f75e7d02cd15efbbfe85d7a1b1a36ea136d938d37fd42"
+    },
+    {
+      "batch": "32",
+      "ids": [
+        "EDR-E14-579",
+        "EDR-E40-501",
+        "WAF-W40-577",
+        "WAF-W11-570",
+        "COM-C06-520",
+        "WAF-W40-535",
+        "WAF-W11-597",
+        "EDR-E40-600",
+        "EDR-E36-581",
+        "WAF-W11-555"
+      ],
+      "blind_sha256": "132394e8e565fd9f4dd2c1570c2ce18230193cc0c76e07b904694aed7eaa8e6c"
+    },
+    {
+      "batch": "33",
+      "ids": [
+        "WAF-W40-518",
+        "EDR-E40-529",
+        "WAF-W11-528",
+        "EDR-E36-582",
+        "EDR-E40-544",
+        "EDR-E14-593",
+        "WAF-W40-559",
+        "COM-C06-561",
+        "WAF-W11-569",
+        "WAF-W40-532"
+      ],
+      "blind_sha256": "16f569011ed3bf739e7a270f01c8ff23b93c52968e750dfd20c639b5f94a0545"
+    }
+  ]
+}
