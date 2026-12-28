@@ -1,59 +1,5 @@
 {
   "items": 1000,
-  "models": {
-    "s": "gpt-6.2-sol",
-    "l": "gpt-6-luna"
-  },
-  "reasoning_effort": "high",
-  "arms": [
-    "sa",
-    "sb",
-    "sd",
-    "la",
-    "lb",
-    "ld"
-  ],
-  "reports": 6000,
-  "reused_reports": 4000,
-  "new_reports": 2000,
-  "blind_jobs": 70,
-  "files": {
-    "dataset/pilot/questions.jsonl": "b8f30333ef4bc7e40a8576ce068e1ce93ebd5ce8fc1128b9c989e489036d3734",
-    "dataset/pilot/answers.jsonl": "dc85cfd65eb03ce9b26e0adcf7005bed2bba123065213bfac9623f8f245216de",
-    "dataset/pilot/hard_items.json": "a9e7c465cb16e530276b9fc1d3c6b0673521fc14d62310fe2a497d8f64ed1081",
-    "dataset/pilot/index.csv": "35fd7e2bb5ddc43d37697ec788d3ad27e15d3d70ba53cf495020933a84328ec0",
-    "dataset/pilot/evidence.jsonl": "47d40870117abe51665edb213d667f951485b1ec62d82fb78b38799177201880",
-    "dataset/pilot/derivations.jsonl": "d85873eec987230703e32dfe72504ebab23434884e2cc62506ec8928a8dabdd6",
-    "dataset/pilot/sources.jsonl": "86a37833a5c5a2f311dbe2484d939ac17a28f73e6559ca06d4beb53fb26c186f",
-    "experiments/incident-review/responses.jsonl": "fe49e5942dab68a58a9f1d03b77d902879b02d9df644460280065d115545ca4b",
-    "experiments/incident-review/packets.csv": "645d73921f17e177c18f7ef50bd3c010a2c93db14ff74e03ee39d594b21a9f29",
-    "experiments/incident-review/prompts/v3.1.txt": "3cce71fa6fb54b734dc238dcb9cf77981770a0bf4da66f2008cb3d45b9fff646",
-    "experiments/incident-review/prompts/v3.2.txt": "394d4dd725e31f2e049b460a2102e60531f3d2ef0df6663ce81dc69de99b92c8",
-    "experiments/all-items/guide.txt": "37b5fea20c5fe48d0abd628ba0a4dffcd2ed6b87319907bccbc0cda149b7ff21",
-    "experiments/all-items/grades.jsonl": "22afc15cb30910d7050cbb6143b0bdb40461197d0a20d12fee338ff1d306a513",
-    "experiments/all-items/repeat.jsonl": "7e00464a0497288626cd48dde90c0f2007126e9c2980dfd3849b6c72faeb86ae",
-    "experiments/all-items/responses_sa.jsonl": "067f5c56411b757c469bba34d0c8fd413bd4d0cba55e8ac3f309003a838f74ca",
-    "experiments/all-items/responses_sb.jsonl": "765d313bfa6c7aab1b234ca95fefaa91c744ecb2985bf1362ecd20c22c5ec3da",
-    "experiments/all-items/responses_la.jsonl": "8f70c1e456089a315f3fabba824f72b466e6e7425721866739cec559e81609c1",
-    "experiments/all-items/responses_lb.jsonl": "456fe521c380bed68ddc45517164c64a93f4a124e4d7f504f9a10a94268beb59",
-    "blueprint/taxonomy.json": "e49ec5e4c3570e2af05c429b8b6c7913724dbbf9411b2fbd36ae67a74cafdb78",
-    "blueprint/competencies/common.jsonl": "18034aa60cb403d493f37bdae1b223e20e360e1ef5466d8e1509fca96abe7d12",
-    "blueprint/competencies/cross_domain.jsonl": "4447281e05f796f6811e606c303e233ccc41b73405831a114cbbb1356d622cf6",
-    "blueprint/competencies/cross_platform.jsonl": "ba577616aeaed01cf023dad260674cb23a2ba0473fa1d5224c2a752f3ec4efd4",
-    "blueprint/competencies/edr.jsonl": "dcc6a15ad4ea58682fd171f345105f417feccbee7eafacafdf34fbf4523f0858",
-    "blueprint/competencies/judge.jsonl": "f6e2f758506fd49d47e9aae99fba45326b556002d7df7a7fbe19212a83b94ddb",
-    "blueprint/competencies/reliability.jsonl": "3c4a63cd99ccab95350c5cf197d7f28e21e07b562ac572997783be0cfe1cbfee",
-    "blueprint/competencies/waf.jsonl": "175fd13720b48207e6644d29bbc46dd2d721c71f96ba97290f13b8a36b01cf1b",
-    "experiments/by-type/system.txt": "01b3daf4f5134fd35907b829f495f9c6b2325f0da66f8c0e77a75f1edbe8f4e7",
-    "experiments/by-type/classification.csv": "bf84b5bffb602767336fad51c39e412b9d9ef6de7f1c25a11de3aba38bfcf5c7",
-    "experiments/by-type/types.json": "a6259d3c35020812bb5627651cb61460c5299c4d1e12cfa59bce967031da9676",
-    "experiments/by-type/guide.txt": "16267af8decf393cd4f6a36cffb80638140ea6640ac5e000cb6a082bc84f99ff",
-    "experiments/by-type/responses_sd.jsonl": "25b96c72c190ddb271a8151a15761b3c8c03d9793d63df778ba32248dad57772",
-    "experiments/by-type/responses_ld.jsonl": "250e9bb7d4fdfbb9d91dd3629ef73f9edc19d63e2d54981fab03d44d76946a51",
-    "experiments/by-type/grades.jsonl": "608fac3c9c969ef8eb114fbb28001195ce199e66a513c099fa7e26609f7b767a",
-    "experiments/all-items/manifest.json": "989853ab6100441d394d735f3ec12044c739f0927abdf673e18ca45750769596",
-    "experiments/all-items/detail.csv": "21f49a01480c61dda7454c726d372ca81cfa76d081aef5df8822f2f06cff331c"
-  },
   "batches": [
     {
       "batch": "00",
@@ -105,24 +51,6 @@
         "COM-C11-003"
       ],
       "d_sha256": "1adc0faba5766704868d2d0b75bd55fdaedaffba33b28078e8a97cbaca812e5a",
-      "blind_sha256": "7d52838d152525928c5948d540754919d25bac4a344e788e39d3011ceb0f6844",
-      "jobs": [
-        [
-          "00a",
-          1,
-          15
-        ],
-        [
-          "00b",
-          16,
-          30
-        ],
-        [
-          "00c",
-          31,
-          45
-        ]
-      ],
       "ab_inputs": {
         "sa": {
           "packet": "sa00",
@@ -204,24 +132,6 @@
         "WAF-W08-003"
       ],
       "d_sha256": "3efd288f681a6fb46a8cdef1715d7c85bdf8cc8f4ef9ce8a6fa581514995b4b0",
-      "blind_sha256": "2cd360d5e40dd27e975195277f8e15050d73d0f81dd547796b2c0dda7ed13045",
-      "jobs": [
-        [
-          "01a",
-          1,
-          15
-        ],
-        [
-          "01b",
-          16,
-          30
-        ],
-        [
-          "01c",
-          31,
-          45
-        ]
-      ],
       "ab_inputs": {
         "sa": {
           "packet": "sa01",
@@ -303,24 +213,6 @@
         "WAF-W35-003"
       ],
       "d_sha256": "0d0a1adbb91ad8fee3cb68406e4de4e4074641c21e9ef431db2f0e5a41bb7b96",
-      "blind_sha256": "5bc89d38a87a378fc528ff5a852eff9a3caa58cabd0c6fbb4b494eb0b3972fd8",
-      "jobs": [
-        [
-          "02a",
-          1,
-          15
-        ],
-        [
-          "02b",
-          16,
-          30
-        ],
-        [
-          "02c",
-          31,
-          45
-        ]
-      ],
       "ab_inputs": {
         "sa": {
           "packet": "sa02",
@@ -402,24 +294,6 @@
         "XPL-EX04-430"
       ],
       "d_sha256": "e1edade8e6be90bf97e698377a9decbe86ddbf488f6f1ffacdee25101cd7613f",
-      "blind_sha256": "9a6c7a32c6a52e8453bceec5b388c9636517c6fbd37fceb0aa7dee56b4451a74",
-      "jobs": [
-        [
-          "03a",
-          1,
-          15
-        ],
-        [
-          "03b",
-          16,
-          30
-        ],
-        [
-          "03c",
-          31,
-          45
-        ]
-      ],
       "ab_inputs": {
         "sa": {
           "packet": "sa03",
@@ -501,24 +375,6 @@
         "EDR-E32-124"
       ],
       "d_sha256": "1d0d427e061c4102d48050cd219a55ec25bd2eae064dc40227742ef882804f06",
-      "blind_sha256": "8317df5bc0631155b69c24265437d8ff5b196d095dc50ca5368df1fbf1f16d34",
-      "jobs": [
-        [
-          "04a",
-          1,
-          15
-        ],
-        [
-          "04b",
-          16,
-          30
-        ],
-        [
-          "04c",
-          31,
-          45
-        ]
-      ],
       "ab_inputs": {
         "sa": {
           "packet": "sa04",
@@ -600,24 +456,6 @@
         "COM-C21-003"
       ],
       "d_sha256": "46057c7f0ea2a3da6850c6dec3296dde52c805ad19fb744bcebcde6f144950b6",
-      "blind_sha256": "dfedb29c773e184b707209aee91191d399501cda8a669aeb7c0d1d239c09ff55",
-      "jobs": [
-        [
-          "05a",
-          1,
-          15
-        ],
-        [
-          "05b",
-          16,
-          30
-        ],
-        [
-          "05c",
-          31,
-          45
-        ]
-      ],
       "ab_inputs": {
         "sa": {
           "packet": "sa05",
@@ -699,24 +537,6 @@
         "XPL-EX09-653"
       ],
       "d_sha256": "b68a0dfd65289e74d0565f86b1af6255fe96fc3d6eab3831eda51ee03c3d75d4",
-      "blind_sha256": "411287b8f64af29e217e7dd073993851004432d2ab0d887e6970635b0bf9b328",
-      "jobs": [
-        [
-          "06a",
-          1,
-          15
-        ],
-        [
-          "06b",
-          16,
-          30
-        ],
-        [
-          "06c",
-          31,
-          45
-        ]
-      ],
       "ab_inputs": {
         "sa": {
           "packet": "sa06",
@@ -798,24 +618,6 @@
         "WAF-W09-001"
       ],
       "d_sha256": "96ab11603eb1d209d8d1214f648792d61116aee83da9a4a01597fd474a56213a",
-      "blind_sha256": "0bbd3c4ce39229da9cf4a89d1594cb1b5ff82b9ef96e4799792e85b04a53c832",
-      "jobs": [
-        [
-          "07a",
-          1,
-          15
-        ],
-        [
-          "07b",
-          16,
-          30
-        ],
-        [
-          "07c",
-          31,
-          45
-        ]
-      ],
       "ab_inputs": {
         "sa": {
           "packet": "sa07",
@@ -897,24 +699,6 @@
         "EDR-E37-402"
       ],
       "d_sha256": "d12dc298e925acdeaca864d897c29781b29728044642b2a63aad9e1e8db68c82",
-      "blind_sha256": "15f1235abe33b299d3872ae5d16327cf1ef912d34023a53c991e4c9c6f0cbbbb",
-      "jobs": [
-        [
-          "08a",
-          1,
-          15
-        ],
-        [
-          "08b",
-          16,
-          30
-        ],
-        [
-          "08c",
-          31,
-          45
-        ]
-      ],
       "ab_inputs": {
         "sa": {
           "packet": "sa08",
@@ -996,24 +780,6 @@
         "COM-C08-363"
       ],
       "d_sha256": "6b64cfba848d4bc581e72799eec5bc77eb0de87066514cfd594b0a65b46bba3f",
-      "blind_sha256": "aff854bcddc7717b3b098d9a131459a2fc2782760e2f7ec855cd21663c6453d5",
-      "jobs": [
-        [
-          "09a",
-          1,
-          15
-        ],
-        [
-          "09b",
-          16,
-          30
-        ],
-        [
-          "09c",
-          31,
-          45
-        ]
-      ],
       "ab_inputs": {
         "sa": {
           "packet": "sa09",
@@ -1095,24 +861,6 @@
         "XDM-X02-004"
       ],
       "d_sha256": "c80a7f05792d570dc5eaadb13733a2ecb800092a9b19d6de75dbfbfde82c22b7",
-      "blind_sha256": "059b6fd698e94c4455e4dcac1e44316bf216bc876a49183f321640e9b48a9b0f",
-      "jobs": [
-        [
-          "10a",
-          1,
-          15
-        ],
-        [
-          "10b",
-          16,
-          30
-        ],
-        [
-          "10c",
-          31,
-          45
-        ]
-      ],
       "ab_inputs": {
         "sa": {
           "packet": "sa10",
@@ -1194,24 +942,6 @@
         "COM-C11-002"
       ],
       "d_sha256": "1774dc5eccdac6d4158284f2236b6dce7de22939ca4ff83acb1423b6d5e91a3a",
-      "blind_sha256": "b440de46425d81ecd8494aebd9b1ab1f99247a54fd80904b894e47a5eb0375a7",
-      "jobs": [
-        [
-          "11a",
-          1,
-          15
-        ],
-        [
-          "11b",
-          16,
-          30
-        ],
-        [
-          "11c",
-          31,
-          45
-        ]
-      ],
       "ab_inputs": {
         "sa": {
           "packet": "sa11",
@@ -1293,24 +1023,6 @@
         "COM-C15-009"
       ],
       "d_sha256": "ec31c79cf35fd702d542789e074e7d5180c506e4ce1fc265efd132e5ae247612",
-      "blind_sha256": "69c0d355fb3c4f115a747db6629b129e7e8f99a63fb81d4cadfb84265cb657ff",
-      "jobs": [
-        [
-          "12a",
-          1,
-          15
-        ],
-        [
-          "12b",
-          16,
-          30
-        ],
-        [
-          "12c",
-          31,
-          45
-        ]
-      ],
       "ab_inputs": {
         "sa": {
           "packet": "sa12",
@@ -1392,24 +1104,6 @@
         "EDR-E33-232"
       ],
       "d_sha256": "78f4b0aa1f70d09017c6c8d99a05df650732bc1342089f4766309e29f81983e7",
-      "blind_sha256": "2e4750accabd74ec45bf92a0d8a736b7030a3dffda1a90214fded06219b3c3e9",
-      "jobs": [
-        [
-          "13a",
-          1,
-          15
-        ],
-        [
-          "13b",
-          16,
-          30
-        ],
-        [
-          "13c",
-          31,
-          45
-        ]
-      ],
       "ab_inputs": {
         "sa": {
           "packet": "sa13",
@@ -1491,24 +1185,6 @@
         "WAF-W34-001"
       ],
       "d_sha256": "a46f59b67702729313d28898c12647462d2d6558093e0e5bc1673850c4c30e5c",
-      "blind_sha256": "d72b7b243b8c4a5ac94daf94b2cdef1a884d2c3ab6f7033787c6fee22370ebb0",
-      "jobs": [
-        [
-          "14a",
-          1,
-          15
-        ],
-        [
-          "14b",
-          16,
-          30
-        ],
-        [
-          "14c",
-          31,
-          45
-        ]
-      ],
       "ab_inputs": {
         "sa": {
           "packet": "sa14",
@@ -1590,24 +1266,6 @@
         "EDR-E14-002"
       ],
       "d_sha256": "92a1fae333dc3e9209b14f475ff660bc224d53f2d9660feaf13fd85fe33c09aa",
-      "blind_sha256": "a449dd77252a49c3885b00af93c538623528188491aaf0c1aba247128a5f5335",
-      "jobs": [
-        [
-          "15a",
-          1,
-          15
-        ],
-        [
-          "15b",
-          16,
-          30
-        ],
-        [
-          "15c",
-          31,
-          45
-        ]
-      ],
       "ab_inputs": {
         "sa": {
           "packet": "sa15",
@@ -1689,24 +1347,6 @@
         "XDM-X09-001"
       ],
       "d_sha256": "17a8e03fe349dd6d4fc257d656311ee3c57fdc47d3fc98b5a3429bcb659f67dd",
-      "blind_sha256": "f076f011c5f6fdcb953aa2ddbe22b15c00d61200a1cd87b7706383113ce25f1b",
-      "jobs": [
-        [
-          "16a",
-          1,
-          15
-        ],
-        [
-          "16b",
-          16,
-          30
-        ],
-        [
-          "16c",
-          31,
-          45
-        ]
-      ],
       "ab_inputs": {
         "sa": {
           "packet": "sa16",
@@ -1788,24 +1428,6 @@
         "EDR-E36-002"
       ],
       "d_sha256": "a13fa92d799a9c10486a7a7ef19ac91c069017174c6a0cb602468715f23f5820",
-      "blind_sha256": "32843c59f60639f3d8112378cd200dae60a12a01db6d0e984c9811301141db2c",
-      "jobs": [
-        [
-          "17a",
-          1,
-          15
-        ],
-        [
-          "17b",
-          16,
-          30
-        ],
-        [
-          "17c",
-          31,
-          45
-        ]
-      ],
       "ab_inputs": {
         "sa": {
           "packet": "sa17",
@@ -1887,24 +1509,6 @@
         "EDR-E37-003"
       ],
       "d_sha256": "1a46df1a78210372b68e00b8e2ce8c9e7e968cad82906da3b33071365e0c634f",
-      "blind_sha256": "a0d0be03e42b0d2f71be0819e4dd402e658a98b920cd935f9b4dcb8a6e25ae30",
-      "jobs": [
-        [
-          "18a",
-          1,
-          15
-        ],
-        [
-          "18b",
-          16,
-          30
-        ],
-        [
-          "18c",
-          31,
-          45
-        ]
-      ],
       "ab_inputs": {
         "sa": {
           "packet": "sa18",
@@ -1986,24 +1590,6 @@
         "EDR-E25-001"
       ],
       "d_sha256": "037bae5738cd510df5ea1c5ca6b1aff5794546359a6c472d967c25aac567ffb0",
-      "blind_sha256": "afe736968f14d0386c70ca78f18b18214107621f12bb04aa361c1d5cb45fb4b5",
-      "jobs": [
-        [
-          "19a",
-          1,
-          15
-        ],
-        [
-          "19b",
-          16,
-          30
-        ],
-        [
-          "19c",
-          31,
-          45
-        ]
-      ],
       "ab_inputs": {
         "sa": {
           "packet": "sa19",
@@ -2050,14 +1636,6 @@
         "EDR-E14-594"
       ],
       "d_sha256": "215b1448cf2f35b54f518e9e92006aa4a945b4b4841cfac8e3d1e3b6499d68d0",
-      "blind_sha256": "ee409a43ff2c730b8af3bed1610e899d35a8ddf9fea747c7a3b4a009ba0bd3c2",
-      "jobs": [
-        [
-          "20",
-          1,
-          10
-        ]
-      ],
       "ab_inputs": {
         "sa": {
           "packet": "sa0",
@@ -2104,14 +1682,6 @@
         "WAF-W40-591"
       ],
       "d_sha256": "093bc23d950da569500ab3c88ea08708f8aece95fe2c29ecd8fc9ffa7915ca82",
-      "blind_sha256": "11a2aff3c7d2c7277af3f57cbbd71c86213bc5ab139ede479b7604cb4a6c788c",
-      "jobs": [
-        [
-          "21",
-          1,
-          10
-        ]
-      ],
       "ab_inputs": {
         "sa": {
           "packet": "sa1",
@@ -2158,14 +1728,6 @@
         "WAF-W11-528"
       ],
       "d_sha256": "51299777614aa6fe0139585a05072258712ddbca743fca027fa5de9007d9e9b5",
-      "blind_sha256": "12038fcd580ca8d2a03b6872e046f471431aa815e32fa6fae19d681b12fa32e1",
-      "jobs": [
-        [
-          "22",
-          1,
-          10
-        ]
-      ],
       "ab_inputs": {
         "sa": {
           "packet": "sa2",
@@ -2212,14 +1774,6 @@
         "COM-C06-547"
       ],
       "d_sha256": "2376f6b06b88c840f9ffaf5f5df416e5005cb4a71b7463b756b7fc9c805f298e",
-      "blind_sha256": "337fa4f7bac7d32511959c15fe61dcb77111d239723642a1ef114d491e53d195",
-      "jobs": [
-        [
-          "23",
-          1,
-          10
-        ]
-      ],
       "ab_inputs": {
         "sa": {
           "packet": "sa3",
@@ -2266,14 +1820,6 @@
         "COM-C06-575"
       ],
       "d_sha256": "11e2a33e8fb610e4d01394ff0a9ead7deb62ab3dd901dd8d26dbc47fde460ab9",
-      "blind_sha256": "e7b49844463ab4fc2a981b853c4e903f9c97bf33d2eb06e7c59d2dd32b6d6105",
-      "jobs": [
-        [
-          "24",
-          1,
-          10
-        ]
-      ],
       "ab_inputs": {
         "sa": {
           "packet": "sa4",
@@ -2320,14 +1866,6 @@
         "EDR-E40-586"
       ],
       "d_sha256": "fbb980c981e9f621f1b462baca1f56b89cb36688ddcfc1e8cb5d21c732907d24",
-      "blind_sha256": "624514dc1b38bfe0c2f4271dbc24e8d59ed767a57c5c0e07eac22673d10307c4",
-      "jobs": [
-        [
-          "25",
-          1,
-          10
-        ]
-      ],
       "ab_inputs": {
         "sa": {
           "packet": "sa5",
@@ -2374,14 +1912,6 @@
         "WAF-W40-573"
       ],
       "d_sha256": "113fe40ee1e25aa3e622aa3a07bd13dc5e0346f2e2b7555524df92c9d0fbf94e",
-      "blind_sha256": "3b32000601f1f701537ecf81379a96f533836384c177a391dc50a8e855ccb75b",
-      "jobs": [
-        [
-          "26",
-          1,
-          10
-        ]
-      ],
       "ab_inputs": {
         "sa": {
           "packet": "sa6",
@@ -2428,14 +1958,6 @@
         "EDR-E36-539"
       ],
       "d_sha256": "92b8aa5c149957d47f496efc33e1d9b263ec36c2af4e9332c312492f24ae7109",
-      "blind_sha256": "5a72ca7dda59ef62faf2bdf42cd9a820b44294efccff54011c9ee2df4053589c",
-      "jobs": [
-        [
-          "27",
-          1,
-          10
-        ]
-      ],
       "ab_inputs": {
         "sa": {
           "packet": "sa7",
@@ -2482,14 +2004,6 @@
         "COM-C06-548"
       ],
       "d_sha256": "cd29830609ef4221b2bf629ca398c16dfb2f695ea670d8af574b9dcf1e1cf56f",
-      "blind_sha256": "777609b8af70f6804b24950d63efbea9cb78cd8c93372e6008e718e8bf39a96e",
-      "jobs": [
-        [
-          "28",
-          1,
-          10
-        ]
-      ],
       "ab_inputs": {
         "sa": {
           "packet": "sa8",
@@ -2536,14 +2050,6 @@
         "COM-C06-533"
       ],
       "d_sha256": "7a2ef6b9bd4aa74507b9bf336bbbf0a7bd7f8ad16959e0858269f64734239ed7",
-      "blind_sha256": "357ce3699ea977b2899c313ce9f4f632e68eadcf9d7fb33d1565e3993142ae67",
-      "jobs": [
-        [
-          "29",
-          1,
-          10
-        ]
-      ],
       "ab_inputs": {
         "sa": {
           "packet": "sa9",

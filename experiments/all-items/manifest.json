@@ -1,34 +1,4 @@
 {
-  "files": {
-    "dataset/pilot/questions.jsonl": "b8f30333ef4bc7e40a8576ce068e1ce93ebd5ce8fc1128b9c989e489036d3734",
-    "dataset/pilot/answers.jsonl": "dc85cfd65eb03ce9b26e0adcf7005bed2bba123065213bfac9623f8f245216de",
-    "dataset/pilot/hard_items.json": "a9e7c465cb16e530276b9fc1d3c6b0673521fc14d62310fe2a497d8f64ed1081",
-    "dataset/pilot/index.csv": "35fd7e2bb5ddc43d37697ec788d3ad27e15d3d70ba53cf495020933a84328ec0",
-    "dataset/pilot/evidence.jsonl": "47d40870117abe51665edb213d667f951485b1ec62d82fb78b38799177201880",
-    "dataset/pilot/derivations.jsonl": "d85873eec987230703e32dfe72504ebab23434884e2cc62506ec8928a8dabdd6",
-    "dataset/pilot/sources.jsonl": "86a37833a5c5a2f311dbe2484d939ac17a28f73e6559ca06d4beb53fb26c186f",
-    "experiments/incident-review/responses.jsonl": "fe49e5942dab68a58a9f1d03b77d902879b02d9df644460280065d115545ca4b",
-    "experiments/incident-review/packets.csv": "645d73921f17e177c18f7ef50bd3c010a2c93db14ff74e03ee39d594b21a9f29",
-    "experiments/incident-review/prompts/v3.1.txt": "3cce71fa6fb54b734dc238dcb9cf77981770a0bf4da66f2008cb3d45b9fff646",
-    "experiments/incident-review/prompts/v3.2.txt": "394d4dd725e31f2e049b460a2102e60531f3d2ef0df6663ce81dc69de99b92c8",
-    "experiments/all-items/guide.txt": "37b5fea20c5fe48d0abd628ba0a4dffcd2ed6b87319907bccbc0cda149b7ff21",
-    "experiments/all-items/grades.jsonl": "22afc15cb30910d7050cbb6143b0bdb40461197d0a20d12fee338ff1d306a513",
-    "experiments/all-items/repeat.jsonl": "7e00464a0497288626cd48dde90c0f2007126e9c2980dfd3849b6c72faeb86ae",
-    "experiments/all-items/responses_sa.jsonl": "067f5c56411b757c469bba34d0c8fd413bd4d0cba55e8ac3f309003a838f74ca",
-    "experiments/all-items/responses_sb.jsonl": "765d313bfa6c7aab1b234ca95fefaa91c744ecb2985bf1362ecd20c22c5ec3da",
-    "experiments/all-items/responses_la.jsonl": "8f70c1e456089a315f3fabba824f72b466e6e7425721866739cec559e81609c1",
-    "experiments/all-items/responses_lb.jsonl": "456fe521c380bed68ddc45517164c64a93f4a124e4d7f504f9a10a94268beb59",
-    "blueprint/taxonomy.json": "e49ec5e4c3570e2af05c429b8b6c7913724dbbf9411b2fbd36ae67a74cafdb78",
-    "blueprint/competencies/common.jsonl": "18034aa60cb403d493f37bdae1b223e20e360e1ef5466d8e1509fca96abe7d12",
-    "blueprint/competencies/cross_domain.jsonl": "4447281e05f796f6811e606c303e233ccc41b73405831a114cbbb1356d622cf6",
-    "blueprint/competencies/cross_platform.jsonl": "ba577616aeaed01cf023dad260674cb23a2ba0473fa1d5224c2a752f3ec4efd4",
-    "blueprint/competencies/edr.jsonl": "dcc6a15ad4ea58682fd171f345105f417feccbee7eafacafdf34fbf4523f0858",
-    "blueprint/competencies/judge.jsonl": "f6e2f758506fd49d47e9aae99fba45326b556002d7df7a7fbe19212a83b94ddb",
-    "blueprint/competencies/reliability.jsonl": "3c4a63cd99ccab95350c5cf197d7f28e21e07b562ac572997783be0cfe1cbfee",
-    "blueprint/competencies/waf.jsonl": "175fd13720b48207e6644d29bbc46dd2d721c71f96ba97290f13b8a36b01cf1b"
-  },
-  "target_sessions": 120,
-  "reports": 4000,
   "items": 1000,
   "batches": [
     {
@@ -81,7 +51,6 @@
         "XPL-EX04-002",
         "COM-C11-003"
       ],
-      "blind_sha256": "d5c87e7ab643a5121e66dea1d68b2ed9023ecd1c32d906c21eb31a1e22d8a6af",
       "inputs": {
         "sa": {
           "packet": "sa00",
@@ -163,7 +132,6 @@
         "XPL-EX10-003",
         "WAF-W08-003"
       ],
-      "blind_sha256": "40acecda9ae7e2404a1866b439c1caacb903b280374972f1eb4441fe016c5cda",
       "inputs": {
         "sa": {
           "packet": "sa01",
@@ -245,7 +213,6 @@
         "WAF-W09-344",
         "WAF-W35-003"
       ],
-      "blind_sha256": "c7cf04dfbaebaa0c9bd4237752a7e07b5c8e0872c7c3a50cad0d56f2a7bfef33",
       "inputs": {
         "sa": {
           "packet": "sa02",
@@ -327,7 +294,6 @@
         "XDM-X03-004",
         "XPL-EX04-430"
       ],
-      "blind_sha256": "81c826af21acb212ce358826446db99086b73a049475b0ae6a2d4a4bacb12974",
       "inputs": {
         "sa": {
           "packet": "sa03",
@@ -409,7 +375,6 @@
         "COM-C12-004",
         "EDR-E32-124"
       ],
-      "blind_sha256": "a21826be19bd39d6ebe0ceacb56c2b42d425e025c9880c5308de61671bffcd75",
       "inputs": {
         "sa": {
           "packet": "sa04",
@@ -491,7 +456,6 @@
         "XPL-EX05-425",
         "COM-C21-003"
       ],
-      "blind_sha256": "da35642507d75e8e8dbed95c24c0d9056d1a9c38fc7787d0f2e8285652cdab05",
       "inputs": {
         "sa": {
           "packet": "sa05",
@@ -573,7 +537,6 @@
         "EDR-E38-307",
         "XPL-EX09-653"
       ],
-      "blind_sha256": "1ab4692cb28557b7b5b6835b5de89cef96fe58ccc02dfdf74696516775dd399e",
       "inputs": {
         "sa": {
           "packet": "sa06",
@@ -655,7 +618,6 @@
         "REL-R11-001",
         "WAF-W09-001"
       ],
-      "blind_sha256": "15b41157ff8c8676aca15c7a7b9f9cde4acdb560273852fa62ab7905751d2fd4",
       "inputs": {
         "sa": {
           "packet": "sa07",
@@ -737,7 +699,6 @@
         "WAF-W07-001",
         "EDR-E37-402"
       ],
-      "blind_sha256": "fbe6305e1eded0c55deced97f85ee7a19470064c219cf8b22c22918d1ebf6660",
       "inputs": {
         "sa": {
           "packet": "sa08",
@@ -819,7 +780,6 @@
         "COM-C03-680",
         "COM-C08-363"
       ],
-      "blind_sha256": "7c28d4f2c05384de57ee6231fd3bfff29d0c76cf172cc2aabb064f0ef7244336",
       "inputs": {
         "sa": {
           "packet": "sa09",
@@ -901,7 +861,6 @@
         "COM-C20-002",
         "XDM-X02-004"
       ],
-      "blind_sha256": "79d28098fe358ba228f3e8425d89094aea5253ac6226475f08f6647ca4ee42dc",
       "inputs": {
         "sa": {
           "packet": "sa10",
@@ -983,7 +942,6 @@
         "EDR-E13-003",
         "COM-C11-002"
       ],
-      "blind_sha256": "ab393394226c54aad6b4a40547084efd9a8d9568f989ee05115fb80331b165c5",
       "inputs": {
         "sa": {
           "packet": "sa11",
@@ -1065,7 +1023,6 @@
         "WAF-W36-003",
         "COM-C15-009"
       ],
-      "blind_sha256": "bbdca8c970d4971f1d3806223d86d7cb337b0a20bc401799350a2055831124e6",
       "inputs": {
         "sa": {
           "packet": "sa12",
@@ -1147,7 +1104,6 @@
         "XPL-EX06-003",
         "EDR-E33-232"
       ],
-      "blind_sha256": "745db62d5645b4c3f81783a7ad2d56ebcdff5a65370e7a80076d83c89a525a44",
       "inputs": {
         "sa": {
           "packet": "sa13",
@@ -1229,7 +1185,6 @@
         "REL-R12-001",
         "WAF-W34-001"
       ],
-      "blind_sha256": "7560d75c02f60ba9957a11a3adbafd0893bf9142c2b06ea606798bc15d33da51",
       "inputs": {
         "sa": {
           "packet": "sa14",
@@ -1311,7 +1266,6 @@
         "COM-C02-003",
         "EDR-E14-002"
       ],
-      "blind_sha256": "d34e677d73325f096102a546594076dc553b1adbe394fb5d927289638869e869",
       "inputs": {
         "sa": {
           "packet": "sa15",
@@ -1393,7 +1347,6 @@
         "EDR-E38-003",
         "XDM-X09-001"
       ],
-      "blind_sha256": "f3a2c649b2ad83e608ba28c3695c936f8a5e5bde647a7a07b56a33e9ae0f8883",
       "inputs": {
         "sa": {
           "packet": "sa16",
@@ -1475,7 +1428,6 @@
         "WAF-W39-335",
         "EDR-E36-002"
       ],
-      "blind_sha256": "990b5bc0c314e2a8fb9cc2452284f65ff356c191a12c1dc3b2cd73cd05a7ad0a",
       "inputs": {
         "sa": {
           "packet": "sa17",
@@ -1557,7 +1509,6 @@
         "WAF-W33-668",
         "EDR-E37-003"
       ],
-      "blind_sha256": "d8500465ff3b601a19fcba7a8cb53480cacb0fa27fef52afa35ee5e7b6fd9036",
       "inputs": {
         "sa": {
           "packet": "sa18",
@@ -1639,7 +1590,6 @@
         "REL-R06-002",
         "EDR-E25-001"
       ],
-      "blind_sha256": "cf2782c06b8d0a3cb362bb1d0b133b5448fa62099fa8451c0d8035d816e36e22",
       "inputs": {
         "sa": {
           "packet": "sa19",
@@ -1686,7 +1636,6 @@
         "EDR-E14-538",
         "EDR-E14-594"
       ],
-      "blind_sha256": "c1489d359716e8ed1163fba34d5c683dcaa42f1438fd4f3fd21ccf9d87b1bedc",
       "inputs": {
         "sa": {
           "packet": "sa0",
@@ -1733,7 +1682,6 @@
         "EDR-E36-596",
         "WAF-W40-591"
       ],
-      "blind_sha256": "bea7498898be89588f7ffb5d7a05948be69ecd684118592ee62a71bdd4ac0a65",
       "inputs": {
         "sa": {
           "packet": "sa1",
@@ -1780,7 +1728,6 @@
         "EDR-E40-571",
         "WAF-W11-528"
       ],
-      "blind_sha256": "05860e4d7d3b4a27192f56fa8cc58bf8457b3be71edaa8f5fbf6e0f2be0ae30d",
       "inputs": {
         "sa": {
           "packet": "sa2",
@@ -1827,7 +1774,6 @@
         "EDR-E36-582",
         "COM-C06-547"
       ],
-      "blind_sha256": "edfcd0303933cb83b1c91e1c58afc888e4cb208731dfe20546c74a426498d5c1",
       "inputs": {
         "sa": {
           "packet": "sa3",
@@ -1874,7 +1820,6 @@
         "WAF-W40-550",
         "COM-C06-575"
       ],
-      "blind_sha256": "ab2243fde77743fad0dacb15f0fab73e3cf7706fbc2f95ed027df4cac127dcbd",
       "inputs": {
         "sa": {
           "packet": "sa4",
@@ -1921,7 +1866,6 @@
         "WAF-W11-583",
         "EDR-E40-586"
       ],
-      "blind_sha256": "efb1c9bbb59630605725faff5e0970e3e95397b569734f4dea68d07fea03e353",
       "inputs": {
         "sa": {
           "packet": "sa5",
@@ -1968,7 +1912,6 @@
         "EDR-E36-512",
         "WAF-W40-573"
       ],
-      "blind_sha256": "69e883aa3684083ce33c189b15570e52a5db23e1796d767459a9d941f8d9b2c8",
       "inputs": {
         "sa": {
           "packet": "sa6",
@@ -2015,7 +1958,6 @@
         "WAF-W40-578",
         "EDR-E36-539"
       ],
-      "blind_sha256": "429f09f791e10611a921ecf0e5ccce4d52d64e5d683f59899aec92c3b8448b96",
       "inputs": {
         "sa": {
           "packet": "sa7",
@@ -2062,7 +2004,6 @@
         "WAF-W11-569",
         "COM-C06-548"
       ],
-      "blind_sha256": "3fdfae5205eca8e96bf94dcbe69719d28f82eb73e350537e398338a1f2de8654",
       "inputs": {
         "sa": {
           "packet": "sa8",
@@ -2109,7 +2050,6 @@
         "EDR-E14-523",
         "COM-C06-533"
       ],
-      "blind_sha256": "a187dd70ec2eba6cae58fbefa688f14f39defd01ab1ae2cd018b8604ad37f21c",
       "inputs": {
         "sa": {
           "packet": "sa9",
@@ -2140,92 +2080,6 @@
           "reasoning_effort": "high"
         }
       }
-    }
-  ],
-  "recheck": [
-    {
-      "batch": "30",
-      "ids": [
-        "EDR-E13-005",
-        "XPL-EX01-315",
-        "COM-C18-374",
-        "WAF-W18-655",
-        "XDM-X04-004",
-        "XDM-X02-002",
-        "XPL-EX07-001",
-        "XDM-X08-006",
-        "EDR-E06-003",
-        "COM-C07-001",
-        "COM-C02-005",
-        "COM-C24-002",
-        "WAF-W09-342",
-        "WAF-W18-658",
-        "EDR-E16-004",
-        "WAF-W05-353",
-        "WAF-W10-351",
-        "COM-C06-159",
-        "COM-C01-689",
-        "XPL-EX05-428"
-      ],
-      "blind_sha256": "a66596e52db933433f5ae1fd90435acdeea82918c792ec5f96ea0797995b4355"
-    },
-    {
-      "batch": "31",
-      "ids": [
-        "EDR-E07-003",
-        "REL-R08-379",
-        "XDM-X03-005",
-        "EDR-E34-004",
-        "EDR-E39-004",
-        "WAF-W13-004",
-        "WAF-W13-349",
-        "WAF-W28-002",
-        "EDR-E10-001",
-        "WAF-W17-663",
-        "WAF-W35-445",
-        "COM-C11-002",
-        "WAF-W36-003",
-        "EDR-E14-234",
-        "COM-C06-002",
-        "COM-C12-003",
-        "WAF-W17-004",
-        "XDM-X06-006",
-        "EDR-E17-001",
-        "XDM-X09-623"
-      ],
-      "blind_sha256": "473866fd14518bd7bd6f75e7d02cd15efbbfe85d7a1b1a36ea136d938d37fd42"
-    },
-    {
-      "batch": "32",
-      "ids": [
-        "EDR-E14-579",
-        "EDR-E40-501",
-        "WAF-W40-577",
-        "WAF-W11-570",
-        "COM-C06-520",
-        "WAF-W40-535",
-        "WAF-W11-597",
-        "EDR-E40-600",
-        "EDR-E36-581",
-        "WAF-W11-555"
-      ],
-      "blind_sha256": "132394e8e565fd9f4dd2c1570c2ce18230193cc0c76e07b904694aed7eaa8e6c"
-    },
-    {
-      "batch": "33",
-      "ids": [
-        "WAF-W40-518",
-        "EDR-E40-529",
-        "WAF-W11-528",
-        "EDR-E36-582",
-        "EDR-E40-544",
-        "EDR-E14-593",
-        "WAF-W40-559",
-        "COM-C06-561",
-        "WAF-W11-569",
-        "WAF-W40-532"
-      ],
-      "blind_sha256": "16f569011ed3bf739e7a270f01c8ff23b93c52968e750dfd20c639b5f94a0545"
     }
   ]
 }
