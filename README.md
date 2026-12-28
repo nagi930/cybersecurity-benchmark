@@ -2,9 +2,29 @@
 
 보안 분석 LLM을 평가하는 한국어 벤치마크입니다. WAF, EDR, 공통 보안 지식과 증거 기반 판단 능력을 rubric으로 채점합니다.
 
+## 보안관제 실무 평가 3K.1
+
+**3,000문항 공개 검토본**　2026-12-28
+
+[HTML 와이어프레임 내려받기](https://github.com/nagi930/cybersecurity-benchmark/raw/refs/heads/main/dataset/soc3000/SOC-3000.html)　[전체 데이터와 검증 도구 내려받기](https://github.com/nagi930/cybersecurity-benchmark/raw/refs/heads/main/dataset/soc3000/SOC-3000.zip)　[문항 및 평가 지침](dataset/soc3000/)　[단계별 검토 내역](dataset/soc3000/stage_review.csv)
+
+1,600건을 기준으로 9단계에 걸쳐 1,400건을 추가했습니다. 15개 영역, 271개 세부 영역, 682개 역량과 28개 질문 유형으로 구성했습니다. 전 문항은 [통합 JSONL 압축본](dataset/soc3000/benchmark.jsonl.gz)에도 들어 있습니다. HTML은 내려받아 브라우저에서 열어 주세요.
+
+| 주 평가 부문 | 문항 수 |
+|---|---:|
+| Security Knowledge | 320 |
+| Security Analysis | 1,951 |
+| Security Operations | 729 |
+
+3,000문항은 모범 답안이 공개된 합성 평가 자료입니다. 단계별 모의 조회 200건과 SQL 검증 150건이 포함됩니다. 시스템 v4.2를 사용합니다. 수록한 제품별 수집 예시는 실서비스 원본과 차이가 있습니다. 독립 검토와 모델 실측 전입니다.
+
+## 이전 1,000문항 판의 기록
+
+아래 표와 실험 링크, 기존 pilot 경로 및 CLI 예시는 이전 1,000문항을 기준으로 합니다. 새 판의 평가 결과와 구분해 주세요.
+
 > **1,000문항 공개 초안**입니다. 정답도 공개하므로 미공개 시험으로 사용할 수 없습니다. 독립 전문가 검토와 인용문 공개 권리 검토가 남아 있습니다.
 
-## Sol과 Luna의 전체 문항 평가
+### Sol과 Luna의 이전 1,000문항 평가
 
 [결과 HTML 내려받기](https://github.com/nagi930/cybersecurity-benchmark/raw/refs/heads/main/experiments/all-items/results.html)　[유형별 규칙](experiments/by-type/instructions.md)　[1,000문항 분류](experiments/by-type/questions.csv)　[전체 분석](experiments/by-type/)　[재현 절차](experiments/by-type/method.md)
 
