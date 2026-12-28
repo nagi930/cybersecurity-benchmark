@@ -1,0 +1,4 @@
+﻿subset,responses,exact,within_one,mean_abs_change,mean_shift,ce_status_agree,pairs,direction_agree,paired_mean_abs_change
+all_sampled,240,170,236,0.30833,0.225,240,120,107,0.16667
+new900,160,137,157,0.1625,0.0875,160,80,71,0.175
+prior100,80,33,79,0.6,0.5,80,40,36,0.15
