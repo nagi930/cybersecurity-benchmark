@@ -91,7 +91,7 @@ class AllItemExperiment(unittest.TestCase):
         reports = [r for a in ARMS for r in rows(EXP/("responses_"+a+".jsonl"))]
         reports.extend(rows(EXP.parent/"incident-review"/"responses.jsonl"))
         original = {(x["item_id"],x["packet"][:2]):x["response"] for x in reports}
-        html = (EXP/"results.html").read_text()
+        html = (EXP/"baseline.html").read_text()
         raw = re.search(r"atob\('([A-Za-z0-9+/=]+)'\)",html).group(1)
         self.assertEqual(html.replace(raw, "__GZIP__"),(EXP/"viewer.html.in").read_text())
         areas, payload, refs, links = json.loads(gzip.decompress(base64.b64decode(raw)))

@@ -77,4 +77,4 @@ if __name__=='__main__':
     from verify import check
     check()
     grades={(x['item_id'],x['arm']):x for x in read(here/'grades.jsonl')}
-    render(make_detail(),validate(all_reports()),grades,here/'results.html')
+    render(make_detail(),validate(all_reports()),grades,here/'baseline.html')
