@@ -6,16 +6,18 @@
 
 ## Sol과 Luna의 전체 문항 평가
 
-[결과 HTML 내려받기](https://github.com/nagi930/cybersecurity-benchmark/raw/refs/heads/main/experiments/all-items/results.html)　[전체 분석](experiments/all-items/)　[세부 역량 490개](experiments/all-items/by_competency.csv)　[재현 절차](experiments/all-items/method.md)
+[결과 HTML 내려받기](https://github.com/nagi930/cybersecurity-benchmark/raw/refs/heads/main/experiments/all-items/results.html)　[유형별 규칙](experiments/by-type/instructions.md)　[1,000문항 분류](experiments/by-type/questions.csv)　[전체 분석](experiments/by-type/)　[재현 절차](experiments/by-type/method.md)
 
-HTML을 내려받아 브라우저에서 열면 목록에 각 질문과 네 점수가 표시됩니다. 질문을 선택하면 출처, 판단 근거, 모범답안, 채점 항목, 네 응답과 평가 메모를 볼 수 있습니다.
+| 모델 | A v3.1 | B v3.2 | D 유형별 | D − A | D − B |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Sol | 8.807 | 8.645 | 8.694 | -0.113 | +0.049 |
+| Luna | 7.912 | 7.798 | 7.994 | +0.082 | +0.196 |
 
-| 추론 대상 | v3.1 평균 | v3.2 평균 | 변화 | 상승 / 동점 / 하락 |
-|---|---:|---:|---:|---:|
-| Sol | 8.846 | 8.690 | −0.156 | 113 / 683 / 204 |
-| Luna | 7.975 | 7.842 | −0.133 | 201 / 545 / 254 |
+**Sol은 A, Luna는 D의 평균이 가장 높았습니다.** Luna에서 D와 A의 차이는 문항군 재표집 95% 구간에 0이 포함됩니다. 기록 간 연결과 상관분석 154문항에서 Luna의 D가 A보다 평균 0.377점 높았습니다.
 
-각각 1,000문항의 10점 평균입니다. 일반 900문항의 새 응답과 고난도 100문항의 기존 응답을 합쳐 4,000건을 독립 블라인드 채점했습니다. 60문항의 답변 240건을 별도로 재채점했습니다. 두 모델 모두 이번 비교에서 v3.1의 평균이 높았습니다. 고난도 결론 일치율은 별도 지표입니다.
+질문 유형 20개에 맞춰 답변 형식과 규칙을 질문 앞에 제시했습니다. A와 B의 기존 답변 4,000건과 D의 신규 답변 2,000건을 섞어 10점 만점으로 블라인드 채점했습니다. C는 제외했습니다. D는 공통 지시와 질문별 지시가 함께 바뀐 조건입니다.
+
+HTML에서 질문을 선택하면 원문과 출처, 근거, 모범답안, 실제 프롬프트, 여섯 응답과 항목별 점수를 볼 수 있습니다. 비교 기준을 A 또는 B로 바꾸거나 유형, 영역, 역량, 난이도별로 확인할 수 있습니다. [이전 A와 B 평가](experiments/all-items/)와 [이전 HTML](https://github.com/nagi930/cybersecurity-benchmark/raw/refs/heads/main/experiments/all-items/baseline.html)도 보존했습니다.
 
 ## 관제 문항 1,000개
 

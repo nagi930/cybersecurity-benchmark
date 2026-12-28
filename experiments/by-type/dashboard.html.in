@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Sol과 Luna | 질문 유형별 A, B, D 평가</title>
+<style>
+:root{--ink:#14283c;--muted:#566779;--line:#d9dfe4;--paper:#f4f6f7;--warm:#be4a12;--cold:#086962;font:16px/1.6 system-ui,"Malgun Gothic",sans-serif;color:var(--ink);background:var(--paper);font-variant-numeric:tabular-nums}
+*{box-sizing:border-box}body{margin:0}main{max-width:1190px;padding:26px 32px 75px;margin:auto}
+header{border-top:5px solid var(--ink);margin-bottom:22px}h1,h2,h3,p{margin:0}h1{font-size:clamp(23px,3.6vw,39px);letter-spacing:-.05em;margin:8px 0}h2{font-size:1.22rem}h3{font-size:1.04rem}
+p,small,.muted{color:var(--muted)}small{font-size:.8rem}.caps{font-size:.75rem;font-weight:700;letter-spacing:.08em;color:var(--warm);margin-top:18px}
+button,select,input{font:inherit;font-size:.9rem;border:1px solid #afbcca;background:white;padding:9px 10px;color:var(--ink);border-radius:6px;max-width:100%}button{cursor:pointer;font-weight:600}button:hover,button.on{background:var(--ink);color:white}
+button:disabled{opacity:.4;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #ea8e56}
+.grid{display:grid;gap:14px;grid-template-columns:1fr 1fr}.panel,.summary{border:1px solid var(--line);background:white;padding:18px 22px;border-radius:10px}.summary{border-top:3px solid var(--cold)}.summary+.summary{border-top-color:#6e568b}.big{font-size:1.87rem;font-weight:650;letter-spacing:-.04em;line-height:1.35}
+.split,.line,nav,.filters{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.split{justify-content:space-between}.line{gap:6px}.filters{margin:14px 0;align-items:end}.filters label{display:grid;gap:3px;font-size:.8rem;max-width:100%;color:var(--muted)}
+.grow{flex:1;min-width:12rem}.band{display:flex;height:7px;border-radius:9px;background:#d8dee4;overflow:hidden;margin:12px 0 7px}.band i{background:var(--cold)}.band i:last-child{background:var(--warm);margin-left:auto}.up{color:var(--cold)}.down{color:var(--warm)}.delta{padding:2px 8px;background:var(--paper);font-weight:700;border-radius:5px}
+nav{margin:24px 0 10px}.scroll{overflow:auto;border:1px solid var(--line);border-radius:8px}table{border-collapse:collapse;min-width:100%;font-size:.9rem;background:white;white-space:nowrap;text-align:right}
+th,td{padding:11px 12px;border-bottom:1px solid #e8edf0}th{font-weight:600;background:#e5eaf0}td:first-child,th:first-child{text-align:left;position:sticky;left:0;background:inherit;max-width:350px;white-space:normal;min-width:135px}thead tr{background:#e5eaf0}tr{background:white}
+td:nth-child(4),td:nth-child(7),th:nth-child(4),th:nth-child(7){border-left:1px solid #dfe5eb}tbody tr:hover{background:#fff6ed}td button{border:0;color:#154d79;padding:0;background:none;text-align:left}td button:hover{background:none;color:var(--warm);text-decoration:underline}td small{display:block}
+#paging{margin:13px 0}.foot{font-size:.88rem;border-top:1px solid #aebcca;padding-top:15px;margin-top:26px}.sp{margin:12px 0}
+dialog{max-width:1160px;width:95%;background:var(--paper);max-height:94dvh;border:1px solid var(--line);color:inherit;padding:0 23px 24px;border-radius:12px}dialog::backdrop{background:#0d2039ad}.sticky{background:var(--paper);position:sticky;top:0;padding:13px 0;z-index:1}
+pre{font:inherit;font-size:.91rem;line-height:1.7;white-space:pre-wrap;overflow-wrap:anywhere;margin:10px 0}summary{cursor:pointer;font-weight:600;padding:10px 0}
+details{margin:8px 0}.note{background:#eef3f7;padding:12px;margin:9px 0;border-radius:6px;font-size:.9rem}.answer{min-width:0}#warning{margin:8px 0;color:#92502c}#items{font-size:.92rem}
+@media(max-width:700px){main{padding:16px 14px}.grid{grid-template-columns:1fr}.summary,.panel{padding:12px 14px}dialog{padding:0 12px 15px}.filters label{flex:1;min-width:119px}.filters .grow{flex-basis:100%}.big{font-size:1.56rem}button,select,input{min-height:40px}td:first-child,th:first-child{max-width:175px;min-width:113px}td,th{padding:9px 8px}}
+header{border:none}.brand{display:flex;justify-content:space-between;align-items:center;font-size:.75rem;font-weight:700;letter-spacing:.09em;border-bottom:1px solid var(--line);padding-bottom:14px;color:#31495a;margin-bottom:18px}
+.brand b{display:inline-block;background:var(--ink);color:#fff;border-radius:6px;padding:5px 9px;letter-spacing:-.04em;margin-right:7px;border-bottom:3px solid #ff8649}
+#overview{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:8px 0 20px;background:var(--ink);color:#fff;padding:16px 4px;border-radius:10px}
+#overview div{padding:0 15px;border-right:1px solid #38526a}#overview div:last-child{border:0}
+#overview strong,#overview small{display:block}#overview strong{font-size:1.65rem;font-weight:650;letter-spacing:-.025em}#overview small{color:#cbd9e5}
+.filters{background:#e6eaee;border-radius:10px;padding:12px}.filters select{max-width:155px;min-width:90px}
+#topic{max-width:166px}#tabs button{background:transparent;border:0;border-radius:0;padding:10px 3px;border-bottom:3px solid transparent;color:var(--muted)}
+#tabs button.on,#tabs button:hover{border-color:var(--warm);color:#162535}#tabs{gap:20px}
+#hist{padding:0 16px;background:white;border-radius:8px;border:1px solid var(--line);font-size:.9rem;margin:14px 0}#distribution{gap:20px}#distribution>section{padding-bottom:16px}
+.hrow{display:grid;grid-template-columns:2rem auto 4.8rem;align-items:center;gap:6px;margin:4px 0;line-height:1.25;text-align:right}
+.hrow span{display:block;background:#f3f5f7;border-radius:3px;overflow:hidden} .hrow i{display:block;height:6px;background:#adbac8}.hrow i+i{background:#16716a}
+#distribution section+section .hrow i+i{background:#766697}.legend{font-size:.84rem}
+.listing td:nth-child(2),.listing th:nth-child(2),.listing td:nth-child(3),.listing th:nth-child(3){display:none}
+.listing td:first-child,.listing th:first-child{min-width:280px;width:65%;max-width:540px;position:static}
+.listing td button{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden;font-weight:500;color:var(--ink);line-height:1.55}
+.listing td button:hover{text-decoration:underline}.listing td{font-size:1rem;font-weight:600}.listing .qmeta{color:#526d88;font-size:.76rem;margin-bottom:5px;font-weight:500}
+#detailbody{min-width:0;overflow-wrap:anywhere}#detailnav{padding-bottom:12px}
+#detailbody li,#detailbody td{white-space:normal}#detailbody td:first-child{min-width:215px;max-width:475px;position:static}
+#detailbody .source{border-top:1px solid var(--line);padding:14px 0}.source a{color:#155582;font-weight:600;text-decoration-thickness:1px;text-underline-offset:3px}
+#detailbody pre{font-family:inherit}.claim{padding:12px 0;border-bottom:1px solid var(--line)}
+#detailbody .code{background:#152b3a;color:#f4f7fc;padding:14px;border-radius:6px;font: .82rem/1.6 ui-monospace,monospace}
+#detailbody .panel h3{margin:9px 0}.scline{display:grid;grid-template-columns:3em 1fr;min-width:0}.scline small{user-select:none;color:#94bfcb}.scline span{min-width:0;white-space:pre-wrap}
+#detailbody .answer pre{font-size:.94rem}.gradehead{display:flex;justify-content:space-between;align-items:center;padding-bottom:10px;border-bottom:1px solid #e3e8ed}
+#detailbody .answer{border-top:3px solid #19716a}#detailbody .luna{border-color:#766697}
+@media(max-width:760px){
+ .brand{font-size:.65rem}.brand b{padding:4px 6px}
+ #overview{grid-template-columns:repeat(3,1fr);gap:10px 0}
+ #overview div:nth-child(3){border:0}#overview strong{font-size:1.26rem}
+ .filters select,#topic{max-width:100%;min-width:0;width:100%}
+ #tabs{gap:12px;margin:12px 0 0}#tabs button{min-height:35px;font-size:.83rem}
+ #sort{margin:0 0 8px}.listing{border:0;border-radius:0}
+ .listing table,.listing tbody{display:block;background:transparent;min-width:0;width:100%}
+ .listing thead{display:none}.listing tbody tr{display:grid;grid-template-columns:repeat(6,1fr);white-space:normal;margin-bottom:10px;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+ .listing td{display:block;padding:9px 3px;width:auto;text-align:center;border:0;font-size:.94rem}
+ .listing td:first-child{grid-column:1/-1;text-align:left;min-width:0;width:100%;padding:14px;max-width:none;border-bottom:1px solid var(--line)}
+ .listing td:nth-child(4){border:0}.listing td:not(:first-child)::before{display:block;font-size:.65rem;color:var(--muted);content:attr(data-label);font-weight:500}
+ .listing td button{-webkit-line-clamp:3;line-clamp:3}#detailnav button{font-size:.82rem}
+ #item{font-size:.94rem}.sticky{gap:4px}#detailbody .panel{padding:13px}
+ #detailbody .code{padding:10px;font-size:.79rem}
+}
+
+.prose{font-size:.92rem;line-height:1.7;overflow-wrap:anywhere}.prose>div{margin:5px 0}.prose code{background:#edf1f4;white-space:pre-wrap;font-size:.87rem}.prose h3{border-top:1px solid #e6ebee;padding-top:10px}
+#detailbody .prose td,#detailbody .prose th{padding:7px 9px;min-width:76px;white-space:normal;text-align:left;font-size:.84rem;position:static}
+.prose summary{color:#4c667e;font-size:.81rem}.prose .scroll{max-width:100%}
+ .arms{display:flex;flex-wrap:wrap;gap:6px 21px;font-size:.9rem;margin-top:13px}.arms b{display:inline-block;border:1px solid #bbcbd5;border-radius:4px;padding:0 7px;margin-right:2px;background:white}.arms span:last-child b{background:var(--ink);color:white}
+.triplet{display:grid;grid-template-columns:repeat(3,1fr);margin:10px 0 12px;gap:6px}
+.triplet>div{border-left:2px solid #dae0e8;padding-left:9px}.triplet>div:last-child{border-color:var(--cold)}.triplet small{display:block}
+#compare{border-color:#6d7884}#overview{grid-template-columns:repeat(7,1fr)}
+#listing th:nth-child(8),#listing td:nth-child(8){border-left:1px solid var(--line)}
+#listing th:nth-child(7),#listing td:nth-child(7){border-left:0}
+#listing td:nth-child(6),#listing td:nth-child(10){background:#eff6f6;font-weight:700}
+.hrow{grid-template-columns:2rem auto 8.8rem}.hrow i+i,#distribution section+section .hrow i+i{background:#71879d}
+.hrow i+i+i{background:var(--cold)}#distribution section+section .hrow i+i+i{background:#766697}
+@media(min-width:960px){.compare3{grid-template-columns:repeat(3,minmax(0,1fr))}.compare3 .panel{padding:15px}.compare3 .gradehead{flex-wrap:wrap}}
+@media(max-width:959px){.compare3{grid-template-columns:1fr}}
+@media(max-width:800px){#overview{grid-template-columns:repeat(3,1fr)}#overview div:nth-child(6){border:0}#overview div:nth-child(7){grid-column:1/-1;display:flex;align-items:center;gap:10px;border-top:1px solid #38526a}
+.listing tbody tr{grid-template-columns:repeat(4,1fr)}.triplet .big{font-size:1.36rem}.triplet small{font-size:.72rem}.hrow{grid-template-columns:2rem auto 7.5rem}#listing td:nth-child(8){border:0} }
+</style>
+<main>
+<header><div class="brand"><span><b>CB</b> CYBERSECURITY BENCHMARK</span><span>2026.12.28</span></div>
+<h1>질문 유형에 따른 답변 성능</h1>
+<p>Sol과 Luna에 같은 1,000문항을 제시하고 답변 6,000건을 블라인드 채점했습니다. 점수는 10점 만점입니다.</p>
+<div class="arms"><span><b>A</b> v3.1 기준안</span><span><b>B</b> v3.2 공통 형식</span><span><b>D</b> 간결한 공통 지시와 유형별 답변 규칙</span></div></header>
+<div id="status" role="status">평가 자료를 여는 중입니다.</div><noscript>이 화면을 보려면 파일을 내려받아 JavaScript가 켜진 브라우저로 열어 주세요.</noscript>
+<section id="dashboard" hidden>
+<div id="overview"></div><details id="reading" class="panel"><summary>전체 결과 해석과 평가 방법</summary><div id="interpret"></div></details>
+<details id="typeGuide" class="panel"><summary>질문 유형 20개와 답변 규칙</summary>
+<div id="catalog"></div></details>
+<div class="filters">
+<label>차이 계산<select id="compare"><option value="a">D − A</option><option value="b">D − B</option></select></label>
+<label>질문 유형<select id="type"><option value="">전체 유형</option></select></label>
+<label>영역<select id="area"><option value="">전체 영역</option></select></label>
+<label>세부 영역<select id="topic"><option value="">전체 주제</option></select></label>
+<label>난이도<select id="level"><option value="">전체 난이도</option></select></label>
+<label>시험군<select id="subset"><option value="">전체 문항</option><option value="new900">일반 900</option><option value="prior100">고난도 100</option></select></label>
+<label>평가 결과<select id="flag"><option value="">모든 결과</option><option value="ce">중대 오류 발생</option><option value="s">Sol 하락</option><option value="l">Luna 하락</option><option value="both">두 모델 모두 하락</option><option value="all">여섯 답변 모두 만점</option></select></label>
+<label class="grow">검색<input id="search" type="search" placeholder="ID, 유형, 질문, 역량, 출처"></label>
+<button id="reset">초기화</button></div>
+<div class="split sp"><strong id="items" aria-live="polite"></strong><small>블라인드 채점 / 평가 기준은 문항별 10점</small></div>
+<div class="grid" id="scores"></div><p id="warning"></p>
+<details id="hist"><summary>모델별 점수 분포 및 만점률</summary><div id="distribution" class="grid"></div></details>
+<div class="split"><nav id="tabs" aria-label="분류 선택"></nav><select id="sort" aria-label="정렬"><option value="count">기본 정렬</option><option value="sol">Sol 하락 순</option><option value="luna">Luna 하락 순</option><option value="solup">Sol 상승 순</option><option value="lunaup">Luna 상승 순</option><option value="id">이름 / ID순</option></select></div>
+<div id="drill" class="sp"></div>
+<div class="scroll" id="listing"><table><thead><tr><th id="category">영역</th><th>문항</th><th>문항군</th><th>Sol A</th><th>Sol B</th><th>Sol D</th><th class="diff">D − A</th><th>Luna A</th><th>Luna B</th><th>Luna D</th><th class="diff">D − A</th></tr></thead>
+<tbody id="table"></tbody></table></div>
+<div class="split" id="paging"><small id="page"></small><div class="line"><button id="prev">이전</button><button id="next">다음</button></div></div>
+<p>질문을 누르면 유형별 규칙과 실제 입력, 답변 6건, 항목별 평가, 모범답안, 출처와 근거를 볼 수 있습니다.</p>
+<footer class="foot"><p>같은 문항으로 점수를 짝지어 비교합니다. 고난도 100문항은 EL5 147문항에 포함됩니다. 중대 오류는 하나 이상 지적된 답변 수입니다. 응답은 조건별 1회입니다.</p>
+<p>원문에 포함된 코드와 로그는 시험 자료입니다. 등록 출처 513개 가운데 답안 색인에 503개가 연결되며 판단 전제와 문항 설계까지 더하면 505개입니다. 이 파일은 외부 연결 없이 열립니다. 원문 링크를 선택하면 해당 발행처로 이동합니다.</p></footer>
+</section></main>
+<dialog id="detail" aria-labelledby="item"><div class="split sticky"><h2 id="item"></h2><button id="close">닫기</button></div><div id="detailnav" class="line"></div><div id="detailbody"></div></dialog>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const names=['Sol A','Sol B','Sol D','Luna A','Luna B','Luna D'];
+const tabs=['영역','난이도','세부 영역','세부 역량','질문 목록','질문 유형'];
+let data=[], areas={}, evidence={}, sources={}, types={}, prompts={}, mode=4, drill=null, page=0, groups=[];
+const base=()=>$('compare').value==='b'?1:0;
+const contrast=()=>base()?'D − B':'D − A';
+const diff=(r,i)=>r[16+i][0]-r[14+i+base()][0];
+const count=(a,i)=>new Set(a.map(r=>r[i])).size;
+const mean=(a,i)=>a.reduce((s,r)=>s+r[14+i][0],0)/a.length;
+const change=(a,i)=>a.reduce((s,r)=>s+diff(r,i),0)/a.length;
+const sign=x=>x>0?'up':x<0?'down':'muted';
+const delta=x=>(x>0?'+':'')+x.toFixed(3);
+function el(kind,str,css=''){
+ const e=document.createElement(kind); e.textContent=str; e.className=css; return e;
+}
+function button(s,fn){
+ const e=el('button',s); e.onclick=fn; return e;
+}
+function block(title,str){
+ const box=el('details','');box.append(el('summary',title),el('pre',str));return box;
+}
+function fillTopics(){
+ const list=$('topic'),group=$('area').value;
+ list.replaceChildren(new Option('전체 주제',''));list.value='';
+ const found=new Map();
+ for(const r of data)if(!group||r[1]===group)found.set(r[4].split('-')[0],r[3]);
+ for(const [k,v] of [...found].sort((a,b)=>a[0].localeCompare(b[0])))list.add(new Option(k+'  '+v,k));
+}
+function matchesFlag(r){
+ const key=$('flag').value;
+ if(!key)return true;
+ const s=diff(r,0)<0,l=diff(r,3)<0;
+ return key==='ce'?r.slice(14,20).some(a=>a[2].length):key==='both'?s&&l:key==='s'?s:key==='l'?l:r.slice(14,20).every(a=>a[0]===10);
+}
+function drawHist(rows){
+ const d=$('distribution');d.replaceChildren();if(!rows.length)return;
+ for(const i of [0,3]){
+  const b=el('section','');
+  const a=[0,1,2].map(j=>Array.from({length:11},(_,v)=>rows.filter(r=>r[14+i+j][0]===v).length));
+  const full=a.map(m=>(100*m[10]/rows.length).toFixed(1)+'%');
+  b.append(el('h3',(i?'Luna':'Sol')+' 만점률 '+full.join(' / ')),el('p','위부터 A, B, D 순서로 문항 수를 표시합니다.','legend'));
+  const max=Math.max(1,...a.flat());
+  for(let v=10;v>=0;v--){
+   const row=el('div','','hrow'), line=el('span','');
+   for(let j=0;j<3;j++){const bar=el('i','');bar.style.width=(100*a[j][v]/max)+'%';line.append(bar);}
+   row.append(el('small',v+'점'),line,el('small',a.map(x=>x[v]).join(' / ')));b.append(row);
+  }
+  d.append(b);
+ }
+}
+function gradeMatrix(r){
+ const b=el('section','','panel sp'),sc=el('div','','scroll'),t=el('table',''),h=el('thead',''),tr=el('tr','');
+ b.append(el('h3','평가 항목별 점수'));
+ for(const label of ['평가 기준','배점',...names])tr.append(el('th',label));
+ h.append(tr);t.append(h);
+ for(let i=0;i<=r[12].length;i++){
+  const total=i===r[12].length, l=el('tr',''),v=total?10:r[20][i][1];
+  const label=el('td','');
+  if(total)label.append(el('strong','합계'));
+  else label.append(el('strong',r[20][i][0]),el('div',r[12][i]),el('small',r[20][i][2].join(', ')));
+  l.append(label,el('td',v));
+  for(const a of r.slice(14,20)){
+   const score=total?a[0]:a[3][i];l.append(el('td',score,score===v?'up':score===0?'down':''));
+  }
+  t.append(l);
+ }
+ sc.append(t);b.append(sc);
+ b.append(el('h3','중대 오류 기준'));
+ for(const [j,v]of r[13].entries()){
+  const ce='CE'+(j+1),hits=names.filter((_,idx)=>r[14+idx][2].includes(ce));
+  b.append(el('div',ce+'　'+v+(hits.length?'　/　'+hits.join(', '):''),hits.length?'down':'muted'));
+ }
+ return b;
+}
+function showSources(r){
+ const b=el('section','','panel sp');
+ b.append(el('h3','출처 '+r[24].length+'개와 문서별 근거'),el('p','문서명으로 원문을 엽니다. 답안 색인에 연결된 자료, 판단의 전제를 따라 찾은 근거와 문항 설계 참고 자료를 구분했습니다. 출처 공개 권리 검토는 진행 중입니다.','sp'));
+ for(const sid of r[24]){
+  const s=sources[sid],card=el('section','','source'),a=el('a',s[0]+' ↗');
+  if(s[1].startsWith('https://')){a.href=s[1];a.rel='noopener noreferrer';a.target='_blank';}
+  card.append(a,el('div',[sid,new URL(s[1]).hostname,s[2],s[3]?'확인일 '+s[3]:''].filter(Boolean).join(' / '),'muted'));
+  for(const key of r[23]){
+   const e=evidence[key];if(e[1]!==sid)continue;
+   const note=el('div','','note');note.append(el('small',(r[26].includes(key)?'문항 설계 참고':r[25].includes(key)?'판단의 전제':'답안 색인')+' / '+key+' / '+(e[2]||'문서 전체')),el('div',e[0]));card.append(note);
+  }
+  b.append(card);
+ }
+ const other=new Set();
+ function walk(k){
+  if(other.has(k)||evidence[k][1])return;
+  other.add(k);evidence[k][4].forEach(walk)
+ }
+ for(const meta of r[20])meta[2].forEach(walk);
+ if(other.size)b.append(el('h3','시나리오와 평가 판단'));
+ for(const k of other){
+  const e=evidence[k],label=({'scenario_fact':'사례 기록','derived_inference':'근거를 종합한 판단','assessment_policy':'평가 원칙'})[e[3]]||'근거';
+  const card=el('div','','claim');
+  card.append(el('small',label+' / '+k),el('div',e[0]));
+  if(e[4].length)card.append(el('small','관련 근거 '+e[4].join(', ')));
+  b.append(card);
+ }
+ return b;
+}
+function showAnswer(r){
+ const b=el('section','','panel sp');
+ b.append(el('h3','모범답안'),report(r[11]),el('h3','답안의 판단 근거'));
+ for(const [cid,criteria,quote,lines,reason,refs] of r[21]){
+  const row=el('div','','claim');
+  row.append(el('strong',cid+' / '+criteria.join(', ')),el('div',quote,'note'),el('div',reason));
+  if(lines.length)row.append(el('small','시나리오 '+lines.join(', ')+'행'));
+  if(refs.length)row.append(el('div',refs.join(', '),'muted'));
+  b.append(row);
+ }
+ if(r[22].length)b.append(el('h3','근거의 한계'),el('pre',r[22].join('\n')));
+ return b;
+}
+// Text nodes only. Never execute supplied HTML, code or links from reports.
+function report(s){
+ const section=el('div','','prose'),lines=s.split(/\r?\n/);
+ const cells=line=>line.trim().replace(/^\||\|$/g,'').split('|').map(x=>x.trim());
+ function rich(kind,txt){
+  const node=el(kind,'');
+  for(const t of txt.split(/(\*\*[^*]+\*\*|\x60[^\x60]+\x60)/g)){
+   if(t.startsWith('**')&&t.endsWith('**'))node.append(el('strong',t.slice(2,-2)));
+   else if(t.startsWith('\x60')&&t.endsWith('\x60'))node.append(el('code',t.slice(1,-1)));
+   else if(t)node.append(el('span',t));
+  }
+  return node;
+ }
+ for(let i=0;i<lines.length;i++){
+  const line=lines[i];
+  if(/^\s*\x60{3}/.test(line)){
+   const body=[];
+   while(++i<lines.length&&!/^\s*\x60{3}/.test(lines[i]))body.push(lines[i]);
+   section.append(el('pre',body.join('\n'),'code'));
+  }else if(/^#{1,4} /.test(line))section.append(rich('h3',line.replace(/^#+\s+/,'')));
+  else if(line.includes('|')&&lines[i+1]&&lines[i+1].includes('|')&&cells(lines[i+1]).every(x=>/^:?-{2,}:?$/.test(x))){
+   const box=el('div','','scroll'),t=el('table','');
+   function row(txt,kind){
+    const tr=el('tr','');for(const c of cells(txt))tr.append(rich(kind,c));t.append(tr);
+   }
+   row(line,'th');i++;
+   while(i+1<lines.length&&lines[i+1].includes('|'))row(lines[++i],'td');
+   box.append(t);section.append(box);
+  }else if(line.trim())section.append(rich('div',line));
+ }
+ section.append(block('제출 형식 그대로 보기',s));return section;
+}
+function modelAnswers(r){
+ const b=el('div','');
+ for(const i of [0,3]){
+  const grid=el('div','','grid sp compare3');
+  b.append(grid);
+  for(let t=i;t<i+3;t++){
+   const a=r[14+t],p=el('section','','panel answer'+(i?' luna':'')),head=el('div','','gradehead');
+   head.append(el('h3',names[t]),el('strong',a[0]+' / 10'));
+   p.append(head,el('small',a[3].map((x,j)=>r[20][j][0]+' '+x+'점').join('   ')));
+   if(a[2].length)p.append(el('div','중대 오류 '+a[2].join(', '),'down'));
+   if(a[1])p.append(el('small','집합 일치 '+a[1].reduce((m,x)=>m+x,0)+'/5　'+['확정','보류','제외','증빙','경로'].filter((_,j)=>!a[1][j]).join(', ')+(a[1].includes(0)?' 불일치':'')));
+   p.append(el('div',a[4],'note'),report(a[5]));grid.append(p);
+  }
+ }
+ return b;
+}
+function showPrompts(r){
+ const b=el('section','','panel sp'),t=types[r[28]];
+ b.append(el('h3',r[28]+' '+t[0]),el('p','유형 선택 기준 / '+t[1],'sp'),
+          el('h3','D 공통 지시'),el('pre',prompts.d),
+          el('h3','질문 앞에 적용한 형식과 규칙'),el('pre',t[2],'note'),
+          block('D 문항별 입력 전문',t[2]+'\n\n[질문]\n'+r[9]+'\n\n[분석 자료]\n'+r[10]),
+          block('A 공통 지시 원문',prompts.a),block('B 공통 지시 원문',prompts.b),
+          block('세 조건의 공통 제출 안내',prompts.common),
+          el('p','A와 B는 질문과 분석 자료를 바로 제시했습니다. 모든 조건에서 공통 지시는 묶음 첫머리에 한 번 들어갔습니다.','sp'));
+ return b;
+}
+function view(r){
+ $('item').textContent=r[0]+' / '+r[2]+' / '+(r[7]==='prior100'?'고난도':'일반');
+ const nav=$('detailnav'), b=$('detailbody');
+ const q=el('div','','panel');
+ q.append(el('small',types[r[28]][0]+' / '+areas[r[1]]+' / '+r[3]+' / '+r[4]+' '+r[5]),el('h3',r[9],'sp'));
+ const code=el('div','','code');
+ r[10].split(/\r?\n/).forEach((line,i)=>{
+   const x=el('div','','scline');x.append(el('small',i+1),el('span',line));code.append(x);
+ });
+ const sc=el('details','','sp');sc.append(el('summary','시나리오와 관측 기록'),code);q.append(sc);
+ const steps=['답변 비교','평가 항목','모범답안','출처와 근거','유형과 프롬프트','시나리오'];
+ function show(index){
+  nav.replaceChildren(...steps.map((name,i)=>{
+   const btn=button(name,()=>show(i));btn.className=i===index?'on':'';btn.setAttribute('aria-pressed',String(i===index));return btn;
+  }));
+  sc.open=index===5;
+  b.replaceChildren(q);
+  if(index<5)b.append([modelAnswers,gradeMatrix,showAnswer,showSources,showPrompts][index](r));
+  $('detail').scrollTop=0;
+ }
+ show(0);$('detail').showModal();
+}
+function summary(rows,i){
+ const b=el('section','','summary');
+ b.append(el('h2',i?'Luna':'Sol'));
+ if(!rows.length){b.append(el('p','선택된 문항이 없습니다.'));return b;}
+ const n=rows.length, d=change(rows,i),s=el('div','','split');
+ const values=el('div','','triplet');
+ for(let j=0;j<3;j++){
+  const v=el('div',''),idx=14+i+j;
+  v.append(el('small',['A 기준안','B 공통 형식','D 유형별'][j]),el('strong',mean(rows,i+j).toFixed(3),'big'),
+           el('small','만점 '+rows.filter(r=>r[idx][0]===10).length+'건'),
+           el('small','중대 오류 '+rows.filter(r=>r[idx][2].length>0).length+'건'),
+           el('small','평균 '+Math.round(rows.reduce((a,r)=>a+Array.from(r[idx][5]).length,0)/n)+'자'));
+  values.append(v);
+ }
+ b.append(values);
+ s.append(el('span',contrast()+' 점수 변화'),el('span',delta(d)+'점','delta '+sign(d)));
+ const up=rows.filter(r=>diff(r,i)>0).length,down=rows.filter(r=>diff(r,i)<0).length;
+ const bar=el('div','','band');
+ for(const v of [up,down]){const line=el('i','');line.style.width=(100*v/n)+'%';bar.append(line);}
+ const vals=el('div','','split');
+ vals.append(el('small','상승 '+up,'up'),el('small','동점 '+(n-up-down)),el('small','하락 '+down,'down'));
+ b.append(s,bar,vals);
+ return b;
+}
+function draw(){
+ const lo=page*25, hi=Math.min(groups.length,lo+25);
+ $('category').textContent=mode===4?'질문 및 분류':tabs[mode];
+ $('listing').className='scroll'+(mode===4?' listing':'');$('table').replaceChildren();
+ for(const g of groups.slice(lo,hi)){
+  let tr=el('tr',''),td=el('td',''),r=g.rows[0];
+  if(mode===4)td.append(el('small',r[0]+'   /   '+r[2]+'   /   '+r[28]+' '+types[r[28]][0]+'   /   '+r[3],'qmeta'));
+  td.append(button(mode===4?r[9]:g.label,()=>{
+   if(mode===4){view(r);return;}
+   drill={mode,label:g.label,rows:g.rows,page};mode=4;page=0;update();
+  }));
+  if(mode===4&&r.slice(14,20).some(a=>a[2].length))td.append(el('small','중대 오류','down'));
+  if(mode===3)td.append(el('small',r[4]+' / '+r[3]));
+  if(mode===2)td.append(el('small',r[4].split('-')[0]+' / '+areas[r[1]]));
+  tr.append(td,el('td',g.rows.length),el('td',count(g.rows,6)));
+  for(const i of [0,3]){
+   const d=change(g.rows,i);
+   for(const j of [i,i+1,i+2]){
+    const v=mean(g.rows,j),cell=el('td',mode===4?String(v):v.toFixed(3));
+    cell.setAttribute('data-label',names[j]);tr.append(cell);
+   }
+   const val=el('td',mode===4?(d>0?'+':'')+d:delta(d),sign(d));
+   val.setAttribute('data-label',contrast());tr.append(val);
+  }
+  $('table').append(tr);
+ }
+ $('prev').disabled=page===0;$('next').disabled=hi>=groups.length;
+ $('page').textContent=groups.length?(lo+1)+'–'+hi+' / '+groups.length:'0건';
+}
+function update(){
+ const term=$('search').value.trim().toLowerCase();
+ const rows=drill?drill.rows:data.filter(r=>
+  matchesFlag(r)&&(!$('type').value||r[28]===$('type').value)&&(!$('topic').value||r[4].split('-')[0]===$('topic').value)&&(!$('area').value||r[1]===$('area').value)&&(!$('level').value||r[2]===$('level').value)&&
+  (!$('subset').value||r[7]===$('subset').value)&&(!term||[r[0],r[3],r[4],r[5],r[9],r[28],types[r[28]][0],...r[24].map(k=>k+' '+sources[k][0])].join(' ').toLowerCase().includes(term)));
+ $('items').textContent=rows.length.toLocaleString('ko-KR')+'문항 / '+count(rows,6)+'개 문항군 / '+count(rows,4)+'개 역량';
+ drawHist(rows);
+ for(const th of document.querySelectorAll('.diff'))th.textContent=contrast();
+ $('scores').replaceChildren(summary(rows,0),summary(rows,3));
+ $('warning').textContent=!rows.length?'조건을 만족하는 문항이 없습니다. 필터를 초기화해 보세요.':count(rows,6)<10?'문항군이 10개 미만입니다. 개별 사례를 확인하세요.':'';
+ $('tabs').replaceChildren(...[4,5,0,2,3,1].map(i=>{const name=tabs[i];
+  const b=button(name,()=>{mode=i;drill=null;page=0;update();});b.className=mode===i?'on':'';
+  b.setAttribute('aria-pressed',String(i===mode));return b;
+ }));
+ $('drill').replaceChildren();
+ if(drill)$('drill').append(button('← '+drill.label+' 목록으로 돌아가기',()=>{mode=drill.mode;page=drill.page;drill=null;update();}));
+ $('drill').hidden=!drill;
+ const buckets=new Map();
+ for(const r of rows){
+  const k=[r[1],r[2],r[4].split('-')[0],r[4],r[0],r[28]][mode];
+  if(!buckets.has(k))buckets.set(k,{label:[areas[r[1]],r[2],r[3],r[5],r[0],r[28]+' '+types[r[28]][0]][mode],rows:[]});
+  buckets.get(k).rows.push(r);
+ }
+ groups=[...buckets.values()];
+ const sort=$('sort').value;
+ const key=g=>sort==='count'?-g.rows.length:sort==='id'?0:(sort.endsWith('up')?-1:1)*change(g.rows,sort.startsWith('sol')?0:3);
+ if(!(sort==='count'&&mode===4))groups.sort((a,b)=>key(a)-key(b)||a.label.localeCompare(b.label,'ko'));
+ draw();
+}
+async function boot(){
+ const compressed=Uint8Array.from(atob('__GZIP__'),c=>c.charCodeAt(0));
+ const stream=new Blob([compressed]).stream().pipeThrough(new DecompressionStream('gzip'));
+ [areas,data,evidence,sources,types,prompts]=await new Response(stream).json();
+ for(const [k,v] of Object.entries(areas))$('area').add(new Option(v,k));
+ for(const k of ['EL1','EL2','EL3','EL4','EL5'])$('level').add(new Option(k,k));
+ fillTopics();
+ $('catalog').append(el('h3','D 공통 지시'),el('pre',prompts.d,'note'));
+ for(const [k,t] of Object.entries(types)){
+  $('type').add(new Option(k+' '+t[0],k));
+  const total=data.filter(r=>r[28]===k).length;
+  const box=el('details','','claim');
+  const select=button('이 유형 문항 보기',()=>{
+   $('reset').onclick();$('type').value=k;$('type').oninput();
+   $('typeGuide').open=false;$('items').scrollIntoView({block:'start'});
+  });
+  box.append(el('summary',k+'　'+t[0]+'　'+total+'문항'),el('p','선택 기준 / '+t[1]),el('pre',t[2],'note'),select);
+  $('catalog').append(box);
+ }
+ const s=prompts.summary;
+ $('interpret').append(el('p','전체 평균은 Sol에서 A가, Luna에서 D가 가장 높았습니다. Luna의 D와 A 차이는 95% 구간에 0이 포함됩니다.','note'),
+ el('p','Luna는 기록 간 연결과 상관분석 154문항에서 A보다 D가 평균 0.377점 높았습니다. Sol은 주장과 보고서 검토 150문항에서 0.287점 낮아졌습니다. 유형별 수치는 탐색 결과입니다.','sp'),
+ el('p','A와 B의 기존 답변 4,000건과 D의 신규 답변 2,000건을 같은 기준으로 다시 채점했습니다. 문항마다 모델명과 조건을 숨기고 제시 순서를 섞었습니다. 문체를 통해 조건을 짐작할 가능성은 있습니다.','sp'),
+ el('p','D는 짧은 공통 지시와 20종의 유형별 규칙을 함께 적용했습니다. 공통 지시는 입력 묶음 앞에 포함했습니다. C를 제외해 두 변경의 효과를 나눠 해석할 수 없습니다. D의 일반 문항은 방어 분석 범위로 안내했으며 Luna의 누락 답변 1건은 채점 전에 같은 세션에서 추가로 받았습니다.','sp'),
+ el('p','전체 1,000문항 평균 차이와 95% 구간입니다. 같은 문항군을 묶어 5,000회 재표집했습니다. 아래 구간은 필터를 적용해도 그대로입니다.','sp'));
+ for(const m of ['sol','luna'])for(const p of ['a','b']){
+  const k=m+'_d'+p;
+  $('interpret').append(el('div',(m==='sol'?'Sol':'Luna')+' D − '+p.toUpperCase()+'　'+delta(+s[k])+'점　('+delta(+s[k+'_low'])+' ~ '+delta(+s[k+'_high'])+')'));
+ }
+ const hard=data.filter(r=>r[7]==='prior100');
+ $('interpret').append(el('h3','고난도 '+hard.length+'문항의 다섯 집합 일치','sp'));
+ for(const i of [0,3]){
+  const values=[0,1,2].map(j=>names[i+j]+' '+hard.filter(r=>r[14+i+j][1].every(Boolean)).length+'건');
+  $('interpret').append(el('div',values.join('　/　')));
+ }
+ $('interpret').append(el('p','문항별 독립 채점 에이전트 1개가 응답 6건을 평가했습니다. 고난도는 분류와 증빙, 경로 등 5점에 정해진 집합 일치 기준을 적용했습니다. 사람의 평가나 반복 추론에 따른 변동은 구간에 포함되지 않습니다.','sp'));
+ $('overview').replaceChildren(...[[data.length.toLocaleString('ko-KR'),'문항'],[count(data,28),'질문 유형'],[count(data,1),'영역'],[new Set(data.map(r=>r[4].split('-')[0])).size,'세부 영역'],[count(data,4),'세부 역량'],[Object.keys(sources).length,'연결 출처'],[(data.length*6).toLocaleString('ko-KR'),'답변']].map(([v,k])=>{
+  const b=el('div','');b.append(el('small',k),el('strong',v));return b;
+ }));
+ for(const id of ['type','area','topic','level','subset','search','sort','flag','compare'])$(id).oninput=()=>{if(id==='area')fillTopics();if(id!=='sort')drill=null;page=0;update();};
+ $('prev').onclick=()=>{page--;draw();};$('next').onclick=()=>{page++;draw();};
+ $('reset').onclick=()=>{for(const id of ['type','area','topic','level','subset','search','flag'])$(id).value='';$('sort').value='count';$('compare').value='a';fillTopics();mode=4;page=0;drill=null;update();};
+ $('close').onclick=()=>$('detail').close();
+ update();$('dashboard').hidden=false;$('status').hidden=true;
+}
+boot().catch(()=>{$('status').textContent='자료를 열 수 없습니다. 파일을 내려받아 최신 Chrome, Edge 또는 Safari에서 여세요.';});
+</script></html>
