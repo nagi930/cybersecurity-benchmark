@@ -1,8 +1,11 @@
 # 관제 문항 1,000개로 비교한 Sol과 Luna
 
+> 이 문서는 최초 A와 B 비교 기록입니다. [A, B, D 재채점 결과](../by-type/)와 [최신 HTML](https://github.com/nagi930/cybersecurity-benchmark/raw/refs/heads/main/experiments/all-items/results.html)은 별도 비교에 해당합니다.
+
+
 **이번 결과에서는 두 모델 모두 v3.1을 유지하는 편이 낫습니다.** v3.2에서 Sol의 평균은 0.156점, Luna는 0.133점 내려갔습니다. 두 모델 모두 EL4에서 하락한 문항이 상승한 문항보다 많았습니다. 반면 Luna의 중대 오류가 표시된 답변은 8건에서 6건으로 줄었습니다. 발생 건수가 작아 안전성이 개선됐다고 판단하기는 어렵습니다.
 
-**[결과 화면 내려받기](https://github.com/nagi930/cybersecurity-benchmark/raw/refs/heads/main/experiments/all-items/results.html)**　[GitHub 파일](results.html)　[문항별 점수](detail.csv)　[평가 방법과 재현 절차](method.md)
+**[결과 화면 내려받기](https://github.com/nagi930/cybersecurity-benchmark/raw/refs/heads/main/experiments/all-items/baseline.html)**　[GitHub 파일](baseline.html)　[문항별 점수](detail.csv)　[평가 방법과 재현 절차](method.md)
 
 HTML을 내려받아 브라우저로 열면 별도 서버 없이 사용할 수 있습니다. 첫 화면에 질문과 네 점수가 보입니다. 질문을 선택하면 답변 비교, 평가 항목, 모범답안, 출처와 근거, 시나리오가 나옵니다. 통계 표에서 항목을 선택하면 해당 문항만 볼 수 있습니다. 답변 카드 아래에서 제출한 원문도 펼칠 수 있습니다.
 
