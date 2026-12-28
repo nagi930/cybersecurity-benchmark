@@ -2,14 +2,20 @@
 
 보안 분석 LLM을 평가하는 한국어 벤치마크입니다. WAF, EDR, 공통 보안 지식과 증거 기반 판단 능력을 rubric으로 채점합니다.
 
-> **개발 중입니다.** 566문항 모두 초안입니다. 일부 문항으로 모델 응답을 점검했으며 전체 문항에 대한 독립 검증은 남아 있습니다. 점수를 모델 비교에 사용하지 마세요.
+> **1,000문항 공개 초안**입니다. 정답도 공개하므로 미공개 시험으로 사용할 수 없습니다. 독립 전문가 검토와 인용문 공개 권리 검토가 남아 있습니다.
 
-## Sol과 Luna의 추론 비교
+## 관제 문항 1,000개
 
-[24단계 실험 자료](experiments/r24/)에는 합성 100문항, 정답, 두 모델의 답변 1,200건, 채점 결과와 학습용 54건이 함께 있습니다. 기존 파일럿 566문항과 별도로 집계했습니다. 실험 당시 미사용이었던 추가 24문항도 정답과 함께 공개합니다.
+[통합 문항 파일](dataset/pilot/questions.jsonl)에 기존 566문항과 신규 434문항이 들어 있습니다. [세부 색인](dataset/pilot/index.csv)에서 질문, 역량, 수준, 판정과 근거를 검색할 수 있습니다. 평가할 모델에는 question과 scenario만 전달하세요.
 
-- [시스템 프롬프트 v3.2](experiments/r24/11/v3.2.txt)와 [비교 결과](experiments/r24/14/summary.csv)
-- [문항별 답변과 점수](experiments/r24/14/detail.csv), [학습용 JSONL](experiments/r24/21/train.jsonl), [검증 방법](experiments/r24/README.md#재현)
+| 구분 | 건수 | 관련 자료 |
+|---|---:|---|
+| 보안 관제 문항 | 1,000 | [모범답안과 10점 기준](dataset/pilot/answers.jsonl), [문장별 근거](dataset/pilot/derivations.jsonl) |
+| 세부 역량 | 490 | [영역별 보강 현황](dataset/pilot/coverage.csv), [구성 및 한계](docs/incident-review.md) |
+| 고난도 부분집합 | 100 | [문항 ID](dataset/pilot/hard_items.json), [Sol과 Luna의 비교](experiments/incident-review/) |
+| 등록 출처 ID | 513 | [출처별 관련 문항](dataset/pilot/source_index.csv), [원문 위치](docs/source-check.csv) |
+
+기존 숫자 규칙형 실험과 파생 학습 예시를 현행 배포에서 제거했습니다. 당시 점수는 폐기했습니다. 새 실험에서 두 모델은 관제 보고서를 작성했고, 결론의 다섯 항목을 별도 코드로 비교했습니다. [응답 원문](experiments/incident-review/responses.jsonl)과 [문항별 결과](experiments/incident-review/detail.csv)를 함께 제공합니다.
 
 ## 설치와 검사
 

@@ -903,3 +903,6 @@ ZIP-BITS,PKWARE-ZIP,page reader,4.4.4,https://pkware.cachefly.net/webdocs/casest
 ZIP-END,PKWARE-ZIP,page reader,4.3.1,https://pkware.cachefly.net/webdocs/casestudies/APPNOTE.TXT
 ZIP-LOCAL,PKWARE-ZIP,page reader,4.3.7,https://pkware.cachefly.net/webdocs/casestudies/APPNOTE.TXT
 ZIP-VERSION,PKWARE-ZIP,page reader,4.4.3.2,https://pkware.cachefly.net/webdocs/casestudies/APPNOTE.TXT
+SQLITE-SORT,SQLITE-TYPES,official document,"6. Sorting, Grouping and Compound SELECTs",https://www.sqlite.org/datatype3.html
+RFC9110-RANGES,RFC9110,official document,14.1.2. Byte Ranges,https://www.rfc-editor.org/rfc/rfc9110.html
+LOG-INTERACTION,OWASP-LOGCS,official document,"Event attributes, Note A",https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html

@@ -1,2 +1,0 @@
-checked 24 blocks x 25 = 600 items
-Local endpoint unavailable: <urlopen error [Errno 111] Connection refused>
