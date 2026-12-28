@@ -1,0 +1,17 @@
+﻿item_id,model,test,expected,observed
+HNT-HQ03-021,Sol,base,[],[]
+HNT-HQ03-021,Sol,tenant,[],[]
+HNT-HQ03-021,Sol,end,[],[]
+HNT-HQ03-021,Sol,start,"[""ZZfirst""]","[""ZZfirst""]"
+HNT-HQ03-021,Luna,base,[],[]
+HNT-HQ03-021,Luna,tenant,[],[]
+HNT-HQ03-021,Luna,end,[],[]
+HNT-HQ03-021,Luna,start,"[""ZZfirst""]","[""ZZfirst""]"
+HNT-HQ08-071,Sol,base,"[""L""]","[""L""]"
+HNT-HQ08-071,Sol,tenant,"[""L""]","[""L""]"
+HNT-HQ08-071,Sol,end,"[""L""]","[""L""]"
+HNT-HQ08-071,Sol,start,"[""L"",""ZZfirst""]","[""L"",""ZZfirst""]"
+HNT-HQ08-071,Luna,base,"[""L""]","[""L""]"
+HNT-HQ08-071,Luna,tenant,"[""L""]","[""L""]"
+HNT-HQ08-071,Luna,end,"[""L""]","[""L""]"
+HNT-HQ08-071,Luna,start,"[""L"",""ZZfirst""]","[""L"",""ZZfirst""]"
