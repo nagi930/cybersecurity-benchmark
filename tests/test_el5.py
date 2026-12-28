@@ -21,9 +21,9 @@ class EL5(unittest.TestCase):
     def test_scope_and_distinct_prompts(self):
         self.assertEqual(len(self.el),299)
         self.assertEqual(len({r['question']for r in self.el.values()}),299)
-        self.assertEqual(Counter(x['contract']['kind']for x in self.el.values()),
+        self.assertEqual(Counter(x['work']['kind']for x in self.el.values()),
                          {'INC':100,'CASE':46,'OPS':30,'DX':120,'RAW':3})
-        self.assertTrue(all(v['revision']=='3k.3' for v in self.el.values()))
+        self.assertTrue(all(v['revision']=='3k.4' for v in self.el.values()))
         self.assertEqual(len(self.all[1600:]),1400)
         self.assertEqual(sum(v['level']=='EL5'for v in self.all[1600:]),150)
         self.assertEqual(sum(len(v.get('fixture',{}).get('counterexamples',[]))for v in self.all[1600:]),490)
@@ -37,7 +37,7 @@ class EL5(unittest.TestCase):
         for x in outputs:
             self.assertEqual(x['message'],dict(role='assistant',content=self.runs[x['item_id']][x['model']]['content']))
         for k,r in self.el.items():
-            u=r['contract']['header']+'\n\n[질문]\n'+r['question']+'\n\n[분석 자료]\n'+r['scenario']
+            u=r['output_spec']+'\n\n[질문]\n'+r['question']+'\n\n[분석 자료]\n'+r['scenario']
             self.assertEqual(self.messages[k],[dict(role='system',content=self.site['sys']),dict(role='user',content=u)])
     def test_published_inputs_and_displayed_scores(self):
         self.assertEqual(self.runs,self.site['runs'])
@@ -59,9 +59,9 @@ class EL5(unittest.TestCase):
             stats=list(csv.DictReader(f))
         for m in ['Sol','Luna']:
             records=[r[m]for r in self.runs.values()]
-            for fld in ['all','area','topic','kind','level','track','competency_id','type_id']:
+            for fld in ['all','actor','task','area','topic','kind','level','track','competency_id','type_id']:
                 sub=[s for s in stats if s['group']==fld and s['model']==m]
-                for key,amount in [('n',299),('perfect',sum(v['score']==10 for v in records)),('optimal',sum(v['extra_loss']==0 for v in records)),('extra_loss_10000_krw',sum(v['extra_loss']for v in records))]:
+                for key,amount in [('n',299),('perfect',sum(v['score']==10 for v in records)),('conclusion_full',sum(v['vector'][0]==3 for v in records)),('action_full',sum(v['vector'][4]==2 for v in records))]:
                     self.assertEqual(sum(int(s[key])for s in sub),amount)
     def test_masked_components(self):
         for k,resp in self.runs.items():
@@ -70,4 +70,25 @@ class EL5(unittest.TestCase):
             for v in resp.values():
                 self.assertEqual(len(v['vector']),5)
                 self.assertEqual(v['score'],sum(v['vector']))
-                self.assertTrue(all(0<=x<=y for x,y in zip(v['vector'],[3,1,3,2,1])))
+                self.assertTrue(all(0<=x<=y for x,y in zip(v['vector'],[3,2,2,1,2])))
+
+    def test_work_requests(self):
+        self.assertEqual(Counter(v['work']['actor']for v in self.el.values()),{'담당자 질문':179,'관제 에이전트':120})
+        for row in self.site['items']:
+            if row['level']!='EL5':
+                self.assertNotIn(row['item_id'], self.runs)
+                continue
+            r=self.el[row['item_id']]
+            self.assertNotIn('contract',r)
+            self.assertNotIn('loss_check',r)
+            self.assertEqual(r['work']['actor'],row['actor'])
+            self.assertEqual(r['work']['deliverable'],row['deliver'])
+            self.assertEqual([v['points'] for v in row['criteria']], [3,2,2,1,2])
+            self.assertEqual(row['user'],self.messages[row['item_id']][1]['content'])
+            for token in ('[운영 기록]', '최소 손실안','세 안의 비용'):
+                self.assertNotIn(token,row['user'])
+        for item,vals in self.runs.items():
+            for score in vals.values():
+                self.assertNotIn('extra_loss',score)
+                self.assertEqual(score['correct'],score['score']==10)
+                self.assertTrue(score['reason'].strip())
