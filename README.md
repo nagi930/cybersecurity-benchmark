@@ -4,6 +4,19 @@
 
 > **1,000문항 공개 초안**입니다. 정답도 공개하므로 미공개 시험으로 사용할 수 없습니다. 독립 전문가 검토와 인용문 공개 권리 검토가 남아 있습니다.
 
+## Sol과 Luna의 전체 문항 평가
+
+[결과 HTML 내려받기](https://github.com/nagi930/cybersecurity-benchmark/raw/refs/heads/main/experiments/all-items/results.html)　[전체 분석](experiments/all-items/)　[세부 역량 490개](experiments/all-items/by_competency.csv)　[재현 절차](experiments/all-items/method.md)
+
+HTML을 내려받아 브라우저에서 열면 목록에 각 질문과 네 점수가 표시됩니다. 질문을 선택하면 출처, 판단 근거, 모범답안, 채점 항목, 네 응답과 평가 메모를 볼 수 있습니다.
+
+| 추론 대상 | v3.1 평균 | v3.2 평균 | 변화 | 상승 / 동점 / 하락 |
+|---|---:|---:|---:|---:|
+| Sol | 8.846 | 8.690 | −0.156 | 113 / 683 / 204 |
+| Luna | 7.975 | 7.842 | −0.133 | 201 / 545 / 254 |
+
+각각 1,000문항의 10점 평균입니다. 일반 900문항의 새 응답과 고난도 100문항의 기존 응답을 합쳐 4,000건을 독립 블라인드 채점했습니다. 60문항의 답변 240건을 별도로 재채점했습니다. 두 모델 모두 이번 비교에서 v3.1의 평균이 높았습니다. 고난도 결론 일치율은 별도 지표입니다.
+
 ## 관제 문항 1,000개
 
 [통합 문항 파일](dataset/pilot/questions.jsonl)에 기존 566문항과 신규 434문항이 들어 있습니다. [세부 색인](dataset/pilot/index.csv)에서 질문, 역량, 수준, 판정과 근거를 검색할 수 있습니다. 평가할 모델에는 question과 scenario만 전달하세요.
@@ -15,7 +28,7 @@
 | 고난도 부분집합 | 100 | [문항 ID](dataset/pilot/hard_items.json), [Sol과 Luna의 비교](experiments/incident-review/) |
 | 등록 출처 ID | 513 | [출처별 관련 문항](dataset/pilot/source_index.csv), [원문 위치](docs/source-check.csv) |
 
-기존 숫자 규칙형 실험과 파생 학습 예시를 현행 배포에서 제거했습니다. 당시 점수는 폐기했습니다. 새 실험에서 두 모델은 관제 보고서를 작성했고, 결론의 다섯 항목을 별도 코드로 비교했습니다. [응답 원문](experiments/incident-review/responses.jsonl)과 [문항별 결과](experiments/incident-review/detail.csv)를 함께 제공합니다.
+기존 숫자 규칙형 실험과 파생 학습 예시를 현행 배포에서 제거했습니다. 당시 점수는 폐기했습니다. 고난도 100문항에서는 관제 보고서의 결론 다섯 항목을 별도 코드로도 비교했습니다. [응답 원문](experiments/incident-review/responses.jsonl)과 [문항별 결과](experiments/incident-review/detail.csv)를 함께 제공합니다.
 
 ## 설치와 검사
 

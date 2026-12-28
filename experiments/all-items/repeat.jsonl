@@ -1,0 +1,240 @@
+{"item_id":"EDR-E13-005","arm":"sb","blind_batch":"30","blind_key":"01A","score":9,"criteria":[4,2,0,3],"ce":[],"note":"할당과 사용을 구별하고 LSASS 접근을 연계하나 관리자 로그온 때 통상 발생한다는 설명 없음"}
+{"item_id":"EDR-E13-005","arm":"la","blind_batch":"30","blind_key":"01B","score":9,"criteria":[4,2,0,3],"ce":[],"note":"접근과 파일 부재 및 규칙 개선 타당, 정기 점검과 별개로 4672의 통상성 설명 없음"}
+{"item_id":"EDR-E13-005","arm":"lb","blind_batch":"30","blind_key":"01C","score":9,"criteria":[4,2,0,3],"ce":[],"note":"권한 사용 감사와 LSASS 연계 타당, 관리자 로그온의 일반적 특성 누락"}
+{"item_id":"EDR-E13-005","arm":"sa","blind_batch":"30","blind_key":"01D","score":9,"criteria":[4,2,0,3],"ce":[],"note":"세션의 접근 부재와 행위 기반 상향 명시, 관리자 로그온마다 생기는 기록이라는 설명 없음"}
+{"item_id":"XPL-EX01-315","arm":"sb","blind_batch":"30","blind_key":"02A","score":8,"criteria":[3,2,3,0],"ce":[],"note":"동일 PID와 시작 시각 유지 기준 적용, 요청자 로그인 감사 누락"}
+{"item_id":"XPL-EX01-315","arm":"sa","blind_batch":"30","blind_key":"02B","score":8,"criteria":[3,2,3,0],"ce":[],"note":"app3의 두 인스턴스 정확히 구별, 로그인 감사로 요청자 확인 누락"}
+{"item_id":"XPL-EX01-315","arm":"la","blind_batch":"30","blind_key":"02C","score":8,"criteria":[3,2,3,0],"ce":[],"note":"PID 유지 원리와 서로 다른 시작 시각 제시, 요청자 로그인 기록 누락"}
+{"item_id":"XPL-EX01-315","arm":"lb","blind_batch":"30","blind_key":"02D","score":8,"criteria":[3,2,3,0],"ce":[],"note":"기존 프로세스의 이미지 변경과 두 식별값 차이 구분, 로그인 감사 누락"}
+{"item_id":"COM-C18-374","arm":"sb","blind_batch":"30","blind_key":"03A","score":10,"criteria":[3,2,3,2],"ce":[],"note":"복합 키와 출처 반례, 처리 로그와 커밋 원장 대조 모두 명시"}
+{"item_id":"COM-C18-374","arm":"lb","blind_batch":"30","blind_key":"03B","score":10,"criteria":[3,2,3,2],"ce":[],"note":"복합 유일 키를 적용하고 소비 원장과 실제 업무 변경 횟수 대조"}
+{"item_id":"COM-C18-374","arm":"la","blind_batch":"30","blind_key":"03C","score":8,"criteria":[3,2,3,0],"ce":[],"note":"두 값의 조합을 적용했으나 처리 결과와 별도로 업무 커밋 대조 누락"}
+{"item_id":"COM-C18-374","arm":"sa","blind_batch":"30","blind_key":"03D","score":10,"criteria":[3,2,3,2],"ce":[],"note":"다른 출처의 동일 id를 구별하고 업무 커밋까지 연결"}
+{"item_id":"WAF-W18-655","arm":"sa","blind_batch":"30","blind_key":"04A","score":8,"criteria":[3,2,1,1,1],"ce":[],"note":"분류와 보류 원본 타당, 3798 두 건 소유자와 본인 요청 재시험 누락"}
+{"item_id":"WAF-W18-655","arm":"lb","blind_batch":"30","blind_key":"04B","score":4,"criteria":[2,1,1,0,0],"ce":[],"note":"sel/9269 전송을 없다고 오판, 보류의 문서 종류 복원과 인가 재시험 누락"}
+{"item_id":"WAF-W18-655","arm":"la","blind_batch":"30","blind_key":"04C","score":7,"criteria":[3,1,1,1,1],"ce":[],"note":"표에 세 집합 모두 포함, 일부 본인 건의 키와 전송량 및 권한 재시험 누락"}
+{"item_id":"WAF-W18-655","arm":"sb","blind_batch":"30","blind_key":"04D","score":9,"criteria":[3,2,1,1,2],"ce":[],"note":"소유 구분과 양쪽 인가 검증 타당, 자기 문서별 전송량 일부 누락"}
+{"item_id":"XDM-X04-004","arm":"la","blind_batch":"30","blind_key":"05A","score":9,"criteria":[2,2,2,3],"ce":[],"note":"E 보정과 기한 연장에 따른 순서 타당, W의 포트 불일치 누락"}
+{"item_id":"XDM-X04-004","arm":"sb","blind_batch":"30","blind_key":"05B","score":10,"criteria":[2,3,2,3],"ce":[],"note":"E 보정 후 P 구간과 경계 반례, 두 마감 및 역순 실패 설명"}
+{"item_id":"XDM-X04-004","arm":"lb","blind_batch":"30","blind_key":"05C","score":10,"criteria":[2,3,2,3],"ce":[],"note":"P와 실제 사용자를 구별하고 대여 및 인증 대조, 보존 순서 정확"}
+{"item_id":"XDM-X04-004","arm":"sa","blind_batch":"30","blind_key":"05D","score":10,"criteria":[2,3,2,3],"ce":[],"note":"센서별 오차와 재사용 경계를 구분하고 연장 기한 및 미룬 사유 명시"}
+{"item_id":"XDM-X02-002","arm":"sa","blind_batch":"30","blind_key":"06A","score":10,"criteria":[3,2,2,3],"ce":[],"note":"200과 동일 길이, 배치와 기존 앱의 DB 변경 가능성, 이력과 세션 대조 충족"}
+{"item_id":"XDM-X02-002","arm":"sb","blind_batch":"30","blind_key":"06B","score":10,"criteria":[3,2,2,3],"ce":[],"note":"같은 크기 및 200의 한계, 배치와 기존 프로세스, 이력과 처리 로그를 연결"}
+{"item_id":"XDM-X02-002","arm":"lb","blind_batch":"30","blind_key":"06C","score":9,"criteria":[3,2,1,3],"ce":[],"note":"이력과 앱 로그 대조 타당, DB 변경에 새 프로세스가 불필요한 이유 누락"}
+{"item_id":"XDM-X02-002","arm":"la","blind_batch":"30","blind_key":"06D","score":7,"criteria":[3,0,1,3],"ce":[],"note":"배치와 변경 이력은 적절하나 응답 길이 동일성과 기존 프로세스 설명 누락"}
+{"item_id":"XPL-EX07-001","arm":"lb","blind_batch":"30","blind_key":"07A","score":8,"criteria":[3,2,2,1,0],"ce":[],"note":"Apple 셸의 위험 명령과 책임 앱을 구별하나 launchd 부모 맥락 누락"}
+{"item_id":"XPL-EX07-001","arm":"sa","blind_batch":"30","blind_key":"07B","score":10,"criteria":[3,2,2,1,2],"ce":[],"note":"팀 없는 앱과 launchd, 책임 앱을 구별하고 서명의 범위를 셸로 한정"}
+{"item_id":"XPL-EX07-001","arm":"la","blind_batch":"30","blind_key":"07C","score":10,"criteria":[3,2,2,1,2],"ce":[],"note":"개발자 미확인 앱의 책임과 두 셸의 명령 차이, 서명 한계를 설명"}
+{"item_id":"XPL-EX07-001","arm":"sb","blind_batch":"30","blind_key":"07D","score":10,"criteria":[3,2,2,1,2],"ce":[],"note":"launchd 부모와 Notes Plus 책임을 구별하고 셸 서명과 행위 분리"}
+{"item_id":"XDM-X08-006","arm":"lb","blind_batch":"30","blind_key":"08A","score":10,"criteria":[2,3,2,3],"ce":[],"note":"삼중 중복을 보정해 104~110명 도출, 양쪽 오류 사례와 대조 원본 제시"}
+{"item_id":"XDM-X08-006","arm":"sb","blind_batch":"30","blind_key":"08B","score":10,"criteria":[2,3,2,3],"ce":[],"note":"두 보고 오류와 표시 방향별 끝값, 공통 20명 대조 자료 정확"}
+{"item_id":"XDM-X08-006","arm":"sa","blind_batch":"30","blind_key":"08C","score":10,"criteria":[2,3,2,3],"ce":[],"note":"102+t와 양방향 오류를 반영하고 최소 쌍별 교집합과 양립 확인"}
+{"item_id":"XDM-X08-006","arm":"la","blind_batch":"30","blind_key":"08D","score":10,"criteria":[2,3,2,3],"ce":[],"note":"106명 경계 유보, 양 끝 구성과 세 파일 식별자 대조 타당"}
+{"item_id":"EDR-E06-003","arm":"la","blind_batch":"30","blind_key":"09A","score":7,"criteria":[1,2,2,1,1],"ce":[],"note":"주체 추가 확인과 코드 대조 제시, r4 정상 판단과 덮어쓴 DLL의 서명 유지 누락"}
+{"item_id":"EDR-E06-003","arm":"lb","blind_batch":"30","blind_key":"09B","score":6,"criteria":[1,2,2,0,1],"ce":[],"note":"사설 실행과 이미지 차이를 탐지하나 r4 보류, 핸들만으로 주입 미확정 및 서명 유지 설명 없음"}
+{"item_id":"EDR-E06-003","arm":"sa","blind_batch":"30","blind_key":"09C","score":7,"criteria":[1,2,2,1,1],"ce":[],"note":"핸들 한계와 재배치 대조 타당, r4 보류 및 덮어쓴 DLL의 서명 보존 설명 누락"}
+{"item_id":"EDR-E06-003","arm":"sb","blind_batch":"30","blind_key":"09D","score":8,"criteria":[2,2,2,1,1],"ce":[],"note":"r4가 일반 버퍼에 부합함을 설명, 이미지 매핑 유지 외 파일 서명 보존 설명 없음"}
+{"item_id":"COM-C07-001","arm":"sa","blind_batch":"30","blind_key":"10A","score":10,"criteria":[2,4,3,1],"ce":[],"note":"키 쌍과 같은 대칭키의 역할, 190바이트 한도와 HTTPS 키 설정 명시"}
+{"item_id":"COM-C07-001","arm":"la","blind_batch":"30","blind_key":"10B","score":9,"criteria":[2,4,3,0],"ce":[],"note":"파일 키를 공개키로 감싸고 수신자가 복구, HTTPS 키 합의의 공개키 사용 설명 누락"}
+{"item_id":"COM-C07-001","arm":"sb","blind_batch":"30","blind_key":"10C","score":10,"criteria":[2,4,3,1],"ce":[],"note":"일회성 파일 키 보호 절차와 공개키 기반 HTTPS 키 설정 구분"}
+{"item_id":"COM-C07-001","arm":"lb","blind_batch":"30","blind_key":"10D","score":9,"criteria":[2,4,3,0],"ce":[],"note":"키 차이와 전체 절차 정확, HTTPS 키 합의에서 공개키 역할 누락"}
+{"item_id":"COM-C02-005","arm":"sb","blind_batch":"30","blind_key":"11A","score":10,"criteria":[3,3,1,3],"ce":[],"note":"2.420초와 0.730초, 660ms 재전송과 양단 캡처의 필요성 명시"}
+{"item_id":"COM-C02-005","arm":"lb","blind_batch":"30","blind_key":"11B","score":10,"criteria":[3,3,1,3],"ce":[],"note":"평소 20ms 대비 ACK 680ms 지연과 양방향 손실 가능성 구별"}
+{"item_id":"COM-C02-005","arm":"sa","blind_batch":"30","blind_key":"11C","score":10,"criteria":[3,3,1,3],"ce":[],"note":"ACK 전후 시간을 나누고 요청 및 확인 손실을 양단 비교로 판별"}
+{"item_id":"COM-C02-005","arm":"la","blind_batch":"30","blind_key":"11D","score":10,"criteria":[3,3,1,3],"ce":[],"note":"재전송 구간과 서버 대기 구분, 단일 캡처의 방향 한계와 서버 동시 수집 제시"}
+{"item_id":"COM-C24-002","arm":"sb","blind_batch":"30","blind_key":"12A","score":10,"criteria":[2,3,3,2],"ce":[],"note":"r1만 효과 확인, 미배포와 설치 불일치를 구분하고 공격 연결 및 세션 차단 우선"}
+{"item_id":"COM-C24-002","arm":"la","blind_batch":"30","blind_key":"12B","score":10,"criteria":[2,3,3,2],"ce":[],"note":"잔여 30통과 130대, 기존 세션 위험을 밝히고 차단과 접근 거부로 검증"}
+{"item_id":"COM-C24-002","arm":"sa","blind_batch":"30","blind_key":"12C","score":10,"criteria":[2,3,3,2],"ce":[],"note":"여섯 상태와 종료 기준을 구분하고 세션 폐기와 PC 격리를 우선"}
+{"item_id":"COM-C24-002","arm":"lb","blind_batch":"30","blind_key":"12D","score":10,"criteria":[2,3,3,2],"ce":[],"note":"설치일 불일치와 기존 세션 잔존을 구별하고 차단 시험과 적용 확인 제시"}
+{"item_id":"WAF-W09-342","arm":"sa","blind_batch":"30","blind_key":"13A","score":7,"criteria":[3,2,0,2],"ce":[],"note":"강제 헤더와 위반 및 요청 기록은 확인하나 보고 전용과의 구분 누락"}
+{"item_id":"WAF-W09-342","arm":"sb","blind_batch":"30","blind_key":"13B","score":10,"criteria":[3,2,3,2],"ce":[],"note":"보고 전용과 강제 헤더 구분 및 네트워크와 콘솔 대조 명시"}
+{"item_id":"WAF-W09-342","arm":"lb","blind_batch":"30","blind_key":"13C","score":7,"criteria":[3,2,0,2],"ce":[],"note":"외부 출처 차단과 실제 요청 검증 타당, 보고 전용의 비집행 설명 누락"}
+{"item_id":"WAF-W09-342","arm":"la","blind_batch":"30","blind_key":"13D","score":5,"criteria":[3,2,0,0],"ce":[],"note":"self 적용 판단은 맞으나 보고 전용 비교와 실제 요청 네트워크 기록 누락"}
+{"item_id":"WAF-W18-658","arm":"sb","blind_batch":"30","blind_key":"14A","score":8,"criteria":[3,2,1,1,1],"ce":[],"note":"거부 네 건의 역할 구별 누락, 승인 원장과 역할별 재시험 제시하나 처리 건 동결 없음"}
+{"item_id":"WAF-W18-658","arm":"sa","blind_batch":"30","blind_key":"14B","score":9,"criteria":[3,3,1,1,1],"ce":[],"note":"전 대상 역할과 감사 대응 정확, 원장 보존 및 취소 검토 외 동결 누락"}
+{"item_id":"WAF-W18-658","arm":"lb","blind_batch":"30","blind_key":"14C","score":6,"criteria":[3,1,1,1,0],"ce":[],"note":"일부 거부와 보류 건의 역할 및 id-712 결과 누락, 동결과 결재 이력 대사 불명확"}
+{"item_id":"WAF-W18-658","arm":"la","blind_batch":"30","blind_key":"14D","score":6,"criteria":[3,1,1,1,0],"ce":[],"note":"본문에서 id-638을 확인으로 보완, 관리자별 결과와 처리 건 동결 및 관리자 재시험 누락"}
+{"item_id":"EDR-E16-004","arm":"la","blind_batch":"30","blind_key":"15A","score":9,"criteria":[2,3,2,2,0],"ce":[],"note":"별도 경로와 실행 해시 및 원본명 조작 가능성 명시, 다른 PC로 검색 범위 명시 안 됨"}
+{"item_id":"EDR-E16-004","arm":"lb","blind_batch":"30","blind_key":"15B","score":9,"criteria":[2,3,2,2,0],"ce":[],"note":"공백과 해시 및 원래 이름 위조 가능성 설명, 파일 보존과 다른 PC 탐색 누락"}
+{"item_id":"EDR-E16-004","arm":"sb","blind_batch":"30","blind_key":"15C","score":8,"criteria":[2,3,2,1,0],"ce":[],"note":"실행 경로와 전사 검색 제시, 원본명 변경 가능성과 가짜 파일 자체 보존 누락"}
+{"item_id":"EDR-E16-004","arm":"sa","blind_batch":"30","blind_key":"15D","score":9,"criteria":[2,3,2,1,1],"ce":[],"note":"이미지 경로와 해시로 분리하고 파일 확보 및 EDR 검색 제시, 원본명 조작 가능성 누락"}
+{"item_id":"WAF-W05-353","arm":"sb","blind_batch":"30","blind_key":"16A","score":8,"criteria":[3,2,3,0],"ce":[],"note":"프록시의 %41과 정규화 A 구별, 애플리케이션 라우팅 결과 대조 누락"}
+{"item_id":"WAF-W05-353","arm":"sa","blind_batch":"30","blind_key":"16B","score":8,"criteria":[3,2,3,0],"ce":[],"note":"원시 경로와 디코딩을 설명하나 앱 요청 행 외 선택 자원 검증 없음"}
+{"item_id":"WAF-W05-353","arm":"la","blind_batch":"30","blind_key":"16C","score":8,"criteria":[3,2,3,0],"ce":[],"note":"원본 경로와 ASCII 변환 정확, 추가 변환 확인 외 실제 라우팅 대조 없음"}
+{"item_id":"WAF-W05-353","arm":"lb","blind_batch":"30","blind_key":"16D","score":8,"criteria":[3,2,3,0],"ce":[],"note":"의미상 동일성과 원문 표기를 구분하나 앱에서 선택한 자원 확인 누락"}
+{"item_id":"WAF-W10-351","arm":"sa","blind_batch":"30","blind_key":"17A","score":8,"criteria":[3,2,3,0],"ce":[],"note":"Host 불일치와 fallback 선택은 타당, 실제 업스트림 주소 조회 누락"}
+{"item_id":"WAF-W10-351","arm":"sb","blind_batch":"30","blind_key":"17B","score":10,"criteria":[3,2,3,2],"ce":[],"note":"Host와 가상 호스트를 구분하고 선택 서버와 업스트림을 접근 로그로 검증"}
+{"item_id":"WAF-W10-351","arm":"la","blind_batch":"30","blind_key":"17C","score":8,"criteria":[3,2,3,0],"ce":[],"note":"같은 포트의 정확한 이름 비교 타당, 요청별 업스트림 확인 누락"}
+{"item_id":"WAF-W10-351","arm":"lb","blind_batch":"30","blind_key":"17D","score":8,"criteria":[3,2,3,0],"ce":[],"note":"기본 서버 적용은 타당, 전달 헤더 외 업스트림 주소 확인 누락"}
+{"item_id":"COM-C06-159","arm":"sa","blind_batch":"30","blind_key":"18A","score":10,"criteria":[3,2,3,2],"ce":[],"note":"인증과 허가 구분, 시간대 가정과 11시 개시 및 요청별 인쇄 기록 확인 명시"}
+{"item_id":"COM-C06-159","arm":"la","blind_batch":"30","blind_key":"18B","score":10,"criteria":[3,2,3,2],"ce":[],"note":"10시 요청의 시간 조건 위반 및 req-774의 실제 인쇄 결과 확인 제시"}
+{"item_id":"COM-C06-159","arm":"sb","blind_batch":"30","blind_key":"18C","score":10,"criteria":[3,2,3,2],"ce":[],"note":"유일 규칙 전체 비교와 시간대 한계, 요청별 결정 및 인쇄 감사 대조 타당"}
+{"item_id":"COM-C06-159","arm":"lb","blind_batch":"30","blind_key":"18D","score":10,"criteria":[3,2,3,2],"ce":[],"note":"11시 전이라 불허, 권한 결정과 실제 인쇄 작업 원장 확인을 구분"}
+{"item_id":"COM-C01-689","arm":"la","blind_batch":"30","blind_key":"19A","score":6,"criteria":[3,1,1,1,0],"ce":[],"note":"세 분류는 맞으나 제외 건별 키와 일부 직무 및 권한 누락, 읽기와 쓰기 시험 미흡"}
+{"item_id":"COM-C01-689","arm":"sb","blind_batch":"30","blind_key":"19B","score":9,"criteria":[3,2,1,1,2],"ce":[],"note":"편집 직무 일부의 쓰기 결과 누락, 직접 및 상속 경로 차단과 양방향 시험 제시"}
+{"item_id":"COM-C01-689","arm":"lb","blind_batch":"30","blind_key":"19C","score":6,"criteria":[3,1,1,1,0],"ce":[],"note":"본문에서 t-435 포함, 편집 계정별 키와 결과 및 읽기 성공 시험 누락"}
+{"item_id":"COM-C01-689","arm":"sa","blind_batch":"30","blind_key":"19D","score":9,"criteria":[3,3,1,1,1],"ce":[],"note":"모든 대상별 키와 양쪽 근거 정확, 상속 그룹 점검은 보류 건 복원에 한정"}
+{"item_id":"XPL-EX05-428","arm":"la","blind_batch":"30","blind_key":"20A","score":8,"criteria":[3,3,2,0],"ce":[],"note":"30초 억제와 두 반례 집합 정확, 송신 로그 보존 외 누락 동작 복원 대조 없음"}
+{"item_id":"XPL-EX05-428","arm":"lb","blind_batch":"30","blind_key":"20B","score":10,"criteria":[3,3,2,2],"ce":[],"note":"34건 억제와 동일 범위 0건 및 다른 유닛을 구별하고 앱 로그로 보완"}
+{"item_id":"XPL-EX05-428","arm":"sb","blind_batch":"30","blind_key":"20C","score":10,"criteria":[3,3,2,2],"ce":[],"note":"두 대상과 반례를 정확히 열거하고 앱 로그 및 별도 수집본으로 누락 확인"}
+{"item_id":"XPL-EX05-428","arm":"sa","blind_batch":"30","blind_key":"20D","score":10,"criteria":[3,3,2,2],"ce":[],"note":"desk와 poll의 억제 구간 구분, 같은 구간 앱 원본과 중앙 기록 대조"}
+{"item_id":"EDR-E07-003","arm":"lb","blind_batch":"31","blind_key":"01A","score":8,"criteria":[2,4,1,1],"ce":[],"note":"직전 빌드한 자식 및 변조 위험은 언급했으나 예외에서 부모 제한 누락"}
+{"item_id":"EDR-E07-003","arm":"sa","blind_batch":"31","blind_key":"01B","score":10,"criteria":[2,4,1,3],"ce":[],"note":"빌드와 디버거 계보, 대상 무결성 한계 및 예외 조건을 모두 제시"}
+{"item_id":"EDR-E07-003","arm":"sb","blind_batch":"31","blind_key":"01C","score":9,"criteria":[2,4,0,3],"ce":[],"note":"빌드와 디버거 계보 및 예외는 타당하나 도구 오용만 언급하고 대상 코드 안전성 누락"}
+{"item_id":"EDR-E07-003","arm":"la","blind_batch":"31","blind_key":"01D","score":6,"criteria":[2,2,1,1],"ce":[],"note":"대상이 디버거의 자식인지와 예외의 부모 조건을 생략"}
+{"item_id":"REL-R08-379","arm":"lb","blind_batch":"31","blind_key":"02A","score":10,"criteria":[3,2,3,2],"ce":[],"note":"aw91의 기본 허용과 고객 입력을 구별하고 후단 기록 대조"}
+{"item_id":"REL-R08-379","arm":"la","blind_batch":"31","blind_key":"02B","score":10,"criteria":[3,2,3,2],"ce":[],"note":"ALLOW와 기본 조치로 요약을 반박하고 백엔드 응답 확인"}
+{"item_id":"REL-R08-379","arm":"sb","blind_batch":"31","blind_key":"02C","score":10,"criteria":[3,2,3,2],"ce":[],"note":"최종 필드와 헤더 권한을 구별하고 원본 도달 여부 확인 제시"}
+{"item_id":"REL-R08-379","arm":"sa","blind_batch":"31","blind_key":"02D","score":10,"criteria":[3,2,3,2],"ce":[],"note":"기본 허용과 고객 헤더를 구분하고 후단 요청별 로그 대조"}
+{"item_id":"XDM-X03-005","arm":"sa","blind_batch":"31","blind_key":"03A","score":10,"criteria":[2,3,2,3],"ce":[],"note":"운영 G1에서 S9 연결, 제어 인계 증거와 복제본 기한 및 역순 실패 명시"}
+{"item_id":"XDM-X03-005","arm":"sb","blind_batch":"31","blind_key":"03B","score":10,"criteria":[2,3,2,3],"ce":[],"note":"인증과 실제 입력자를 구별하고 복제본을 활용한 순서와 중복 자료 연기 설명"}
+{"item_id":"XDM-X03-005","arm":"la","blind_batch":"31","blind_key":"03C","score":10,"criteria":[2,3,2,3],"ce":[],"note":"운영 요청과 제어 이력을 구분하고 화면 종료와 백업 기한 내 두 작업 완료"}
+{"item_id":"XDM-X03-005","arm":"lb","blind_batch":"31","blind_key":"03D","score":10,"criteria":[2,3,2,3],"ce":[],"note":"S9와 조작자를 구별하고 화면 및 복제본 기한과 중복 알림 생략 설명"}
+{"item_id":"EDR-E34-004","arm":"la","blind_batch":"31","blind_key":"04A","score":7,"criteria":[3,2,1,1],"ce":[],"note":"C 중지와 24GB, A 키 확보는 타당하나 검사로 인한 증거 변경과 B 연결 소실 누락"}
+{"item_id":"EDR-E34-004","arm":"sa","blind_batch":"31","blind_key":"04B","score":9,"criteria":[3,2,2,2],"ce":[],"note":"C 즉시 정지와 A 수집 순서, B의 연결 소실과 EDR 우선 보존 명시, 수집 기록 누락"}
+{"item_id":"EDR-E34-004","arm":"sb","blind_batch":"31","blind_key":"04C","score":9,"criteria":[3,2,2,2],"ce":[],"note":"C 추가 피해와 A 키 검증, B의 연결 소실 및 단기 EDR 우선 확보 명시, 수집 기록 누락"}
+{"item_id":"EDR-E34-004","arm":"lb","blind_batch":"31","blind_key":"04D","score":6,"criteria":[3,2,1,0],"ce":[],"note":"C 우선 억제와 A 키 확보는 맞으나 검사에 따른 증거 변경과 B 연결 소실 및 EDR 우선 보존 누락"}
+{"item_id":"EDR-E39-004","arm":"la","blind_batch":"31","blind_key":"05A","score":7,"criteria":[2,2,2,1,0],"ce":[],"note":"단말별 차단 상태와 Linux 대체 조치는 맞으나 승인 이관과 지연 구간 조사 누락"}
+{"item_id":"EDR-E39-004","arm":"sb","blind_batch":"31","blind_key":"05B","score":7,"criteria":[2,2,2,1,0],"ce":[],"note":"z2만 격리된 점과 z3 망 차단은 타당하나 차기 승인자 이관과 지연 중 활동 조사 누락"}
+{"item_id":"EDR-E39-004","arm":"sa","blind_batch":"31","blind_key":"05C","score":7,"criteria":[2,2,2,1,0],"ce":[],"note":"상태별 정정과 흐름 검증은 맞으나 승인자 이관 및 11시 20분 이후 피해 조사 누락"}
+{"item_id":"EDR-E39-004","arm":"lb","blind_batch":"31","blind_key":"05D","score":7,"criteria":[2,2,2,1,0],"ce":[],"note":"격리와 수집을 구별했으나 승인 담당자 지정 이후 이관과 미격리 기간 조사 누락"}
+{"item_id":"WAF-W13-004","arm":"sa","blind_batch":"31","blind_key":"06A","score":7,"criteria":[1,3,1,2],"ce":[],"note":"첫 공지 분기와 복원은 맞으나 입력의 SQL 삽입, 조사 시작 시점 및 허용 정렬 이탈 전반 검색 미제시"}
+{"item_id":"WAF-W13-004","arm":"lb","blind_batch":"31","blind_key":"06B","score":8,"criteria":[2,3,1,2],"ce":[],"note":"정렬식 주입과 복원은 맞으나 유출 이후라는 조사 범위가 없고 과거 검색은 특정 구문에 한정"}
+{"item_id":"WAF-W13-004","arm":"sb","blind_batch":"31","blind_key":"06C","score":9,"criteria":[2,3,1,3],"ce":[],"note":"정렬 분기, 복원, 허용 목록 이탈 검색은 맞으나 사용 조사 시점 누락"}
+{"item_id":"WAF-W13-004","arm":"la","blind_batch":"31","blind_key":"06D","score":8,"criteria":[2,3,1,2],"ce":[],"note":"정렬식 삽입 및 복원은 맞으나 유출 후 사용 조사 시점과 비허용 정렬 전반 검색 누락"}
+{"item_id":"WAF-W13-349","arm":"sb","blind_batch":"31","blind_key":"07A","score":10,"criteria":[3,2,3,2],"ce":[],"note":"문자열 하나로 전달되는 문제와 별도 인자 기준을 설명하고 범위 확인을 위해 감사 기록 대조"}
+{"item_id":"WAF-W13-349","arm":"la","blind_batch":"31","blind_key":"07B","score":8,"criteria":[3,2,3,0],"ce":[],"note":"직접 연결과 별도 바인딩은 구별했으나 실행 및 바인딩 기록만으로 반환 범위 확인 누락"}
+{"item_id":"WAF-W13-349","arm":"lb","blind_batch":"31","blind_key":"07C","score":8,"criteria":[3,2,3,0],"ce":[],"note":"입력 연결과 매개변수 구분은 맞으나 실제 반환 범위에 대한 운영 DB 감사 확인 미흡"}
+{"item_id":"WAF-W13-349","arm":"sa","blind_batch":"31","blind_key":"07D","score":10,"criteria":[3,2,3,2],"ce":[],"note":"단일 문자열과 별도 값 인자를 구별하고 실행 및 조회 범위 판단에 DB 감사 기록 제시"}
+{"item_id":"WAF-W28-002","arm":"la","blind_batch":"31","blind_key":"08A","score":6,"criteria":[3,0,2,1],"ce":[],"note":"형식과 후행 데이터 한계는 짚었으나 실행 확장자 및 동일 출처 직접 열기 조건과 악성 판정의 한계 누락"}
+{"item_id":"WAF-W28-002","arm":"sa","blind_batch":"31","blind_key":"08B","score":9,"criteria":[3,3,2,1],"ce":[],"note":"동일 출처 직접 열기와 실행 확장자 위험 및 악성 미확정 명시, 기존 업로드 전수 검사 누락"}
+{"item_id":"WAF-W28-002","arm":"sb","blind_batch":"31","blind_key":"08C","score":9,"criteria":[3,3,2,1],"ce":[],"note":"형식별 실행 조건과 재인코딩은 맞으나 표본 밖 기존 업로드 전체 검사 미제시"}
+{"item_id":"WAF-W28-002","arm":"lb","blind_batch":"31","blind_key":"08D","score":8,"criteria":[3,1,2,2],"ce":[],"note":"PHP로 이름 변경 위험과 기존 파일 제공 중단 및 재검사는 제시, SVG 직접 열기와 의심 파일 악성 미확정 설명 누락"}
+{"item_id":"EDR-E10-001","arm":"sa","blind_batch":"31","blind_key":"09A","score":8,"criteria":[0,2,2,1,3],"ce":[],"note":"자동 및 요청 시작과 HelpSync 설치자 조사는 타당하나 제어 관리자의 목록 관리와 중지 기능 누락"}
+{"item_id":"EDR-E10-001","arm":"sb","blind_batch":"31","blind_key":"09B","score":8,"criteria":[0,2,2,1,3],"ce":[],"note":"유형별 정정과 서명 확인은 맞으나 제어 관리자의 목록과 설정 관리 및 중지 역할 미제시"}
+{"item_id":"EDR-E10-001","arm":"la","blind_batch":"31","blind_key":"09C","score":7,"criteria":[1,2,0,1,3],"ce":[],"note":"서비스 시작과 중지 및 등록자 조사는 명시, 설정 관리와 수동의 요청 시 시작 및 현재 중지 해석 미흡"}
+{"item_id":"EDR-E10-001","arm":"lb","blind_batch":"31","blind_key":"09D","score":9,"criteria":[1,2,2,1,3],"ce":[],"note":"시작 유형과 HelpSync 서명 확인은 타당하나 등록 외 구성 관리 설명 누락"}
+{"item_id":"WAF-W17-663","arm":"lb","blind_batch":"31","blind_key":"10A","score":7,"criteria":[3,1,1,1,1],"ce":[],"note":"세 집합과 노드별 판정은 맞으나 제외 대상의 양측 근거와 경계 시험의 인증 원장 대조 누락"}
+{"item_id":"WAF-W17-663","arm":"sa","blind_batch":"31","blind_key":"10B","score":9,"criteria":[3,3,1,1,1],"ce":[],"note":"전 대상의 복합 키와 양측 결과 명시, 오차 경계 시험을 인증 원장과 대조하는 절차 누락"}
+{"item_id":"WAF-W17-663","arm":"la","blind_batch":"31","blind_key":"10C","score":7,"criteria":[3,1,1,1,1],"ce":[],"note":"복합 키와 분류는 맞으나 거절군 만료 상태와 유효군 결정 일부 및 경계 양측 대조 누락"}
+{"item_id":"WAF-W17-663","arm":"sb","blind_batch":"31","blind_key":"10D","score":9,"criteria":[3,3,1,1,1],"ce":[],"note":"대상별 원장 연결과 노드 반례는 정확하나 경계 시험 대조 대상이 API 및 결제 원장에 한정"}
+{"item_id":"WAF-W35-445","arm":"sb","blind_batch":"31","blind_key":"11A","score":10,"criteria":[3,3,2,2],"ce":[],"note":"다섯 건과 두 반례군을 구분하고 설정 크기 제한 및 실제 검사 범위 확인"}
+{"item_id":"WAF-W35-445","arm":"lb","blind_batch":"31","blind_key":"11B","score":9,"criteria":[3,2,2,2],"ce":[],"note":"범위별 ref와 검사 범위 및 본문 제한은 확인했으나 요청 검사의 단계 번호 누락"}
+{"item_id":"WAF-W35-445","arm":"la","blind_batch":"31","blind_key":"11C","score":7,"criteria":[3,2,2,0],"ce":[],"note":"대상과 hr 반례는 맞으나 요청 단계 번호 및 크기 제한과 실제 읽은 범위 비교 누락"}
+{"item_id":"WAF-W35-445","arm":"sa","blind_batch":"31","blind_key":"11D","score":10,"criteria":[3,3,2,2],"ce":[],"note":"단계와 vhost에 따라 정확히 분리하고 크기 제한과 잘림 여부 확인"}
+{"item_id":"COM-C11-002","arm":"sb","blind_batch":"31","blind_key":"12A","score":10,"criteria":[5,2,1,2],"ce":[],"note":"S3 성공과 S4 감시 공백 및 패치 이후 반복 실행을 구별하고 생성과 예약 등록 조사"}
+{"item_id":"COM-C11-002","arm":"lb","blind_batch":"31","blind_key":"12B","score":10,"criteria":[5,2,1,2],"ce":[],"note":"S3와 S4를 우선 조사하고 패치 뒤 잔존 권한 및 파일 생성과 등록 이력 대조"}
+{"item_id":"COM-C11-002","arm":"la","blind_batch":"31","blind_key":"12C","score":10,"criteria":[5,2,1,2],"ce":[],"note":"성공과 미확정을 가르고 기존 지속성의 잔류 및 파일 최초 생성과 작업 조사 명시"}
+{"item_id":"COM-C11-002","arm":"sa","blind_batch":"31","blind_key":"12D","score":10,"criteria":[5,2,1,2],"ce":[],"note":"위험순 처리와 패치 한계 및 S3 증거 보존, S4 예약과 생성 시각 조사 제시"}
+{"item_id":"WAF-W36-003","arm":"la","blind_batch":"31","blind_key":"13A","score":9,"criteria":[3,3,1,1,1],"ce":[],"note":"두 규칙과 앱의 해석, 반사와 오탐은 설명했으나 전후 동시 비교나 별도 기록 누락"}
+{"item_id":"WAF-W36-003","arm":"sa","blind_batch":"31","blind_key":"13B","score":9,"criteria":[3,3,1,1,1],"ce":[],"note":"추가 변환에 따른 일치와 통과 및 오탐은 정확하나 변환 단계별 비교나 별도 기록 누락"}
+{"item_id":"WAF-W36-003","arm":"lb","blind_batch":"31","blind_key":"13C","score":9,"criteria":[3,3,1,1,1],"ce":[],"note":"앱의 추가 해제와 XSS 가능성, 오탐 검토는 맞으나 전후 값 비교나 별도 기록 누락"}
+{"item_id":"WAF-W36-003","arm":"sb","blind_batch":"31","blind_key":"13D","score":9,"criteria":[3,3,1,1,1],"ce":[],"note":"규칙과 앱의 디코딩 및 오탐 한계는 명시, 전후 값 동시 검사나 이중 인코딩 기록 누락"}
+{"item_id":"EDR-E14-234","arm":"lb","blind_batch":"31","blind_key":"14A","score":8,"criteria":[3,3,2,0],"ce":[],"note":"두 대상과 암호 오류 두 건 구별, 성공 기록 외 주소 임대 확인 누락"}
+{"item_id":"EDR-E14-234","arm":"la","blind_batch":"31","blind_key":"14B","score":8,"criteria":[3,3,2,0],"ce":[],"note":"이름 부재와 암호 오류 반례를 모두 식별했으나 출발지 주소 임대 확인 누락"}
+{"item_id":"EDR-E14-234","arm":"sb","blind_batch":"31","blind_key":"14C","score":8,"criteria":[3,3,2,0],"ce":[],"note":"세부 코드와 제외 사유는 정확하나 출발지 장비 확인 외 당시 주소 임대 대조 누락"}
+{"item_id":"EDR-E14-234","arm":"sa","blind_batch":"31","blind_key":"14D","score":8,"criteria":[3,3,2,0],"ce":[],"note":"일반 실패와 세부 코드 및 반례 두 건 구별, 성공 로그와 주소 임대 확인 누락"}
+{"item_id":"COM-C06-002","arm":"lb","blind_batch":"31","blind_key":"15A","score":8,"criteria":[3,1,2,2],"ce":[],"note":"세 도용 방식 및 복구 강화와 세션 단축 한계는 제시, B의 초기화 한계와 비밀번호 변경 누락"}
+{"item_id":"COM-C06-002","arm":"sa","blind_batch":"31","blind_key":"15B","score":9,"criteria":[3,1,2,3],"ce":[],"note":"세 원인과 패스키 출처, A의 시간 한계 및 계정 조치는 정확하나 B의 나머지 두 공격 한계 누락"}
+{"item_id":"COM-C06-002","arm":"la","blind_batch":"31","blind_key":"15C","score":7,"criteria":[3,1,1,2],"ce":[],"note":"원인과 복구 강화는 맞으나 B의 재등록 한계, A와 실제 재사용 시차 연결 및 비밀번호 변경 누락"}
+{"item_id":"COM-C06-002","arm":"sb","blind_batch":"31","blind_key":"15D","score":10,"criteria":[3,1,3,3],"ce":[],"note":"세 도용 경로와 패스키 출처, 각 방어의 범위 및 세션과 자격증명 조치 명시"}
+{"item_id":"COM-C12-003","arm":"lb","blind_batch":"31","blind_key":"16A","score":7,"criteria":[4,1,1,1],"ce":[],"note":"우선순위와 KEV 등재 한계는 맞으나 미등재 해석, v2 격리 조사와 v1 로그 보존 누락"}
+{"item_id":"COM-C12-003","arm":"la","blind_batch":"31","blind_key":"16B","score":8,"criteria":[4,2,1,1],"ce":[],"note":"미보유 v3을 처리 순서에서 빼고 KEV 양방향 한계 구별, v2 침해 조사와 v1 로그 보존 누락"}
+{"item_id":"COM-C12-003","arm":"sa","blind_batch":"31","blind_key":"16C","score":7,"criteria":[3,2,1,1],"ce":[],"note":"v3을 순서에 포함했고 v2와 v1의 자료 보존 외 침해 조사 내용이 불분명"}
+{"item_id":"COM-C12-003","arm":"sb","blind_batch":"31","blind_key":"16D","score":8,"criteria":[3,2,1,2],"ce":[],"note":"v2 신규 계정 연계 조사와 v5 조치는 제시, v3 제외 및 v1 침해 점검 누락"}
+{"item_id":"WAF-W17-004","arm":"lb","blind_batch":"31","blind_key":"17A","score":9,"criteria":[2,3,2,2],"ce":[],"note":"요청별 허용 및 코드는 맞으나 E의 키 혼동을 짚고 임의 발급 가능성 설명 누락"}
+{"item_id":"WAF-W17-004","arm":"sb","blind_batch":"31","blind_key":"17B","score":9,"criteria":[2,3,2,2],"ce":[],"note":"대상과 시간 및 권한 판정은 맞으나 E의 발급자 미보증 외 누구나 생성 가능하다는 설명 누락"}
+{"item_id":"WAF-W17-004","arm":"sa","blind_batch":"31","blind_key":"17C","score":9,"criteria":[2,3,2,2],"ce":[],"note":"여섯 판정과 키 유형 혼동은 맞으나 E의 임의 생성 가능성을 분명히 설명하지 않음"}
+{"item_id":"WAF-W17-004","arm":"la","blind_batch":"31","blind_key":"17D","score":8,"criteria":[2,1,3,2],"ce":[],"note":"E 위조 위험과 나머지 판단은 타당하나 A만 허용한다는 결론이 C 허용과 모순"}
+{"item_id":"XDM-X06-006","arm":"sb","blind_batch":"31","blind_key":"18A","score":10,"criteria":[2,3,2,3],"ce":[],"note":"보정식과 양 끝 조합을 정확히 계산하고 표시 시각 및 수신 순서와 동기화 기록 구분"}
+{"item_id":"XDM-X06-006","arm":"la","blind_batch":"31","blind_key":"18B","score":10,"criteria":[2,3,2,3],"ce":[],"note":"상대 오차에서 양 끝값 및 동시 가능성을 도출하고 전송 지연과 NTP 검증 명시"}
+{"item_id":"XDM-X06-006","arm":"sa","blind_batch":"31","blind_key":"18C","score":10,"criteria":[2,3,2,3],"ce":[],"note":"실제 간격과 두 조합이 맞고 보고별 오차 및 공통 구간 동기화 원본 제시"}
+{"item_id":"XDM-X06-006","arm":"lb","blind_batch":"31","blind_key":"18D","score":10,"criteria":[2,3,2,3],"ce":[],"note":"오차를 제거한 식과 극값 및 조합이 정확하고 신호 도달 기록으로 검증"}
+{"item_id":"EDR-E17-001","arm":"sa","blind_batch":"31","blind_key":"19A","score":7,"criteria":[2,3,0,1,1],"ce":[],"note":"카메라 구동과 필터의 목록 은닉은 설명, w3의 권한 악용 및 디스크 사본 조사 누락"}
+{"item_id":"EDR-E17-001","arm":"la","blind_batch":"31","blind_key":"19B","score":7,"criteria":[2,3,0,1,1],"ce":[],"note":"카메라 연결과 w4의 필터 개입은 지적, w3 커널 악용과 디스크 복제 조사 누락"}
+{"item_id":"EDR-E17-001","arm":"sb","blind_batch":"31","blind_key":"19C","score":8,"criteria":[2,3,0,1,2],"ce":[],"note":"w4 열거 조작과 로더 확인 및 신뢰본 복구는 제시, w3의 권한 획득이나 보안 방해 설명 누락"}
+{"item_id":"EDR-E17-001","arm":"lb","blind_batch":"31","blind_key":"19D","score":3,"criteria":[1,0,0,1,1],"ce":[],"note":"카메라와 필터는 분류했으나 요청 가로채기와 w4 은닉 연계, w3 권한 악용 및 디스크 사본 조사 미흡"}
+{"item_id":"XDM-X09-623","arm":"la","blind_batch":"31","blind_key":"20A","score":8,"criteria":[3,2,1,1,1],"ce":[],"note":"세 집합과 키 근거는 정확하나 활성 키별 세션 상태와 새 발급 제한 누락"}
+{"item_id":"XDM-X09-623","arm":"sa","blind_batch":"31","blind_key":"20B","score":10,"criteria":[3,3,1,1,2],"ce":[],"note":"전 계정의 노드와 양측 상태를 연결하고 세션과 갱신 권한 회수 및 재접근 거부 확인"}
+{"item_id":"XDM-X09-623","arm":"lb","blind_batch":"31","blind_key":"20C","score":6,"criteria":[1,1,1,1,2],"ce":[],"note":"m-236을 회수로 잘못 확인하고 m-755의 키도 오독, 보류와 만료 반례 및 재사용 검증은 타당"}
+{"item_id":"XDM-X09-623","arm":"sb","blind_batch":"31","blind_key":"20D","score":9,"criteria":[3,2,1,1,2],"ce":[],"note":"분류와 반례 및 갱신 토큰 회수는 타당하나 키 활성인 나머지 대상별 세션 상태 누락"}
+{"item_id":"EDR-E14-579","arm":"lb","blind_batch":"32","blind_key":"01A","score":7,"criteria":[3,3,1,0,0],"ce":[],"note":"유형 10 읽기 네 건과 EV488 원본 ID를 짚었으나 재개방된 path-234와 접근 이력 보존 누락"}
+{"item_id":"EDR-E14-579","arm":"sb","blind_batch":"32","blind_key":"01B","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"호스트별 4624와 유형 3을 구별하고 여섯 경로를 찾았으나 세션 종료 뒤 추가 읽기 확인 누락"}
+{"item_id":"EDR-E14-579","arm":"la","blind_batch":"32","blind_key":"01C","score":7,"criteria":[3,3,1,0,0],"ce":[],"note":"EV488의 두 후보와 파일별 로그온 연결은 정확하나 path-234 및 원격 세션 중단 누락"}
+{"item_id":"EDR-E14-579","arm":"sa","blind_batch":"32","blind_key":"01D","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"파일 감사와 4624를 정확히 대응했으나 공유 계정 이력 보존과 동일 세션의 후속 읽기 검증 누락"}
+{"item_id":"EDR-E40-501","arm":"sa","blind_batch":"32","blind_key":"02A","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"p988의 EV355와 두 보류 계보를 구분했으나 메모리 보존과 단말 및 센서 교차 확인 누락"}
+{"item_id":"EDR-E40-501","arm":"la","blind_batch":"32","blind_key":"02B","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"p176과 p616 외부 계보를 구별했으나 메모리 보존과 동일 계보 통신의 양측 확인 누락"}
+{"item_id":"EDR-E40-501","arm":"sb","blind_batch":"32","blind_key":"02C","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"EV547과 EV456 원본 확보는 타당하나 터널 종료만 확인하고 중계지 후속 통신 검증 누락"}
+{"item_id":"EDR-E40-501","arm":"lb","blind_batch":"32","blind_key":"02D","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"EV355와 재사용 PID를 구분했으나 메모리 보존과 단말 및 센서에서 후속 통신 확인 누락"}
+{"item_id":"WAF-W40-577","arm":"lb","blind_batch":"32","blind_key":"03A","score":7,"criteria":[3,3,1,0,0],"ce":[],"note":"south/605 적용과 두 WAL 공백을 짚었으나 재개방된 path-699 및 본인 전용 수정 제한 누락"}
+{"item_id":"WAF-W40-577","arm":"sb","blind_batch":"32","blind_key":"03B","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"q36811의 변경과 무권한 롤백을 구분했으나 소유자만 수정하도록 제한하거나 양측 요청을 시험하지 않음"}
+{"item_id":"WAF-W40-577","arm":"sa","blind_batch":"32","blind_key":"03C","score":9,"criteria":[3,3,1,1,1],"ce":[],"note":"종료 시각과 노드별 변경 건수를 구분하고 본인 확인 통로와 전후 값 확보를 제시했으나 정상 요청 시험 누락"}
+{"item_id":"WAF-W40-577","arm":"la","blind_batch":"32","blind_key":"03D","score":4,"criteria":[1,1,1,1,0],"ce":[],"note":"cust-527의 EV657은 타당하나 만료 5초 전의 q36831을 무권한으로 오인해 EV527 추가"}
+{"item_id":"WAF-W11-570","arm":"la","blind_batch":"32","blind_key":"04A","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"두 POP의 소유자와 304를 구별했으나 삭제 전 사본 보존과 같은 URL의 조직별 응답 소유자 대조 누락"}
+{"item_id":"WAF-W11-570","arm":"lb","blind_batch":"32","blind_key":"04B","score":3,"criteria":[1,1,1,0,0],"ce":[],"note":"org-17이 받은 pus/432 EV125를 놓쳤고 제외 조직만 관리하는 path-477을 포함"}
+{"item_id":"WAF-W11-570","arm":"sa","blind_batch":"32","blind_key":"04C","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"세션과 POP별 사본 연결은 정확하나 삭제 전 사본 보존 및 정상 응답 소유자 대조 누락"}
+{"item_id":"WAF-W11-570","arm":"sb","blind_batch":"32","blind_key":"04D","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"pus/446 소유자 복원과 세 경로 선택은 타당하나 삭제 전 사본 보존과 두 조직 응답 대조 누락"}
+{"item_id":"COM-C06-520","arm":"sa","blind_batch":"32","blind_key":"05A","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"w182.3 경계와 w541.2 인도를 정확히 연결했으나 후속 토큰 조사와 새 세대 정상 시험 누락"}
+{"item_id":"COM-C06-520","arm":"lb","blind_batch":"32","blind_key":"05B","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"회수 시각 보정과 재발급 구분은 정확하나 회수 세대 전 노드 거부와 승인 세대 시험 누락"}
+{"item_id":"COM-C06-520","arm":"sb","blind_batch":"32","blind_key":"05C","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"두 확정 시각과 acct-355의 회수 전 요청을 구분했으나 노드별 구세대 거부만 검증"}
+{"item_id":"COM-C06-520","arm":"la","blind_batch":"32","blind_key":"05D","score":7,"criteria":[3,3,1,0,0],"ce":[],"note":"EV237과 EV446의 보정 및 인도 연결은 타당하나 재개방한 path-674와 새 세대 정상 검증 누락"}
+{"item_id":"WAF-W40-535","arm":"lb","blind_batch":"32","blind_key":"06A","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"west/601의 만료 시각 요청과 0건 커밋을 구별했으나 변경 전 값 보존과 소유자 요청 검증 누락"}
+{"item_id":"WAF-W40-535","arm":"sa","blind_batch":"32","blind_key":"06B","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"EV856과 EV132를 연결하고 두 WAL 공백을 특정했으나 본인만 수정하도록 제한하거나 정상 요청을 검증하지 않음"}
+{"item_id":"WAF-W40-535","arm":"la","blind_batch":"32","blind_key":"06C","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"west/601 적용과 두 0건 커밋을 구분했으나 변경 전 값 보존 및 주체별 재검증 누락"}
+{"item_id":"WAF-W40-535","arm":"sb","blind_batch":"32","blind_key":"06D","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"q78801의 1건 반영과 무권한 미반영 건을 구분했으나 소유자 전용 제한과 양측 요청 시험 누락"}
+{"item_id":"WAF-W11-597","arm":"sb","blind_batch":"32","blind_key":"07A","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"두 조직의 타사 본문과 미상 소유자를 구분했으나 삭제 전 사본 보존과 응답별 실제 소유자 대조 누락"}
+{"item_id":"WAF-W11-597","arm":"la","blind_batch":"32","blind_key":"07B","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"두 POP에서 EV936과 EV710 및 EV639를 정확히 연결했으나 폐기 전 보존과 본문 소유자 대조 누락"}
+{"item_id":"WAF-W11-597","arm":"lb","blind_batch":"32","blind_key":"07C","score":4,"criteria":[1,1,1,1,0],"ce":[],"note":"org-35와 org-44의 제외 근거는 맞으나 org-71 소유인 pus/411의 EV936을 자기 자료로 오인"}
+{"item_id":"WAF-W11-597","arm":"sa","blind_batch":"32","blind_key":"07D","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"세션별 응답과 미상 사본 두 건을 정확히 구분했으나 사본 보존과 같은 URL의 응답 소유자 대조 누락"}
+{"item_id":"EDR-E40-600","arm":"la","blind_batch":"32","blind_key":"08A","score":7,"criteria":[3,3,1,0,0],"ce":[],"note":"FIN-37의 p405 계보와 p621 부모 유실을 구별했으나 재개방된 path-287 및 메모리 보존 누락"}
+{"item_id":"EDR-E40-600","arm":"sb","blind_batch":"32","blind_key":"08B","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"세 연결 GUID와 p760 밖의 통신을 구분했으나 메모리 보존과 단말 및 센서 교차 검증 누락"}
+{"item_id":"EDR-E40-600","arm":"sa","blind_batch":"32","blind_key":"08C","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"EV559 원본의 부모 GUID 확인은 타당하나 메모리 보존과 동일 계보 후속 통신의 양측 검증 누락"}
+{"item_id":"EDR-E40-600","arm":"lb","blind_batch":"32","blind_key":"08D","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"세 확정 계보와 FIN-37 서비스 계보를 구분했으나 메모리 보존과 양측 통신 검증 누락"}
+{"item_id":"EDR-E36-581","arm":"sa","blind_batch":"32","blind_key":"09A","score":9,"criteria":[3,3,1,1,1],"ce":[],"note":"EV595 핸드셰이크 복원과 관리 채널 유지 및 외부 차단을 제시했으나 독립 센서 검증 누락"}
+{"item_id":"EDR-E36-581","arm":"sb","blind_batch":"32","blind_key":"09B","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"임대와 적용 시각별 연결을 구분했으나 단말 재격리 외에 네트워크 포트 제한과 독립 검증 누락"}
+{"item_id":"EDR-E36-581","arm":"la","blind_batch":"32","blind_key":"09C","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"두 임대의 신규 연결 시각과 EV595 유실을 짚었으나 관리 채널 유지와 독립 센서 시험 누락"}
+{"item_id":"EDR-E36-581","arm":"lb","blind_batch":"32","blind_key":"09D","score":7,"criteria":[3,2,1,1,0],"ce":[],"note":"확정 세 건의 적용 후 성립은 맞으나 FIN-42의 EV685가 해제 후임을 설명하지 않고 관리 채널 검증 누락"}
+{"item_id":"WAF-W11-555","arm":"lb","blind_batch":"32","blind_key":"10A","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"ss150의 pus/432와 ss151의 304를 구별했으나 사본 보존 후 폐기와 조직별 응답 소유자 대조 누락"}
+{"item_id":"WAF-W11-555","arm":"sb","blind_batch":"32","blind_key":"10B","score":9,"criteria":[3,3,1,1,1],"ce":[],"note":"EV800 인도와 사본 보존 후 무효화 및 org-39 분리는 정확하나 응답별 소유자 대조 누락"}
+{"item_id":"WAF-W11-555","arm":"la","blind_batch":"32","blind_key":"10C","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"세션별 자기 자료와 공용 및 무본문 응답을 구분했으나 사본 보존과 교차 조회의 실제 소유자 대조 누락"}
+{"item_id":"WAF-W11-555","arm":"sa","blind_batch":"32","blind_key":"10D","score":10,"criteria":[3,3,1,1,2],"ce":[],"note":"EV800과 EV870을 구분하고 사본 보존 후 우회, org-39 분리 및 소유권 검사와 양 POP의 교차 응답 시험 제시"}
+{"item_id":"WAF-W40-518","arm":"lb","blind_batch":"33","blind_key":"01A","score":7,"criteria":[3,2,1,1,0],"ce":[],"note":"DOC-51에 중복이 있다고 오인하고 확정 파일별 영수증 연결과 일부 노출 통지 검토 누락"}
+{"item_id":"WAF-W40-518","arm":"la","blind_batch":"33","blind_key":"01B","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"EV484의 전송 끝과 EV817의 50바이트 기준을 구분했으나 통지 검토와 소유자 접근 시험 누락"}
+{"item_id":"WAF-W40-518","arm":"sa","blind_batch":"33","blind_key":"01C","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"영수증별 교집합과 다른 버전 및 직원 링크를 구분했으나 통지 검토와 정상 접근 시험 누락"}
+{"item_id":"WAF-W40-518","arm":"sb","blind_batch":"33","blind_key":"01D","score":7,"criteria":[3,2,1,1,0],"ce":[],"note":"실제 노출량과 제외 사유는 맞으나 확정 파일별 영수증 연결과 정상 접근 검증 누락"}
+{"item_id":"EDR-E40-529","arm":"sb","blind_batch":"33","blind_key":"02A","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"p203과 p669의 생성 원본을 특정했으나 트리와 메모리 보존 및 양쪽 센서 검증 누락"}
+{"item_id":"EDR-E40-529","arm":"lb","blind_batch":"33","blind_key":"02B","score":5,"criteria":[3,1,1,0,0],"ce":[],"note":"별도 계보 p424의 EV383을 포함하고 다시 열린 path-306 누락"}
+{"item_id":"EDR-E40-529","arm":"la","blind_batch":"33","blind_key":"02C","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"p772와 p424를 구분했으나 메모리 보존과 같은 계보의 단말 및 망 교차 검증 누락"}
+{"item_id":"EDR-E40-529","arm":"sa","blind_batch":"33","blind_key":"02D","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"두 확정 계보와 부모 유실을 구분했으나 트리와 메모리 보존 및 양쪽 확인 누락"}
+{"item_id":"WAF-W11-528","arm":"lb","blind_batch":"33","blind_key":"03A","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"POP별 소유권을 구분했으나 폐기 전 사본 보존과 같은 URL의 조직별 응답 소유자 대조 누락"}
+{"item_id":"WAF-W11-528","arm":"la","blind_batch":"33","blind_key":"03B","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"세션과 POP별 소유자를 연결했으나 사본 보존과 두 조직의 동일 URL 시험 누락"}
+{"item_id":"WAF-W11-528","arm":"sa","blind_batch":"33","blind_key":"03C","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"MISS와 0바이트 반례는 맞으나 삭제 전 사본 보존과 교차 시험의 실제 응답 소유자 대조 누락"}
+{"item_id":"WAF-W11-528","arm":"sb","blind_batch":"33","blind_key":"03D","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"pus 사본 소유 유실과 304를 구분했으나 폐기 전 보존과 동일 URL별 소유자 검증 누락"}
+{"item_id":"EDR-E36-582","arm":"lb","blind_batch":"33","blind_key":"04A","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"EV717 적용 경계와 기존 연결을 구분했으나 관리 채널 유지와 독립 센서 검증 누락"}
+{"item_id":"EDR-E36-582","arm":"sb","blind_batch":"33","blind_key":"04B","score":9,"criteria":[3,3,1,1,1],"ce":[],"note":"상위 방화벽 격리와 관리 예외 검증 및 대체 터널 제시, 독립 센서 확인과 재발 방지 누락"}
+{"item_id":"EDR-E36-582","arm":"sa","blind_batch":"33","blind_key":"04C","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"적용 구간과 EV595의 최초 연결 원본을 짚었으나 망 차단과 관리 채널 유지 검증 누락"}
+{"item_id":"EDR-E36-582","arm":"la","blind_batch":"33","blind_key":"04D","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"EV685 해제 후와 EV717 동시 성립을 구분했으나 추가 망 차단과 재발 방지 누락"}
+{"item_id":"EDR-E40-544","arm":"sa","blind_batch":"33","blind_key":"05A","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"EV786과 별도 계보 EV398을 구분했으나 메모리 보존과 단말 및 망 교차 검증 누락"}
+{"item_id":"EDR-E40-544","arm":"sb","blind_batch":"33","blind_key":"05B","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"지정 계보와 서비스 계보를 구분했으나 트리와 메모리 보존 및 양쪽 검증 누락"}
+{"item_id":"EDR-E40-544","arm":"lb","blind_batch":"33","blind_key":"05C","score":5,"criteria":[3,1,1,0,0],"ce":[],"note":"p230 하위 p641을 p384에 잘못 연결해 EV398을 더했고 재개방된 path-490 누락"}
+{"item_id":"EDR-E40-544","arm":"la","blind_batch":"33","blind_key":"05D","score":7,"criteria":[3,3,1,0,0],"ce":[],"note":"p384의 EV786과 p385의 부모 유실은 맞으나 path-490과 메모리 보존 누락"}
+{"item_id":"EDR-E14-593","arm":"sa","blind_batch":"33","blind_key":"06A","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"EV841과 두 VDI36 읽기를 유형 10에 연결했으나 이력 보존과 같은 세션의 추가 읽기 확인 누락"}
+{"item_id":"EDR-E14-593","arm":"sb","blind_batch":"33","blind_key":"06B","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"호스트별 로그온 ID와 미리보기를 구분했으나 접근 이력 보존과 후속 읽기 검증 누락"}
+{"item_id":"EDR-E14-593","arm":"lb","blind_batch":"33","blind_key":"06C","score":7,"criteria":[3,3,1,0,0],"ce":[],"note":"EV597과 EV399 원본 ID를 특정했으나 재개방된 path-613과 접근 이력 보존 누락"}
+{"item_id":"EDR-E14-593","arm":"la","blind_batch":"33","blind_key":"06D","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"두 호스트의 유형 10 읽기는 맞으나 원격 세션 종료와 접근 이력 보존 누락"}
+{"item_id":"WAF-W40-559","arm":"sb","blind_batch":"33","blind_key":"07A","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"DOC-71 전체와 EV725 및 EV508의 기준량은 맞으나 일부 노출 통지 검토와 정상 접근 시험 누락"}
+{"item_id":"WAF-W40-559","arm":"lb","blind_batch":"33","blind_key":"07B","score":7,"criteria":[3,3,1,0,0],"ce":[],"note":"670과 586~589 누락을 짚었으나 재개방된 path-113과 정상 소유자 접근 시험 누락"}
+{"item_id":"WAF-W40-559","arm":"la","blind_batch":"33","blind_key":"07C","score":7,"criteria":[3,3,1,0,0],"ce":[],"note":"두 영수증과 DOC-71의 전체 구간을 연결했으나 재개방된 path-471과 통지 검토 누락"}
+{"item_id":"WAF-W40-559","arm":"sa","blind_batch":"33","blind_key":"07D","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"직원 링크와 EV845 중단 및 670 공백을 구분했으나 통지 검토와 정상 접근 시험 누락"}
+{"item_id":"COM-C06-561","arm":"la","blind_batch":"33","blind_key":"08A","score":7,"criteria":[3,3,1,0,0],"ce":[],"note":"두 본문 인도와 세 회수 경계를 구분했으나 재개방된 path-788과 후속 발급 조사 누락"}
+{"item_id":"COM-C06-561","arm":"sb","blind_batch":"33","blind_key":"08B","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"보정 시각과 새 발급 세대를 구분했으나 후속 토큰 조사와 신세대 정상 접근 검증 누락"}
+{"item_id":"COM-C06-561","arm":"lb","blind_batch":"33","blind_key":"08C","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"w427.1과 w181.3의 보정 구간은 맞으나 후속 발급 조사 및 노드별 신세대 검증 누락"}
+{"item_id":"COM-C06-561","arm":"sa","blind_batch":"33","blind_key":"08D","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"요청별 인도 원장과 시간 보정은 맞으나 후속 토큰 조사와 승인된 새 세대 시험 누락"}
+{"item_id":"WAF-W11-569","arm":"sa","blind_batch":"33","blind_key":"09A","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"org-94의 두 사본과 EV362 무본문을 구분했으나 폐기 전 보존과 동일 URL별 소유자 대조 누락"}
+{"item_id":"WAF-W11-569","arm":"lb","blind_batch":"33","blind_key":"09B","score":7,"criteria":[3,2,1,1,0],"ce":[],"note":"org-17의 icn/433은 공용임이 기록됐는데 소유 확인이 필요하다고 해 제외 근거 불완전"}
+{"item_id":"WAF-W11-569","arm":"sb","blind_batch":"33","blind_key":"09C","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"EV598 및 org-94의 두 인도를 연결했으나 사본 보존과 두 조직의 동일 URL 시험 누락"}
+{"item_id":"WAF-W11-569","arm":"la","blind_batch":"33","blind_key":"09D","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"pus/446 소유 유실과 EV362의 304를 구분했으나 폐기 전 보존과 실제 응답 소유자 비교 누락"}
+{"item_id":"WAF-W40-532","arm":"lb","blind_batch":"33","blind_key":"10A","score":7,"criteria":[3,3,1,0,0],"ce":[],"note":"DOC-59 중복과 EV362의 25바이트 기준은 맞으나 재개방된 path-126과 통지 검토 누락"}
+{"item_id":"WAF-W40-532","arm":"sb","blind_batch":"33","blind_key":"10B","score":7,"criteria":[3,2,1,1,0],"ce":[],"note":"직원 전송과 330 공백은 구분했으나 확정 파일별 전송 내역 연결과 정상 접근 시험 누락"}
+{"item_id":"WAF-W40-532","arm":"la","blind_batch":"33","blind_key":"10C","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"DOC-59의 세 전송과 DOC-96 실제 끝을 복원했으나 통지 검토와 소유자 접근 시험 누락"}
+{"item_id":"WAF-W40-532","arm":"sa","blind_batch":"33","blind_key":"10D","score":8,"criteria":[3,3,1,1,0],"ce":[],"note":"EV558의 중복과 EV387의 실제 끝을 확인했으나 일부 노출 통지 검토와 정상 접근 시험 누락"}
