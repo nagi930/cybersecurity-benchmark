@@ -1,5 +1,11 @@
 # cybersecurity-benchmark
 
+## 계층별 보안관제 평가 초안
+
+[850문항과 재현 방법](dataset/soc3000/levels/README.md) / [문항별 검토 화면](dataset/soc3000/levels/SOC-Levels.html)
+
+126개 주제에서 L1은 사실, L2는 원리, L3는 사건 판단, L4는 업무 처리를 독립적으로 평가합니다. 다음 실측 결과는 기존 3,000문항 세트의 결과입니다.
+
 ## 보안관제 실무 평가
 
 [HTML 내려받기](https://github.com/nagi930/cybersecurity-benchmark/raw/refs/heads/main/dataset/soc3000/SOC-3000.html)　[전체 데이터와 검증 코드](https://github.com/nagi930/cybersecurity-benchmark/raw/refs/heads/main/dataset/soc3000/SOC-3000.zip)　[EL5 평가와 채점 방식](dataset/soc3000/)

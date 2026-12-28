@@ -1,0 +1,9 @@
+{
+  "repository": "nagi930/cyber-ai-knowledge",
+  "base_commit": "512e88c18779fef280d3676caa3b930cc9d849d1",
+  "release": "soc-ffe35ba55203ad6d",
+  "files": {
+    "registry.json": "98af3ab07623e1732e75e0b7b05d4d00c27506560c7008dd6703037c77121f1f",
+    "knowledge.jsonl": "ffe35ba55203ad6d5a5a4ab1bf00f4123c4d18b9b8b41f040e2f392374819074"
+  }
+}
