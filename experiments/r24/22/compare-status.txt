@@ -1,2 +1,0 @@
-24 new cases x 4 arms = 96 ready. No measured results in validation mode.
-Unavailable: base <urlopen error [Errno 111] Connection refused> / sft <urlopen error [Errno 111] Connection refused>
